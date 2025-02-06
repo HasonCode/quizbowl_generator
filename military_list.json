@@ -1,0 +1,6976 @@
+[
+  {
+    "title": "World War II",
+    "type": "War",
+    "date": "1939-1945",
+    "frequency": 4499
+  },
+  {
+    "title": "World War I",
+    "type": "War",
+    "date": "1914-1918",
+    "frequency": 3273
+  },
+  {
+    "title": "American Civil War",
+    "type": "War",
+    "date": "1861-1865",
+    "frequency": 2513
+  },
+  {
+    "title": "American Revolution",
+    "type": "War",
+    "date": "1775-1783",
+    "frequency": 1304
+  },
+  {
+    "title": "War of 1812",
+    "type": "War",
+    "date": "1812-1815",
+    "frequency": 712
+  },
+  {
+    "title": "French Revolution",
+    "type": "Uprising",
+    "date": "1789",
+    "frequency": 660
+  },
+  {
+    "title": "Trojan War",
+    "type": "War",
+    "date": "c. 12th c. BC",
+    "frequency": 560
+  },
+  {
+    "title": "Vietnam War",
+    "type": "War",
+    "date": "1955-1975",
+    "frequency": 520
+  },
+  {
+    "title": "Mexican War",
+    "type": "War",
+    "date": "1846-1848",
+    "frequency": 494
+  },
+  {
+    "title": "Peloponnesian War",
+    "type": "War",
+    "date": "431-404 BC",
+    "frequency": 460
+  },
+  {
+    "title": "Battle of Waterloo",
+    "type": "Battle",
+    "date": "1815",
+    "frequency": 449
+  },
+  {
+    "title": "Spanish-American War",
+    "type": "War",
+    "date": "1898",
+    "frequency": 438
+  },
+  {
+    "title": "Crimean War",
+    "type": "War",
+    "date": "1854-1856",
+    "frequency": 427
+  },
+  {
+    "title": "Battle of Gettysburg",
+    "type": "Battle",
+    "date": "1863",
+    "frequency": 394
+  },
+  {
+    "title": "Crusades",
+    "type": "Operation",
+    "date": "1096-14th c.",
+    "frequency": 382
+  },
+  {
+    "title": "Hundred Years' War",
+    "type": "War",
+    "date": "1337-1453",
+    "frequency": 373
+  },
+  {
+    "title": "Thirty Years' War",
+    "type": "War",
+    "date": "1618-1648",
+    "frequency": 363
+  },
+  {
+    "title": "Korean War",
+    "type": "War",
+    "date": "1950-1953",
+    "frequency": 360
+  },
+  {
+    "title": "Spanish Civil War",
+    "type": "War",
+    "date": "1936-1939",
+    "frequency": 359
+  },
+  {
+    "title": "Attack on Pearl Harbor",
+    "type": "Battle",
+    "date": "1941",
+    "frequency": 350
+  },
+  {
+    "title": "Cold War",
+    "type": "War",
+    "date": "c. 1946-1991",
+    "frequency": 326
+  },
+  {
+    "title": "Battle of Hastings",
+    "type": "Battle",
+    "date": "1066",
+    "frequency": 323
+  },
+  {
+    "title": "Franco-Prussian War",
+    "type": "War",
+    "date": "1870-1871",
+    "frequency": 317
+  },
+  {
+    "title": "Battle of Bosworth Field",
+    "type": "Battle",
+    "date": "1485",
+    "frequency": 291
+  },
+  {
+    "title": "Napoleonic Wars",
+    "type": "War",
+    "date": "1803-1815",
+    "frequency": 291
+  },
+  {
+    "title": "English Civil War",
+    "type": "War",
+    "date": "1642-1651",
+    "frequency": 280
+  },
+  {
+    "title": "Third Crusade",
+    "type": "Campaign",
+    "date": "1189-1192",
+    "frequency": 275
+  },
+  {
+    "title": "Treaty of Versailles",
+    "type": "Treaty",
+    "date": "1919",
+    "frequency": 274
+  },
+  {
+    "title": "Russian Revolution",
+    "type": "Uprising",
+    "date": "1917",
+    "frequency": 265
+  },
+  {
+    "title": "Battle of Yorktown",
+    "type": "Battle",
+    "date": "1781",
+    "frequency": 261
+  },
+  {
+    "title": "War of the Roses",
+    "type": "War",
+    "date": "1455-1485",
+    "frequency": 259
+  },
+  {
+    "title": "Spanish Armada",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": 252
+  },
+  {
+    "title": "Russo-Japanese War",
+    "type": "War",
+    "date": "1904-1905",
+    "frequency": 251
+  },
+  {
+    "title": "Battle of Chancellorsville",
+    "type": "Battle",
+    "date": "1863",
+    "frequency": 239
+  },
+  {
+    "title": "Battle of Antietam",
+    "type": "Battle",
+    "date": "1862",
+    "frequency": 237
+  },
+  {
+    "Title": "Seven Years' War",
+    "Type": "War",
+    "Date": "1756-1763",
+    "Significance": "Prussia's Frederick the Great held off French, Austrians, Russians",
+    "Frequency": 233
+  },
+  {
+    "Title": "Battle of Agincourt",
+    "Type": "Battle",
+    "Date": "1415",
+    "Significance": "French knights routed by Henry V, outnumbered army of English archers",
+    "Frequency": 228
+  },
+  {
+    "Title": "Battle of the Little Bighorn",
+    "Type": "Battle",
+    "Date": "1876",
+    "Significance": "Sitting Bull's Sioux beat the 7th Cavalry in Custer's Last Stand",
+    "Frequency": 228
+  },
+  {
+    "Title": "Louisiana Purchase",
+    "Type": "Treaty",
+    "Date": "1803",
+    "Significance": "U.S. acquired vast territory west of the Mississippi from France",
+    "Frequency": 227
+  },
+  {
+    "Title": "Battle of Marathon",
+    "Type": "Battle",
+    "Date": "490 BC",
+    "Significance": "Athenian phalanx turned back Darius's Persian invasion of Greece",
+    "Frequency": 225
+  },
+  {
+    "Title": "Battle of Actium",
+    "Type": "Battle",
+    "Date": "31 BC",
+    "Significance": "Octavian's naval victory over combined fleets of Antony and Cleopatra",
+    "Frequency": 222
+  },
+  {
+    "Title": "War of the Spanish Succession",
+    "Type": "War",
+    "Date": "1701-1714",
+    "Significance": "British, Dutch, Austrians fought to keep Louis XIV off Spanish throne",
+    "Frequency": 218
+  },
+  {
+    "Title": "Battle of Trafalgar",
+    "Type": "Battle",
+    "Date": "1805",
+    "Significance": "Lord Nelson destroyed Napoleon's navy off the coast of Spain",
+    "Frequency": 213
+  },
+  {
+    "Title": "Glorious Revolution",
+    "Type": "Uprising",
+    "Date": "1688",
+    "Significance": "Catholic James II fled from England, letting William III take the throne",
+    "Frequency": 210
+  },
+  {
+    "Title": "French and Indian War",
+    "Type": "War",
+    "Date": "1754-1763",
+    "Significance": "Britain, colonists seized Canada from French/Native American alliance",
+    "Frequency": 209
+  },
+  {
+    "Title": "Battle of Thermopylae",
+    "Type": "Battle",
+    "Date": "480 BC",
+    "Significance": "Leonidas and 300 Spartans died delaying Xerxes' Persian invasion",
+    "Frequency": 208
+  },
+  {
+    "Title": "Great Northern War",
+    "Type": "War",
+    "Date": "1700-1721",
+    "Significance": "Struggle for Baltic dominance ended with Russia's win over Sweden",
+    "Frequency": 208
+  },
+  {
+    "Title": "Persian Gulf War",
+    "Type": "War",
+    "Date": "1990-1991",
+    "Significance": "International alliance ended Saddam Hussein's occupation of Kuwait",
+    "Frequency": 205
+  },
+  {
+    "Title": "Second Boer War",
+    "Type": "War",
+    "Date": "1899-1902",
+    "Significance": "British empire annexed South African republics after costly struggle",
+    "Frequency": 204
+  },
+  {
+    "Title": "War of the Austrian Succession",
+    "Type": "War",
+    "Date": "1740-1748",
+    "Significance": "France and Prussia disputed Maria Theresa's claim to the throne",
+    "Frequency": 201
+  },
+  {
+    "Title": "First Battle of Bull Run",
+    "Type": "Battle",
+    "Date": "1861",
+    "Significance": "Inexperienced Union forces routed at first major Civil War battle",
+    "Frequency": 198
+  },
+  {
+    "Title": "Treaty of Ghent",
+    "Type": "Treaty",
+    "Date": "1814",
+    "Significance": "Ended War of 1812; news arrived in America too late to prevent battles",
+    "Frequency": 197
+  },
+  {
+    "Title": "Battle of Salamis",
+    "Type": "Battle",
+    "Date": "480 BC",
+    "Significance": "Greek triremes crushed Persian fleet at island near Athens",
+    "Frequency": 193
+  },
+  {
+    "Title": "Punic Wars",
+    "Type": "War",
+    "Date": "264-146 BC",
+    "Significance": "Struggle between Rome and Carthage for control of Mediterranean",
+    "Frequency": 190
+  },
+  {
+    "Title": "Battle of New Orleans",
+    "Type": "Battle",
+    "Date": "1815",
+    "Significance": "Andrew Jackson's victory over British invaders after signing of treaty",
+    "Frequency": 188
+  },
+  {
+    "Title": "Battle of Austerlitz",
+    "Type": "Battle",
+    "Date": "1805",
+    "Significance": "Napoleon's triumph over Russia, Austria in \"Battle of Three Emperors\"",
+    "Frequency": 187
+  },
+  {
+    "Title": "Battle of Shiloh",
+    "Type": "Battle",
+    "Date": "1862",
+    "Significance": "Grant's army barely survived surprise attack near the Tennessee River",
+    "Frequency": 187
+  },
+  {
+    "Title": "Boxer Rebellion",
+    "Type": "Uprising",
+    "Date": "1898-1901",
+    "Significance": "Xenophobic Chinese revolt that included siege of Peking embassies",
+    "Frequency": 186
+  },
+  {
+    "Title": "Falklands War",
+    "Type": "War",
+    "Date": "1982",
+    "Significance": "Britain ended Argentine occupation of disputed South Atlantic islands",
+    "Frequency": 182
+  },
+  {
+    "Title": "Battle of Zama",
+    "Type": "Battle",
+    "Date": "202 BC",
+    "Significance": "The final defeat of Hannibal in Africa by Romans under Scipio",
+    "Frequency": 181
+  },
+  {
+    "Title": "D-Day",
+    "Type": "Battle",
+    "Date": "1944",
+    "Significance": "Allied amphibious invasion of five Normandy beaches on June 6, 1944",
+    "Frequency": 181
+  },
+  {
+    "Title": "Redshirts",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "Volunteers who followed Garibaldi during Italy's Risorgimento",
+    "Frequency": 178
+  },
+  {
+    "Title": "Six-Day War",
+    "Type": "War",
+    "Date": "1967",
+    "Significance": "Israel seized West Bank, Gaza Strip, and Golan Heights",
+    "Frequency": 177
+  },
+  {
+    "Title": "Camp David Accords",
+    "Type": "Treaty",
+    "Date": "1978",
+    "Significance": "Begin (Israel), Sadat (Egypt) sign treaty brokered by Jimmy Carter",
+    "Frequency": 174
+  },
+  {
+    "Title": "Second Punic War",
+    "Type": "War",
+    "Date": "218-201 BC",
+    "Significance": "Roman republic narrowly survived long struggle against Hannibal",
+    "Frequency": 172
+  },
+  {
+    "Title": "Iraq War",
+    "Type": "War",
+    "Date": "2003-2011",
+    "Significance": "U.S. forces deposed Hussein, searched for weapons of mass destruction",
+    "Frequency": 170
+  },
+  {
+    "Title": "Rough Riders",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "Volunteer cavalry organized by T. Roosevelt for Spanish-American War",
+    "Frequency": 170
+  },
+  {
+    "Title": "Treaty of Portsmouth",
+    "Type": "Treaty",
+    "Date": "1905",
+    "Significance": "Russo-Japanese War ended with this treaty arranged by Teddy Roosevelt",
+    "Frequency": 169
+  },
+  {
+    "Title": "Battle of the Plains of Abraham",
+    "Type": "Battle",
+    "Date": "1759",
+    "Significance": "Wolfe and Montcalm were killed in this British victory at Quebec City",
+    "Frequency": 158
+  },
+  {
+    "Title": "Treaty of Guadalupe Hidalgo",
+    "Type": "Treaty",
+    "Date": "1848",
+    "Significance": "Nicholas Trist negotiated this treaty that ceded California to the U.S.",
+    "Frequency": 158
+  },
+  {
+    "Title": "Battle of Puebla",
+    "Type": "Battle",
+    "Date": "1862",
+    "Significance": "Mexican victory over French intervention forces on \"Cinco de Mayo\"",
+    "Frequency": 154
+  },
+  {
+    "Title": "First Crusade",
+    "Type": "Campaign",
+    "Date": "1096-1099",
+    "Significance": "Urban II called for this campaign to seize Jerusalem from Islamic rule",
+    "Frequency": 154
+  },
+  {
+    "Title": "Greco-Persian Wars",
+    "Type": "War",
+    "Date": "499-449 BC",
+    "Significance": "Ancient Greeks repelled two invasions by Achaemenid Persia",
+    "Frequency": 154
+  },
+  {
+    "Title": "Sherman's March to the Sea",
+    "Type": "Operation",
+    "Date": "1864",
+    "Significance": "Union general's destructive path across Georgia",
+    "Frequency": 152
+  },
+  {
+    "Title": "Battle of Tours",
+    "Type": "Battle",
+    "Date": "732",
+    "Significance": "Charles Martel's repulse of Muslim raiders into medieval France",
+    "Frequency": 151
+  },
+  {
+    "Title": "Mexican Revolution",
+    "Type": "Uprising",
+    "Date": "1910-1920",
+    "Significance": "F. Madero overthrew P. Diaz in this struggle for land reform",
+    "Frequency": 147
+  },
+  {
+    "Title": "Battle of Verdun",
+    "Type": "Battle",
+    "Date": "1916",
+    "Significance": "Germany's attempt to \"bleed France white\" for control of WWI forts",
+    "Frequency": 145
+  },
+  {
+    "Title": "Battle of Kadesh",
+    "Type": "Battle",
+    "Date": "1274 BC",
+    "Significance": "Chariot battle between Egyptian pharaoh Ramses II and Hittites",
+    "Frequency": 144
+  },
+  {
+    "Title": "Battle of Borodino",
+    "Type": "Battle",
+    "Date": "1812",
+    "Significance": "Bloody clash between Russians, French, on Napoleon's road to Moscow",
+    "Frequency": 142
+  },
+  {
+    "Title": "Battle of Saratoga",
+    "Type": "Battle",
+    "Date": "1777",
+    "Significance": "Surrender of John Burgoyne's army led to 1778 U.S.-French alliance",
+    "Frequency": 141
+  },
+  {
+    "Title": "Battle of the Bulge",
+    "Type": "Battle",
+    "Date": "1944-1945",
+    "Significance": "German winter offensive in Ardennes Forest repelled by U.S. Army",
+    "Frequency": 139
+  },
+  {
+    "Title": "Opium Wars",
+    "Type": "War",
+    "Date": "1839-1860",
+    "Significance": "Forced China to open its ports to European drug trade from India",
+    "Frequency": 139
+  },
+  {
+    "title": "Battle of Bunker Hill",
+    "type": "Battle",
+    "date": "1775",
+    "frequency": "137"
+  },
+  {
+    "title": "Battle of San Jacinto",
+    "type": "Battle",
+    "date": "1836",
+    "frequency": "136"
+  },
+  {
+    "title": "Fourth Crusade",
+    "type": "Campaign",
+    "date": "1202-1204",
+    "frequency": "136"
+  },
+  {
+    "title": "War of the Triple Alliance",
+    "type": "War",
+    "date": "1864-1870",
+    "frequency": "136"
+  },
+  {
+    "title": "Peace of Westphalia",
+    "type": "Treaty",
+    "date": "1648",
+    "frequency": "135"
+  },
+  {
+    "title": "Sepoy Rebellion",
+    "type": "Uprising",
+    "date": "1857-1858",
+    "frequency": "135"
+  },
+  {
+    "title": "Taiping Rebellion",
+    "type": "Uprising",
+    "date": "1850-1864",
+    "frequency": "135"
+  },
+  {
+    "title": "War of the Pacific",
+    "type": "War",
+    "date": "1879-1883",
+    "frequency": "135"
+  },
+  {
+    "title": "Battle of Fredericksburg",
+    "type": "Battle",
+    "date": "1862",
+    "frequency": "133"
+  },
+  {
+    "title": "Green Mountain Boys",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": "133"
+  },
+  {
+    "title": "Battle of Balaclava",
+    "type": "Battle",
+    "date": "1854",
+    "frequency": "132"
+  },
+  {
+    "title": "Battle of Cannae",
+    "type": "Battle",
+    "date": "216BC",
+    "frequency": "132"
+  },
+  {
+    "title": "Battle of Sedan",
+    "type": "Battle",
+    "date": "1870",
+    "frequency": "132"
+  },
+  {
+    "title": "Treaty of Utrecht",
+    "type": "Treaty",
+    "date": "1713",
+    "frequency": "127"
+  },
+  {
+    "title": "Munich Pact",
+    "type": "Treaty",
+    "date": "1938",
+    "frequency": "124"
+  },
+  {
+    "title": "Easter Rising",
+    "type": "Uprising",
+    "date": "1916",
+    "frequency": "123"
+  },
+  {
+    "title": "Mau Mau uprising",
+    "type": "Uprising",
+    "date": "1952-1960",
+    "frequency": "123"
+  },
+  {
+    "title": "NAFTA",
+    "type": "Treaty",
+    "date": "1994",
+    "frequency": "122"
+  },
+  {
+    "title": "Battle of Midway",
+    "type": "Battle",
+    "date": "1942",
+    "frequency": "119"
+  },
+  {
+    "title": "Battle of Iwo Jima",
+    "type": "Battle",
+    "date": "1945",
+    "frequency": "119"
+  },
+  {
+    "title": "Pickett's Charge",
+    "type": "Operation",
+    "date": "1863",
+    "frequency": "119"
+  },
+  {
+    "title": "Roman legion",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": null
+  },
+  {
+    "title": "Battle of El Alamein",
+    "type": "Battle",
+    "date": "1942",
+    "frequency": "113"
+  },
+  {
+    "title": "Battle of Lepanto",
+    "type": "Battle",
+    "date": "1571",
+    "frequency": "113"
+  },
+  {
+    "title": "Lateran Treaties",
+    "type": "Treaty",
+    "date": "1929",
+    "frequency": "113"
+  },
+  {
+    "title": "Battle of Manila Bay",
+    "type": "Battle",
+    "date": "1898",
+    "frequency": "111"
+  },
+  {
+    "title": "Warsaw Pact",
+    "type": "Treaty",
+    "date": "1955",
+    "frequency": "111"
+  },
+  {
+    "title": "Battle of Crecy",
+    "type": "Battle",
+    "date": "1346",
+    "frequency": "110"
+  },
+  {
+    "title": "July Revolution",
+    "type": "Uprising",
+    "date": "1830",
+    "frequency": "110"
+  },
+  {
+    "title": "Treaty of Tordesillas",
+    "type": "Treaty",
+    "date": "1494",
+    "frequency": "110"
+  },
+  {
+    "title": "Whiskey Rebellion",
+    "type": "Uprising",
+    "date": "1794",
+    "frequency": "107"
+  },
+  {
+    "title": "Treaty of Brest-Litovsk",
+    "type": "Treaty",
+    "date": "1918",
+    "frequency": "107"
+  },
+  {
+    "title": "Adams-Onis Treaty",
+    "type": "Treaty",
+    "date": "1819",
+    "frequency": "104"
+  },
+  {
+    "title": "Battle of Dien Bien Phu",
+    "type": "Battle",
+    "date": "1954",
+    "frequency": "100"
+  },
+  {
+    "title": "Tet Offensive",
+    "type": "Operation",
+    "date": "1968",
+    "frequency": "100"
+  },
+  {
+    "title": "Arab Spring",
+    "type": "Uprising",
+    "date": "2010-",
+    "frequency": "99"
+  },
+  {
+    "title": "Battle of the Thames",
+    "type": "Battle",
+    "date": "1813",
+    "frequency": "99"
+  },
+  {
+    "title": "Yom Kippur War",
+    "type": "War",
+    "date": "1973",
+    "frequency": "95"
+  },
+  {
+    "title": "7th United States Cavalry",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": "94"
+  },
+  {
+    "title": "Battle of Lake Erie",
+    "type": "Battle",
+    "date": "1813",
+    "frequency": "94"
+  },
+  {
+    "title": "Battle of Tannenberg",
+    "type": "Battle",
+    "date": "1914",
+    "frequency": "93"
+  },
+  {
+    "title": "Battle of Alesia",
+    "type": "Operation",
+    "date": "52 BC",
+    "frequency": "93"
+  },
+  {
+    "title": "Battle of Chaeronea",
+    "type": "Battle",
+    "date": "338 BC",
+    "frequency": "93"
+  },
+  {
+    "title": "Battle of Philippi",
+    "type": "Battle",
+    "date": "42 BC",
+    "frequency": "93"
+  },
+  {
+    "title": "Expedition of the Thousand",
+    "type": "Operation",
+    "date": "1860-1861",
+    "frequency": "93"
+  },
+  {
+    "title": "Battle of Poitiers",
+    "type": "Battle",
+    "date": "1356",
+    "frequency": "92"
+  },
+  {
+    "title": "Battle of Buena Vista",
+    "type": "Battle",
+    "date": "1847",
+    "frequency": "90"
+  },
+  {
+    "title": "Battle of Gaugamela",
+    "type": "Battle",
+    "date": "331 BC",
+    "frequency": 89
+  },
+  {
+    "title": "Battle of Issus",
+    "type": "Battle",
+    "date": "333 BC",
+    "frequency": 89
+  },
+  {
+    "title": "Battle of Naseby",
+    "type": "Battle",
+    "date": "1645",
+    "frequency": 89
+  },
+  {
+    "title": "Battle of Stamford Bridge",
+    "type": "Battle",
+    "date": "1066",
+    "frequency": 89
+  },
+  {
+    "title": "Norman conquest of England",
+    "type": "Operation",
+    "date": "1066",
+    "frequency": 89
+  },
+  {
+    "title": "Battle of Cajamarca",
+    "type": "Battle",
+    "date": "1532",
+    "frequency": 88
+  },
+  {
+    "title": "Battle of the Milvian Bridge",
+    "type": "Battle",
+    "date": "312",
+    "frequency": 87
+  },
+  {
+    "title": "Decembrist uprising",
+    "type": "Uprising",
+    "date": "1825",
+    "frequency": 87
+  },
+  {
+    "title": "Operation Overlord",
+    "type": "Operation",
+    "date": "1944",
+    "frequency": 87
+  },
+  {
+    "title": "Battle of Dunkirk",
+    "type": "Battle",
+    "date": "1940",
+    "frequency": 86
+  },
+  {
+    "title": "Battle of Ch�lons",
+    "type": "Battle",
+    "date": "451",
+    "frequency": 85
+  },
+  {
+    "title": "Battle of L�tzen",
+    "type": "Battle",
+    "date": "1632",
+    "frequency": 85
+  },
+  {
+    "title": "Battle of Plataea",
+    "type": "Battle",
+    "date": "479 BC",
+    "frequency": 85
+  },
+  {
+    "title": "English Peasants' Revolt of 1381",
+    "type": "Uprising",
+    "date": "1381",
+    "frequency": 85
+  },
+  {
+    "title": "Aroostook War",
+    "type": "War",
+    "date": "1838-1839",
+    "frequency": 84
+  },
+  {
+    "title": "Battle of Aegospotami",
+    "type": "Battle",
+    "date": "405 BC",
+    "frequency": 84
+  },
+  {
+    "title": "phalanx",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": 84
+  },
+  {
+    "title": "Winter War",
+    "type": "War",
+    "date": "1939-1940",
+    "frequency": 83
+  },
+  {
+    "title": "Battle of Trenton",
+    "type": "Battle",
+    "date": "1776",
+    "frequency": 83
+  },
+  {
+    "title": "Battle of Tsushima Strait",
+    "type": "Battle",
+    "date": "1905",
+    "frequency": 83
+  },
+  {
+    "title": "Shays' Rebellion",
+    "type": "Uprising",
+    "date": "1786-1787",
+    "frequency": 83
+  },
+  {
+    "title": "Siege of Bastogne",
+    "type": "Battle",
+    "date": "1944",
+    "frequency": 83
+  },
+  {
+    "title": "Battle of Camden",
+    "type": "Battle",
+    "date": "1780",
+    "frequency": 82
+  },
+  {
+    "title": "Battle of Bannockburn",
+    "type": "Battle",
+    "date": "1314",
+    "frequency": 81
+  },
+  {
+    "title": "Battle of Tippecanoe",
+    "type": "Battle",
+    "date": "1811",
+    "frequency": 81
+  },
+  {
+    "title": "Battle of Caporetto",
+    "type": "Battle",
+    "date": "1917",
+    "frequency": 79
+  },
+  {
+    "title": "Battle of Pharsalus",
+    "type": "Battle",
+    "date": "48 BC",
+    "frequency": 79
+  },
+  {
+    "title": "Webster-Ashburton Treaty",
+    "type": "Treaty",
+    "date": "1842",
+    "frequency": 78
+  },
+  {
+    "title": "Battle of Plassey",
+    "type": "Battle",
+    "date": "1757",
+    "frequency": 78
+  },
+  {
+    "title": "Battle of Sekigahara",
+    "type": "Battle",
+    "date": "1600",
+    "frequency": 77
+  },
+  {
+    "title": "Peninsular War",
+    "type": "War",
+    "date": "1807-1814",
+    "frequency": 75
+  },
+  {
+    "title": "Battle of the Somme",
+    "type": "Battle",
+    "date": "1916",
+    "frequency": 75
+  },
+  {
+    "title": "Islamic Revolution",
+    "type": "Uprising",
+    "date": "1979",
+    "frequency": 75
+  },
+  {
+    "title": "U.S. Third Army",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": 75
+  },
+  {
+    "title": "Battle of Poltava",
+    "type": "Battle",
+    "date": "1709",
+    "frequency": 73
+  },
+  {
+    "title": "Praetorian Guard",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": 73
+  },
+  {
+    "title": "Anaconda Plan",
+    "type": "Operation",
+    "date": "1861",
+    "frequency": 72
+  },
+  {
+    "title": "Battle of Britain",
+    "type": "Battle",
+    "date": "1940",
+    "frequency": 72
+  },
+  {
+    "title": "Chaco War",
+    "type": "War",
+    "date": "1932-1935",
+    "frequency": 72
+  },
+  {
+    "title": "Good Friday Agreement",
+    "type": "Treaty",
+    "date": "1998",
+    "frequency": 72
+  },
+  {
+    "title": "Battle of Leuctra",
+    "type": "Battle",
+    "date": "371 BC",
+    "frequency": 71
+  },
+  {
+    "title": "Operation Desert Storm",
+    "type": "Operation",
+    "date": "1991",
+    "frequency": 71
+  },
+  {
+    "title": "Battle of Stalingrad",
+    "type": "Battle",
+    "date": "1942-1943",
+    "frequency": 70
+  },
+  {
+    "title": "King Philip's War",
+    "type": "War",
+    "date": "1675-1676",
+    "frequency": 70
+  },
+  {
+    "title": "Battle of Brandywine",
+    "type": "Battle",
+    "date": "1777",
+    "frequency": 68
+  },
+  {
+    "title": "Battle of Fallen Timbers",
+    "type": "Battle",
+    "date": "1794",
+    "frequency": 68
+  },
+  {
+    "title": "Jay's Treaty",
+    "type": "Treaty",
+    "date": "1794",
+    "frequency": 68
+  },
+  {
+    "Title": "Lord's Resistance Army",
+    "Type": "Military Unit",
+    "Date": "1988",
+    "Frequency": 68
+  },
+  {
+    "Title": "Red River Rebellion",
+    "Type": "Uprising",
+    "Date": "1869-1870",
+    "Frequency": 68
+  },
+  {
+    "Title": "Fronde",
+    "Type": "Uprising",
+    "Date": "1648-1653",
+    "Frequency": 67
+  },
+  {
+    "Title": "Pugachev Rebellion",
+    "Type": "Uprising",
+    "Date": "1773-1775",
+    "Frequency": 67
+  },
+  {
+    "Title": "U.S. Navy SEALS",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 67
+  },
+  {
+    "Title": "Battle of the Boyne",
+    "Type": "Battle",
+    "Date": "1690",
+    "Frequency": 66
+  },
+  {
+    "Title": "Battle of Adowa",
+    "Type": "Battle",
+    "Date": "1896",
+    "Frequency": 65
+  },
+  {
+    "Title": "Battle of Lundy's Lane",
+    "Type": "Battle",
+    "Date": "1814",
+    "Frequency": 64
+  },
+  {
+    "Title": "Battle of the Nile",
+    "Type": "Battle",
+    "Date": "1798",
+    "Frequency": 64
+  },
+  {
+    "Title": "Operation Just Cause",
+    "Type": "Operation",
+    "Date": "1989-1990",
+    "Frequency": 64
+  },
+  {
+    "Title": "Sicilian Expedition",
+    "Type": "Operation",
+    "Date": "415-413 BC",
+    "Frequency": 64
+  },
+  {
+    "Title": "1748 Treaty of Aix-la-Chapelle",
+    "Type": "Treaty",
+    "Date": "1748",
+    "Frequency": 64
+  },
+  {
+    "Title": "Janissaries",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 63
+  },
+  {
+    "Title": "Punitive Expedition",
+    "Type": "Operation",
+    "Date": "1916-1917",
+    "Frequency": 63
+  },
+  {
+    "Title": "Treaty of Paris of 1898",
+    "Type": "Treaty",
+    "Date": "1898",
+    "Frequency": 63
+  },
+  {
+    "Title": "Yellow Turban Rebellion",
+    "Type": "Uprising",
+    "Date": "184-205",
+    "Frequency": 63
+  },
+  {
+    "Title": "Battle of the Alamo",
+    "Type": "Battle",
+    "Date": "1836",
+    "Frequency": 62
+  },
+  {
+    "Title": "Black Hawk War",
+    "Type": "War",
+    "Date": "1832",
+    "Frequency": 62
+  },
+  {
+    "Title": "Battle of Monte Cassino",
+    "Type": "Battle",
+    "Date": "1944",
+    "Frequency": 61
+  },
+  {
+    "Title": "Battle of the Coral Sea",
+    "Type": "Battle",
+    "Date": "1942",
+    "Frequency": 61
+  },
+  {
+    "Title": "Battle of Carrhae",
+    "Type": "Battle",
+    "Date": "53 BC",
+    "Frequency": 60
+  },
+  {
+    "Title": "Operation Blue Star",
+    "Type": "Operation",
+    "Date": "1984",
+    "Frequency": 60
+  },
+  {
+    "Title": "Russian Civil War",
+    "Type": "War",
+    "Date": "1917-1923",
+    "Frequency": 60
+  },
+  {
+    "Title": "Treaty of Nanking",
+    "Type": "Treaty",
+    "Date": "1842",
+    "Frequency": 60
+  },
+  {
+    "Title": "Battle of Gallipoli",
+    "Type": "Battle",
+    "Date": "1915-1916",
+    "Frequency": 59
+  },
+  {
+    "Title": "Battle of the Teutoburg Forest",
+    "Type": "Battle",
+    "Date": "9 AD",
+    "Frequency": 58
+  },
+  {
+    "Title": "firebombing of Dresden",
+    "Type": "Operation",
+    "Date": "1945",
+    "Frequency": 58
+  },
+  {
+    "Title": "German Sixth Army",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 58
+  },
+  {
+    "Title": "Kyoto Protocol",
+    "Type": "Treaty",
+    "Date": "1997",
+    "Frequency": 58
+  },
+  {
+    "Title": "Battle of Bladensburg",
+    "Type": "Battle",
+    "Date": "1814",
+    "Frequency": 57
+  },
+  {
+    "Title": "Battle of Cowpens",
+    "Type": "Battle",
+    "Date": "1781",
+    "Frequency": 57
+  },
+  {
+    "Title": "Battle of Goliad",
+    "Type": "Battle",
+    "Date": "1836",
+    "Frequency": 57
+  },
+  {
+    "Title": "Sacred Band of Thebes",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 57
+  },
+  {
+    "Title": "Battle of Marston Moor",
+    "Type": "Battle",
+    "Date": "1644",
+    "Frequency": 56
+  },
+  {
+    "Title": "Janjaweed",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 56
+  },
+  {
+    "Title": "The Blitz",
+    "Type": "Operation",
+    "Date": "1940-1941",
+    "Frequency": 56
+  },
+  {
+    "Title": "Bacon's Rebellion",
+    "Type": "Uprising",
+    "Date": "1676",
+    "Frequency": 55
+  },
+  {
+    "Title": "Battle of Culloden Moor",
+    "Type": "Battle",
+    "Date": "1746",
+    "Frequency": 55
+  },
+  {
+    "Title": "Operation Sea Lion",
+    "Type": "Operation",
+    "Date": "1940",
+    "Frequency": 54
+  },
+  {
+    "Title": "Arab Revolt",
+    "Type": "War",
+    "Date": "1916-1918",
+    "Frequency": 53
+  },
+  {
+    "Title": "Battle of San Juan Hill",
+    "Type": "Battle",
+    "Date": "1898",
+    "Frequency": 53
+  },
+  {
+    "Title": "Treaty of New Echota",
+    "Type": "Treaty",
+    "Date": "1835",
+    "Frequency": 53
+  },
+  {
+    "Title": "Treaty of Waitangi",
+    "Type": "Treaty",
+    "Date": "1840",
+    "Frequency": 53
+  },
+  {
+    "Title": "Battle of Jutland",
+    "Type": "Battle",
+    "Date": "1916",
+    "Frequency": 52
+  },
+  {
+    "Title": "Battle of Moh�cs",
+    "Type": "Battle",
+    "Date": "1526",
+    "Frequency": 52
+  },
+  {
+    "Title": "Jacobite Rebellion of 1745",
+    "Type": "Uprising",
+    "Date": "1745-1746",
+    "Frequency": 52
+  },
+  {
+    "Title": "Maastricht Treaty",
+    "Type": "Treaty",
+    "Date": "1992",
+    "Frequency": 52
+  },
+  {
+    "Title": "Revolutions of 1848",
+    "Type": "Uprising",
+    "Date": "1848",
+    "Frequency": 52
+  },
+  {
+    "Title": "Battle of Ayacucho",
+    "Type": "Battle",
+    "Date": "1824",
+    "Frequency": 51
+  },
+  {
+    "Title": "Battle of Chickamauga",
+    "Type": "Battle",
+    "Date": "1863",
+    "Frequency": 51
+  },
+  {
+    "Title": "Chinese Civil War",
+    "Type": "War",
+    "Date": "1927-1949",
+    "Frequency": 51
+  },
+  {
+    "Title": "February Revolution of 1917",
+    "Type": "Uprising",
+    "Date": "1917",
+    "Frequency": 51
+  },
+  {
+    "Title": "Operation Urgent Fury",
+    "Type": "Operation",
+    "Date": "1983",
+    "Frequency": 51
+  },
+  {
+    "Title": "Seminole Wars",
+    "Type": "War",
+    "Date": "1817-1858",
+    "Frequency": 51
+  },
+  {
+    "Title": "Battle of Boyac�",
+    "Type": "Battle",
+    "Date": "1819",
+    "Frequency": 50
+  },
+  {
+    "Title": "Oslo Accords",
+    "Type": "Treaty",
+    "Date": "1993",
+    "Frequency": 50
+  },
+  {
+    "Title": "Quasi-War",
+    "Type": "War",
+    "Date": "1798-1800",
+    "Frequency": 50
+  },
+  {
+    "Title": "Revolution of 1905",
+    "Type": "Uprising",
+    "Date": "1905",
+    "Frequency": 50
+  },
+  {
+    "Title": "Third Servile War",
+    "Type": "War",
+    "Date": "73-71 BC",
+    "Frequency": 50
+  },
+  {
+    "Title": "Battle of Bemis Heights",
+    "Type": "Battle",
+    "Date": "1777",
+    "Frequency": 49
+  },
+  {
+    "Title": "Battle of Leyte Gulf",
+    "Type": "Battle",
+    "Date": "1944",
+    "Frequency": 49
+  },
+  {
+    "Title": "Convention of Kanagawa",
+    "Type": "Treaty",
+    "Date": "1854",
+    "Frequency": 49
+  },
+  {
+    "Title": "Battle of Guilford Courthouse",
+    "Type": "Battle",
+    "Date": "1781",
+    "Frequency": 48
+  },
+  {
+    "Title": "Battle of Marengo",
+    "Type": "Battle",
+    "Date": "1800",
+    "Frequency": 48
+  },
+  {
+    "Title": "Evian Accords",
+    "Type": "Treaty",
+    "Date": "1962",
+    "Frequency": 48
+  },
+  {
+    "Title": "First Sino-Japanese War",
+    "Type": "War",
+    "Date": "1894-1895",
+    "Frequency": 48
+  },
+  {
+    "Title": "Molotov-Ribbentrop Pact",
+    "Type": "Treaty",
+    "Date": "1939",
+    "Frequency": 48
+  },
+  {
+    "Title": "siege of Orleans",
+    "Type": "Battle",
+    "Date": "1428-1429",
+    "Frequency": 47
+  },
+  {
+    "Title": "101st Airborne Division",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 47
+  },
+  {
+    "Title": "Battle of Panipat",
+    "Type": "Battle",
+    "Date": "1526",
+    "Frequency": 47
+  },
+  {
+    "Title": "First Battle of the Marne",
+    "Type": "Battle",
+    "Date": "1914",
+    "Frequency": 47
+  },
+  {
+    "Title": "Great Game",
+    "Type": "Operation",
+    "Date": "late 19th c.",
+    "Frequency": 47
+  },
+  {
+    "Title": "Greek War of Independence",
+    "Type": "War",
+    "Date": "1821-1832",
+    "Frequency": 47
+  },
+  {
+    "Title": "Peninsula Campaign",
+    "Type": "Operation",
+    "Date": null,
+    "Frequency": 47
+  },
+  {
+    "Title": "Reconquista",
+    "Type": "Operation",
+    "Date": "c. 718-1492",
+    "Frequency": 47
+  },
+  {
+    "Title": "Treaties of Tilsit",
+    "Type": "Treaty",
+    "Date": "1807",
+    "Frequency": 47
+  },
+  {
+    "Title": "Treaty of Paris of 1783",
+    "Type": "Treaty",
+    "Date": "1783",
+    "Frequency": 46
+  },
+  {
+    "Title": "Afrika Korps",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 46
+  },
+  {
+    "Title": "Battle of Chacabuco",
+    "Type": "Battle",
+    "Date": "1817",
+    "Frequency": 46
+  },
+  {
+    "Title": "Battle of Stirling Bridge",
+    "Type": "Battle",
+    "Date": "1297",
+    "Frequency": 46
+  },
+  {
+    "Title": "Bear Flag Revolt",
+    "Type": "Uprising",
+    "Date": "1846",
+    "Frequency": 46
+  },
+  {
+    "Title": "First Opium War",
+    "Type": "War",
+    "Date": "1839-1842",
+    "Frequency": 46
+  },
+  {
+    "Title": "Hay-Bunau-Varilla Treaty",
+    "Type": "Treaty",
+    "Date": "1903",
+    "Frequency": 46
+  },
+  {
+    "Title": "Operation Barbarossa",
+    "Type": "Operation",
+    "Date": "1941",
+    "Frequency": 46
+  },
+  {
+    "Title": "Second Battle of Bull Run",
+    "Type": "Battle",
+    "Date": "1862",
+    "Frequency": 46
+  },
+  {
+    "Title": "Syrian Civil War",
+    "Type": "War",
+    "Date": "2011-",
+    "Frequency": 45
+  },
+  {
+    "Title": "Battle of Mobile Bay",
+    "Type": "Battle",
+    "Date": "1864",
+    "Frequency": 44
+  },
+  {
+    "Title": "Battle of Horseshoe Bend",
+    "Type": "Battle",
+    "Date": "1814",
+    "Frequency": 44
+  },
+  {
+    "Title": "Gallic Wars",
+    "Type": "War",
+    "Date": "58-51 BC",
+    "Frequency": 44
+  },
+  {
+    "Title": "Seven Weeks' War",
+    "Type": "War",
+    "Date": "1866",
+    "Frequency": 44
+  },
+  {
+    "Title": "Texas Revolution",
+    "Type": "War",
+    "Date": "1835-1836",
+    "Frequency": 43
+  },
+  {
+    "Title": "Albigensian crusade",
+    "Type": "Campaign",
+    "Date": "1209-1229",
+    "Frequency": 43
+  },
+  {
+    "Title": "Battle of Bouvines",
+    "Type": "Battle",
+    "Date": "1214",
+    "Frequency": 43
+  },
+  {
+    "Title": "Battle of Flodden Field",
+    "Type": "Battle",
+    "Date": "1513",
+    "Frequency": 43
+  },
+  {
+    "Title": "Battle of Isandiwana",
+    "Type": "Battle",
+    "Date": "1879",
+    "Frequency": 43
+  },
+  {
+    "Title": "Battle of Monmouth",
+    "Type": "Battle",
+    "Date": "1778",
+    "Frequency": 43
+  },
+  {
+    "Title": "Dorr's Rebellion",
+    "Type": "Uprising",
+    "Date": "1841-1842",
+    "Frequency": 43
+  },
+  {
+    "Title": "First Barons' War",
+    "Type": "War",
+    "Date": "1215-1217",
+    "Frequency": 43
+  },
+  {
+    "Title": "Pastry War",
+    "Type": "War",
+    "Date": "1838",
+    "Frequency": 43
+  },
+  {
+    "Title": "Red Turban Rebellion",
+    "Type": "Uprising",
+    "Date": "1351-1368",
+    "Frequency": 43
+  },
+  {
+    "Title": "Swiss Guard",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 43
+  },
+  {
+    "Title": "Treaty of Verdun",
+    "Type": "Treaty",
+    "Date": "843",
+    "Frequency": 43
+  },
+  {
+    "Title": "Battle of Hampton Roads",
+    "Type": "Battle",
+    "Date": "1862",
+    "Frequency": 42
+  },
+  {
+    "Title": "Cristero War",
+    "Type": "War",
+    "Date": "1926-1929",
+    "Frequency": 42
+  },
+  {
+    "Title": "Satsuma Rebellion",
+    "Type": "Uprising",
+    "Date": "1877",
+    "Frequency": 42
+  },
+  {
+    "Title": "1979 Soviet invasion of Afghanistan",
+    "Type": "War",
+    "Date": "1979-1989",
+    "Frequency": 40
+  },
+  {
+    "Title": "Battle of Blenheim",
+    "Type": "Battle",
+    "Date": "1704",
+    "Frequency": 40
+  },
+  {
+    "Title": "Entebbe Raid",
+    "Type": "Operation",
+    "Date": "1976",
+    "Frequency": 40
+  },
+  {
+    "Title": "First Battle of Panipat",
+    "Type": "Battle",
+    "Date": "1526",
+    "Frequency": 40
+  },
+  {
+    "Title": "Nika Riots",
+    "Type": "Uprising",
+    "Date": "532",
+    "Frequency": 40
+  },
+  {
+    "Title": "Schlieffen Plan",
+    "Type": "Operation",
+    "Date": "1914",
+    "Frequency": 40
+  },
+  {
+    "Title": "Western Front",
+    "Type": "Operation",
+    "Date": "1914-1918",
+    "Frequency": 40
+  },
+  {
+    "Title": "Battle of Asculum",
+    "Type": "Battle",
+    "Date": "279 BC",
+    "Frequency": 39
+  },
+  {
+    "Title": "Battle of Hattin",
+    "Type": "Battle",
+    "Date": "1187",
+    "Frequency": 39
+  },
+  {
+    "Title": "Battle of Manzikert",
+    "Type": "Battle",
+    "Date": "1071",
+    "Frequency": 39
+  },
+  {
+    "Title": "Division del Norte",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 39
+  },
+  {
+    "Title": "Iran-Iraq War",
+    "Type": "War",
+    "Date": "1980-1988",
+    "Frequency": 39
+  },
+  {
+    "Title": "Treaty of San Stefano",
+    "Type": "Treaty",
+    "Date": "1878",
+    "Frequency": 39
+  },
+  {
+    "Title": "Treaty of Shimonoseki",
+    "Type": "Treaty",
+    "Date": "1895",
+    "Frequency": 39
+  },
+  {
+    "Title": "War of Jenkins' Ear",
+    "Type": "War",
+    "Date": "1739-1742",
+    "Frequency": 39
+  },
+  {
+    "Title": "First Punic War",
+    "Type": "War",
+    "Date": "264-241 BC",
+    "Frequency": 38
+  },
+  {
+    "Title": "Soccer War",
+    "Type": "War",
+    "Date": "1969",
+    "Frequency": 38
+  },
+  {
+    "Title": "Battle of White Mountain",
+    "Type": "Battle",
+    "Date": "1620",
+    "Frequency": 37
+  },
+  {
+    "Title": "Kellogg-Briand Pact",
+    "Type": "Treaty",
+    "Date": "1928",
+    "Frequency": 37
+  },
+  {
+    "Title": "Pusan Perimeter",
+    "Type": "Battle",
+    "Date": "1950",
+    "Frequency": 37
+  },
+  {
+    "Title": "Siege of Sevastopol",
+    "Type": "Battle",
+    "Date": "1854-1855",
+    "Frequency": 37
+  },
+  {
+    "Title": "War of the Reform",
+    "Type": "War",
+    "Date": "1857-1861",
+    "Frequency": 37
+  },
+  {
+    "Title": "Battle of Kursk",
+    "Type": "Battle",
+    "Date": "1943",
+    "Frequency": 36
+  },
+  {
+    "Title": "November Uprising of 1830",
+    "Type": "Uprising",
+    "Date": "1830-1831",
+    "Frequency": 36
+  },
+  {
+    "Title": "Rose Revolution",
+    "Type": "Uprising",
+    "Date": "2003",
+    "Frequency": 36
+  },
+  {
+    "Title": "Battle of Carabobo",
+    "Type": "Battle",
+    "Date": "1821",
+    "Frequency": 35
+  },
+  {
+    "Title": "Battle of Cerro Gordo",
+    "Type": "Battle",
+    "Date": "1847",
+    "Frequency": 35
+  },
+  {
+    "Title": "Battle of Falkirk",
+    "Type": "Battle",
+    "Date": "1298",
+    "Frequency": 35
+  },
+  {
+    "Title": "Battle of Lexington",
+    "Type": "Battle",
+    "Date": "1775",
+    "Frequency": 35
+  },
+  {
+    "Title": "Cuban Revolution",
+    "Type": "Uprising",
+    "Date": "1959",
+    "Frequency": 35
+  },
+  {
+    "Title": "Eighty Years' War",
+    "Type": "War",
+    "Date": "1568-1648",
+    "Frequency": 35
+  },
+  {
+    "Title": "First Barbary War",
+    "Type": "War",
+    "Date": "1801-1805",
+    "Frequency": 35
+  },
+  {
+    "Title": "Ionian revolt",
+    "Type": "Uprising",
+    "Date": "1801-1805",
+    "Frequency": 35
+  },
+  {
+    "Title": "Livonian War",
+    "Type": "War",
+    "Date": "1558-1583",
+    "Frequency": 35
+  },
+  {
+    "Title": "Battle of Edington",
+    "Type": "Battle",
+    "Date": "878",
+    "Frequency": 22
+  },
+  {
+    "Title": "Battle of Five Forks",
+    "Type": "Battle",
+    "Date": "1865",
+    "Frequency": 22
+  },
+  {
+    "Title": "Battle of Sluys",
+    "Type": "Battle",
+    "Date": "1340",
+    "Frequency": 22
+  },
+  {
+    "Title": "Brigade 2506",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 22
+  },
+  {
+    "Title": "Geneva Accords",
+    "Type": "Treaty",
+    "Date": "1954",
+    "Frequency": 22
+  },
+  {
+    "Title": "Hay-Pauncefote Treaty",
+    "Type": "Treaty",
+    "Date": "1901",
+    "Frequency": 22
+  },
+  {
+    "Title": "Indian Wars",
+    "Type": "War",
+    "Date": "1622-1890",
+    "Frequency": 22
+  },
+  {
+    "Title": "Shimabara Rebellion",
+    "Type": "Uprising",
+    "Date": "1637-1638",
+    "Frequency": 22
+  },
+  {
+    "Title": "Battle of Badr",
+    "Type": "Battle",
+    "Date": "624",
+    "Frequency": 21
+  },
+  {
+    "Title": "Battle of Goose Green",
+    "Type": "Battle",
+    "Date": "1982",
+    "Frequency": 21
+  },
+  {
+    "Title": "Battle of the Chesapeake",
+    "Type": "Battle",
+    "Date": "1781",
+    "Frequency": 21
+  },
+  {
+    "Title": "Battle of Yellow Tavern",
+    "Type": "Battle",
+    "Date": "1864",
+    "Frequency": 21
+  },
+  {
+    "Title": "Bloody Week",
+    "Type": "Operation",
+    "Date": "1871",
+    "Frequency": 21
+  },
+  {
+    "Title": "Boudicca's Revolt",
+    "Type": "Uprising",
+    "Date": "60-61",
+    "Frequency": 21
+  },
+  {
+    "Title": "Chinese Revolution",
+    "Type": "Uprising",
+    "Date": "1911-1912",
+    "Frequency": 21
+  },
+  {
+    "Title": "code talkers",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 21
+  },
+  {
+    "Title": "Eighth Crusade",
+    "Type": "Campaign",
+    "Date": "1270",
+    "Frequency": 21
+  },
+  {
+    "Title": "Fabian strategy",
+    "Type": "Operation",
+    "Date": "217 BC",
+    "Frequency": 21
+  },
+  {
+    "Title": "First U.S. Army Group",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 21
+  },
+  {
+    "Title": "Operation Desert Shield",
+    "Type": "Operation",
+    "Date": "1990-1991",
+    "Frequency": 21
+  },
+  {
+    "Title": "Operation Neptune Spear",
+    "Type": "Operation",
+    "Date": "2011",
+    "Frequency": 21
+  },
+  {
+    "Title": "Queen Anne's War",
+    "Type": "War",
+    "Date": "1702-1713",
+    "Frequency": 21
+  },
+  {
+    "Title": "Social War",
+    "Type": "War",
+    "Date": "91-88 BC",
+    "Frequency": 21
+  },
+  {
+    "Title": "Treaties of Velasco",
+    "Type": "Treaty",
+    "Date": "1836",
+    "Frequency": 21
+  },
+  {
+    "Title": "Treaty of Washington",
+    "Type": "Treaty",
+    "Date": "1871",
+    "Frequency": 21
+  },
+  {
+    "Title": "U.S. Army Rangers",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 21
+  },
+  {
+    "Title": "1529 siege of Vienna",
+    "Type": "Operation",
+    "Date": "1529",
+    "Frequency": 20
+  },
+  {
+    "Title": "1802 Treaty of Amiens",
+    "Type": "Treaty",
+    "Date": "1802",
+    "Frequency": 20
+  },
+  {
+    "Title": "Battle of Friedland",
+    "Type": "Battle",
+    "Date": "1807",
+    "Frequency": 20
+  },
+  {
+    "Title": "Battle of Khe Sanh",
+    "Type": "Battle",
+    "Date": "1968",
+    "Frequency": 20
+  },
+  {
+    "Title": "Battle of Talas",
+    "Type": "Battle",
+    "Date": "751",
+    "Frequency": 20
+  },
+  {
+    "Title": "Battle of the Alma",
+    "Type": "Battle",
+    "Date": "1854",
+    "Frequency": 20
+  },
+  {
+    "Title": "First Seminole War",
+    "Type": "War",
+    "Date": "1814-1819",
+    "Frequency": 20
+  },
+  {
+    "Title": "GATT",
+    "Type": "Treaty",
+    "Date": "1947",
+    "Frequency": 20
+  },
+  {
+    "Title": "Jacquerie",
+    "Type": "Uprising",
+    "Date": "1358",
+    "Frequency": 20
+  },
+  {
+    "Title": "Jasmine Revolution",
+    "Type": "Uprising",
+    "Date": "2010-2011",
+    "Frequency": 20
+  },
+  {
+    "Title": "Operation Eagle Claw",
+    "Type": "Operation",
+    "Date": "1980",
+    "Frequency": 20
+  },
+  {
+    "Title": "Saint Patrick's Battalion",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 20
+  },
+  {
+    "Title": "Trans-Pacific Partnership",
+    "Type": "Treaty",
+    "Date": "2016",
+    "Frequency": 20
+  },
+  {
+    "Title": "Treaty of Anc�n",
+    "Type": "Treaty",
+    "Date": "1883",
+    "Frequency": 20
+  },
+  {
+    "Title": "War of the Bavarian Succession",
+    "Type": "War",
+    "Date": "1778-1779",
+    "Frequency": 20
+  },
+  {
+    "Title": "1922 Treaty of Rapallo",
+    "Type": "Treaty",
+    "Date": "1922",
+    "Frequency": 19
+  },
+  {
+    "title": "304th New York Infantry Regiment",
+    "type": "Military Unit",
+    "date": "1895",
+    "frequency": "19"
+  },
+  {
+    "title": "Admirable Campaign",
+    "type": "Operation",
+    "date": "1813",
+    "frequency": "19"
+  },
+  {
+    "title": "An Lushan Rebellion",
+    "type": "Uprising",
+    "date": "755-763",
+    "frequency": "19"
+  },
+  {
+    "title": "Battle of Missionary Ridge",
+    "type": "Battle",
+    "date": "1863",
+    "frequency": "19"
+  },
+  {
+    "title": "Battle of Vitoria",
+    "type": "Battle",
+    "date": "1813",
+    "frequency": "19"
+  },
+  {
+    "title": "Battle of Zela",
+    "type": "Battle",
+    "date": "47 BC",
+    "frequency": "19"
+  },
+  {
+    "title": "Dayton Accords",
+    "type": "Treaty",
+    "date": "1995",
+    "frequency": "19"
+  },
+  {
+    "title": "First Fleet",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": "19"
+  },
+  {
+    "title": "Kargil War",
+    "type": "War",
+    "date": "1999",
+    "frequency": "19"
+  },
+  {
+    "title": "Lisbon Treaty",
+    "type": "Treaty",
+    "date": "2007",
+    "frequency": "19"
+  },
+  {
+    "title": "Overland Campaign",
+    "type": "Campaign",
+    "date": "1864",
+    "frequency": "19"
+  },
+  {
+    "title": "Ten Years' War",
+    "type": "War",
+    "date": "1868-1878",
+    "frequency": "19"
+  },
+  {
+    "title": "Treaty of Br�tigny",
+    "type": "Treaty",
+    "date": "1360",
+    "frequency": "19"
+  },
+  {
+    "title": "Treaty of Frankfurt",
+    "type": "Treaty",
+    "date": "1871",
+    "frequency": "19"
+  },
+  {
+    "title": "U.S. Fifth Flect",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": "19"
+  },
+  {
+    "title": "1862 Shenandoah Valley Campaign",
+    "type": "Operation",
+    "date": "1862",
+    "frequency": "18"
+  },
+  {
+    "title": "1915 Treaty of London",
+    "type": "Treaty",
+    "date": "1915",
+    "frequency": "18"
+  },
+  {
+    "title": "Australia and New Zealand Army Corps",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": "18"
+  },
+  {
+    "title": "Battle of Germantown",
+    "type": "Battle",
+    "date": "1777",
+    "frequency": "18"
+  },
+  {
+    "title": "Battle of Kirina",
+    "type": "Battle",
+    "date": "c. 1235",
+    "frequency": "18"
+  },
+  {
+    "title": "Battle of Lake Trasimene",
+    "type": "Battle",
+    "date": "217 BC",
+    "frequency": "18"
+  },
+  {
+    "title": "Battle of Spotsylvania Court House",
+    "type": "Battle",
+    "date": "1864",
+    "frequency": "18"
+  },
+  {
+    "title": "Battle of the Crater",
+    "type": "Battle",
+    "date": "1864",
+    "frequency": "18"
+  },
+  {
+    "title": "Battle of the Masurian Lakes",
+    "type": "Battle",
+    "date": "1914",
+    "frequency": "18"
+  },
+  {
+    "title": "Caste War",
+    "type": "War",
+    "date": "1847-1901",
+    "frequency": "18"
+  },
+  {
+    "title": "Libyan Civil War",
+    "type": "War",
+    "date": "2011",
+    "frequency": "18"
+  },
+  {
+    "title": "Napoleon's invasion of Russia",
+    "type": "Operation",
+    "date": "1812",
+    "frequency": "18"
+  },
+  {
+    "title": "Nat Turner's Rebellion",
+    "type": "Uprising",
+    "date": "1831",
+    "frequency": "18"
+  },
+  {
+    "title": "Operation Vijay",
+    "type": "Operation",
+    "date": "1961",
+    "frequency": "18"
+  },
+  {
+    "title": "Schengen Agreement",
+    "type": "Treaty",
+    "date": "1985",
+    "frequency": "18"
+  },
+  {
+    "title": "Sykes-Picot Agreement",
+    "type": "Treaty",
+    "date": "1916",
+    "frequency": "18"
+  },
+  {
+    "title": "Abraham Lincoln Brigade",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": "17"
+  },
+  {
+    "title": "Battle of Ain Jalut",
+    "type": "Battle",
+    "date": "1260",
+    "frequency": "17"
+  },
+  {
+    "title": "Battle of Celaya",
+    "type": "Battle",
+    "date": "1915",
+    "frequency": "17"
+  },
+  {
+    "title": "Battle of Edgehill",
+    "type": "Battle",
+    "date": "1642",
+    "frequency": "17"
+  },
+  {
+    "title": "Battle of Grunwald",
+    "type": "Battle",
+    "date": "1410",
+    "frequency": "17"
+  },
+  {
+    "title": "Battle of Long Island",
+    "type": "Battle",
+    "date": "1776",
+    "frequency": "17"
+  },
+  {
+    "title": "Battle of Muhlberg",
+    "type": "Battle",
+    "date": "1547",
+    "frequency": "17"
+  },
+  {
+    "title": "Battle of the Trench",
+    "type": "Battle",
+    "date": "627",
+    "frequency": "17"
+  },
+  {
+    "title": "Battle of Worcester",
+    "type": "Battle",
+    "date": "1651",
+    "frequency": "17"
+  },
+  {
+    "title": "German invasion of Poland",
+    "type": "Operation",
+    "date": "1939",
+    "frequency": "17"
+  },
+  {
+    "title": "Hunters of the Alps",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": "17"
+  },
+  {
+    "title": "Interahamwe",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": "17"
+  },
+  {
+    "title": "Irish Rebellion of 1798",
+    "type": "Uprising",
+    "date": "1798",
+    "frequency": "17"
+  },
+  {
+    "title": "Mfecane",
+    "type": "War",
+    "date": "c. 1815-1840",
+    "frequency": "17"
+  },
+  {
+    "Title": "Operation Enduring Freedom",
+    "Type": "Operation",
+    "Date": "2001-",
+    "Frequency": 17
+  },
+  {
+    "Title": "Operation Mongoose",
+    "Type": "Campaign",
+    "Date": "1961-1962",
+    "Frequency": 17
+  },
+  {
+    "Title": "Operation Valkyrie",
+    "Type": "Operation",
+    "Date": "1944",
+    "Frequency": 17
+  },
+  {
+    "Title": "Siege of Petersburg",
+    "Type": "Battle",
+    "Date": "1864-1865",
+    "Frequency": 17
+  },
+  {
+    "Title": "Treaty of Trianon",
+    "Type": "Treaty",
+    "Date": "1920",
+    "Frequency": 17
+  },
+  {
+    "Title": "U.S. Third Fleet",
+    "Type": "Military Unit",
+    "Date": "c. 1524 to 1648",
+    "Frequency": 17
+  },
+  {
+    "Title": "Wars of Religion",
+    "Type": "War",
+    "Date": null,
+    "Frequency": 17
+  },
+  {
+    "Title": "Warsaw ghetto uprising",
+    "Type": "Uprising",
+    "Date": "1943",
+    "Frequency": 17
+  },
+  {
+    "Title": "Yemeni Civil War",
+    "Type": "War",
+    "Date": "2015-",
+    "Frequency": 17
+  },
+  {
+    "Title": "Battle of Batoche",
+    "Type": "Battle",
+    "Date": "1885",
+    "Frequency": 16
+  },
+  {
+    "Title": "Battle of Fair Oaks",
+    "Type": "Battle",
+    "Date": "1862",
+    "Frequency": 16
+  },
+  {
+    "Title": "Battle of Karbala",
+    "Type": "Battle",
+    "Date": "680",
+    "Frequency": 16
+  },
+  {
+    "Title": "Battle of Ligny",
+    "Type": "Battle",
+    "Date": "1815",
+    "Frequency": 16
+  },
+  {
+    "Title": "Battle of Malplaquet",
+    "Type": "Battle",
+    "Date": "1709",
+    "Frequency": 16
+  },
+  {
+    "Title": "Battle of Passchendaele",
+    "Type": "Battle",
+    "Date": "1917",
+    "Frequency": 16
+  },
+  {
+    "Title": "Battle of Salamanca",
+    "Type": "Battle",
+    "Date": "1812",
+    "Frequency": 16
+  },
+  {
+    "Title": "Battle of Sphacteria",
+    "Type": "Battle",
+    "Date": "425 BC",
+    "Frequency": 16
+  },
+  {
+    "Title": "Battle of Ulundi",
+    "Type": "Battle",
+    "Date": "1879",
+    "Frequency": 16
+  },
+  {
+    "Title": "Iran nuclear deal",
+    "Type": "Treaty",
+    "Date": "2015",
+    "Frequency": 16
+  },
+  {
+    "Title": "Lebanese Civil War",
+    "Type": "War",
+    "Date": "1975-1990",
+    "Frequency": 16
+  },
+  {
+    "Title": "Onin War",
+    "Type": "War",
+    "Date": "1467-1477",
+    "Frequency": 16
+  },
+  {
+    "Title": "Oregon Treaty",
+    "Type": "Treaty",
+    "Date": "1846",
+    "Frequency": 16
+  },
+  {
+    "Title": "Pilgrimage of Grace",
+    "Type": "Uprising",
+    "Date": "1536",
+    "Frequency": 16
+  },
+  {
+    "Title": "Pinckney's Treaty",
+    "Type": "Treaty",
+    "Date": "1795",
+    "Frequency": 16
+  },
+  {
+    "Title": "Red Cloud's War",
+    "Type": "War",
+    "Date": "1866-1868",
+    "Frequency": 16
+  },
+  {
+    "Title": "Regulator Movement",
+    "Type": "Uprising",
+    "Date": "c. 1760-1771",
+    "Frequency": 16
+  },
+  {
+    "Title": "Russo-Turkish Wars",
+    "Type": "War",
+    "Date": "1568-1918",
+    "Frequency": 16
+  },
+  {
+    "Title": "Soweto riots",
+    "Type": "Uprising",
+    "Date": "1976",
+    "Frequency": 16
+  },
+  {
+    "Title": "Waffen SS",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 16
+  },
+  {
+    "Title": "War of the Polish Succession",
+    "Type": "War",
+    "Date": "1733-1738",
+    "Frequency": 15
+  },
+  {
+    "Title": "20th Maine",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 15
+  },
+  {
+    "Title": "Autumn Harvest Uprising",
+    "Type": "Uprising",
+    "Date": "1927",
+    "Frequency": 15
+  },
+  {
+    "Title": "Battle of Blood River",
+    "Type": "Battle",
+    "Date": "1838",
+    "Frequency": 15
+  },
+  {
+    "Title": "Battle of Gravelines",
+    "Type": "Battle",
+    "Date": "1588",
+    "Frequency": 15
+  },
+  {
+    "Title": "Battle of Koniggratz",
+    "Type": "Battle",
+    "Date": "1866",
+    "Frequency": 15
+  },
+  {
+    "Title": "Battle of Mollwitz",
+    "Type": "Battle",
+    "Date": "1741",
+    "Frequency": 15
+  },
+  {
+    "Title": "Battle of Mukden",
+    "Type": "Battle",
+    "Date": "1905",
+    "Frequency": 15
+  },
+  {
+    "Title": "Battle of Quatre Bras",
+    "Type": "Battle",
+    "Date": "1815",
+    "Frequency": 15
+  },
+  {
+    "Title": "Bishops' Wars",
+    "Type": "War",
+    "Date": "1639-1640",
+    "Frequency": 15
+  },
+  {
+    "Title": "Great Swamp Fight",
+    "Type": "Battle",
+    "Date": "1675",
+    "Frequency": 15
+  },
+  {
+    "Title": "Jugurthine War",
+    "Type": "War",
+    "Date": "112-105 BC",
+    "Frequency": 15
+  },
+  {
+    "Title": "Kronstadt Rebellion",
+    "Type": "Uprising",
+    "Date": "1921",
+    "Frequency": 15
+  },
+  {
+    "Title": "Ogaden War",
+    "Type": "War",
+    "Date": "1977-1978",
+    "Frequency": 15
+  },
+  {
+    "Title": "Operation El Dorado Canyon",
+    "Type": "Operation",
+    "Date": "1986",
+    "Frequency": 15
+  },
+  {
+    "Title": "Pequot War",
+    "Type": "War",
+    "Date": "1634-1638",
+    "Frequency": 15
+  },
+  {
+    "Title": "Republican Guard",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 15
+  },
+  {
+    "Title": "Rif War",
+    "Type": "War",
+    "Date": "1920-1926",
+    "Frequency": 15
+  },
+  {
+    "Title": "Second Battle of El Alamein",
+    "Type": "Battle",
+    "Date": "1942",
+    "Frequency": 15
+  },
+  {
+    "Title": "Third Treaty of San Ildefonso",
+    "Type": "Treaty",
+    "Date": "1800",
+    "Frequency": 15
+  },
+  {
+    "Title": "Treaty of Wallingford",
+    "Type": "Treaty",
+    "Date": "1153",
+    "Frequency": 15
+  },
+  {
+    "Title": "Tulip Revolution",
+    "Type": "Uprising",
+    "Date": "2005",
+    "Frequency": 15
+  },
+  {
+    "Title": "Unit 731",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 15
+  },
+  {
+    "Title": "Wyatt's Rebellion",
+    "Type": "Uprising",
+    "Date": "1554",
+    "Frequency": 14
+  },
+  {
+    "Title": "Battle of Ipsus",
+    "Type": "Battle",
+    "Date": "301 BC",
+    "Frequency": 14
+  },
+  {
+    "Title": "Battle of Queenston Heights",
+    "Type": "Battle",
+    "Date": "1812",
+    "Frequency": 14
+  },
+  {
+    "Title": "Battle of Rossbach",
+    "Type": "Battle",
+    "Date": "1757",
+    "Frequency": 14
+  },
+  {
+    "Title": "Battle of the Monongahela",
+    "Type": "Battle",
+    "Date": "1755",
+    "Frequency": 14
+  },
+  {
+    "Title": "Battle of the Pyramids",
+    "Type": "Battle",
+    "Date": "1798",
+    "Frequency": 14
+  },
+  {
+    "Title": "Battle of the Zab",
+    "Type": "Battle",
+    "Date": "750",
+    "Frequency": 14
+  },
+  {
+    "Title": "Continuation War",
+    "Type": "War",
+    "Date": "1941-1944",
+    "Frequency": 14
+  },
+  {
+    "Title": "French Wars of Religion",
+    "Type": "War",
+    "Date": "1562-1598",
+    "Frequency": 14
+  },
+  {
+    "Title": "King George's War",
+    "Type": "War",
+    "Date": "1744-1748",
+    "Frequency": 14
+  },
+  {
+    "Title": "Marcomannic Wars",
+    "Type": "War",
+    "Date": "c. 166-180",
+    "Frequency": 14
+  },
+  {
+    "Title": "Operation Frequent Wind",
+    "Type": "Operation",
+    "Date": "1975",
+    "Frequency": 14
+  },
+  {
+    "Title": "Revolt of the Sergeants",
+    "Type": "Uprising",
+    "Date": "1933",
+    "Frequency": 14
+  },
+  {
+    "Title": "Royal Marines",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 14
+  },
+  {
+    "Title": "Second Barons' War",
+    "Type": "War",
+    "Date": "1264-1267",
+    "Frequency": 14
+  },
+  {
+    "Title": "Second Kappel War",
+    "Type": "War",
+    "Date": "1531",
+    "Frequency": 14
+  },
+  {
+    "Title": "Siege of Mafeking",
+    "Type": "Operation",
+    "Date": "1899-1900",
+    "Frequency": 14
+  },
+  {
+    "Title": "Toyota War",
+    "Type": "War",
+    "Date": "1986-1987",
+    "Frequency": 14
+  },
+  {
+    "Title": "U.S. First Army",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 14
+  },
+  {
+    "Title": "U.S. Seventh Army",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 14
+  },
+  {
+    "Title": "Union of Lublin",
+    "Type": "Treaty",
+    "Date": "1569",
+    "Frequency": 14
+  },
+  {
+    "Title": "Uruguayan Civil War",
+    "Type": "War",
+    "Date": "1839-1851",
+    "Frequency": 14
+  },
+  {
+    "Title": "War of a Thousand Days",
+    "Type": "War",
+    "Date": "1899-1902",
+    "Frequency": 14
+  },
+  {
+    "Title": "War of Scottish Independence",
+    "Type": "War",
+    "Date": "1296-1328",
+    "Frequency": 14
+  },
+  {
+    "Title": "White Lotus rebellion",
+    "Type": "Uprising",
+    "Date": "1796-1804",
+    "Frequency": 13
+  },
+  {
+    "Title": "10th United States Cavalry",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 13
+  },
+  {
+    "Title": "Battle of Assaye",
+    "Type": "Battle",
+    "Date": "1803",
+    "Frequency": 13
+  },
+  {
+    "Title": "Battle of Carchemish",
+    "Type": "Battle",
+    "Date": "605 BC",
+    "Frequency": 13
+  },
+  {
+    "Title": "Battle of Chattanooga",
+    "Type": "Battle",
+    "Date": "1863",
+    "Frequency": 13
+  },
+  {
+    "Title": "Battle of Fort McHenry",
+    "Type": "Battle",
+    "Date": "1814",
+    "Frequency": 13
+  },
+  {
+    "Title": "Battle of Ramillies",
+    "Type": "Battle",
+    "Date": "1706",
+    "Frequency": 13
+  },
+  {
+    "Title": "Battle of Resaca de la Palma",
+    "Type": "Battle",
+    "Date": "1846",
+    "Frequency": 13
+  },
+  {
+    "Title": "Battle of Thapsus",
+    "Type": "Battle",
+    "Date": "46 BC",
+    "Frequency": 13
+  },
+  {
+    "Title": "Battle of the Calder�n Bridge",
+    "Type": "Battle",
+    "Date": "1811",
+    "Frequency": 13
+  },
+  {
+    "Title": "Battle of Yamen",
+    "Type": "Battle",
+    "Date": "1279",
+    "Frequency": 13
+  },
+  {
+    "Title": "Dieppe Raid",
+    "Type": "Operation",
+    "Date": "1942",
+    "Frequency": 13
+  },
+  {
+    "Title": "Gran Sasso Raid",
+    "Type": "Operation",
+    "Date": "1943",
+    "Frequency": "13"
+  },
+  {
+    "Title": "Grupo Colina",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": "13"
+  },
+  {
+    "Title": "Imperial Guard",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": "13"
+  },
+  {
+    "Title": "Jagdgeschwader 1",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": "13"
+  },
+  {
+    "Title": "Maccabean revolt",
+    "Type": "War",
+    "Date": "167-160 BC",
+    "Frequency": "13"
+  },
+  {
+    "Title": "Mongol invasion of Japan",
+    "Type": "Operation",
+    "Date": "1274-1281",
+    "Frequency": "13"
+  },
+  {
+    "Title": "Mud March",
+    "Type": "Operation",
+    "Date": "1863",
+    "Frequency": "13"
+  },
+  {
+    "Title": "Plan 17",
+    "Type": "Operation",
+    "Date": "1914",
+    "Frequency": "13"
+  },
+  {
+    "Title": "SEAL Team Six",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": "13"
+  },
+  {
+    "Title": "Second Battle of Panipat",
+    "Type": "Battle",
+    "Date": "1556",
+    "Frequency": "13"
+  },
+  {
+    "Title": "Anti-Ballistic Missile Treaty",
+    "Type": "Treaty",
+    "Date": "1972",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of Churubusco",
+    "Type": "Battle",
+    "Date": "1847",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of Derna",
+    "Type": "Battle",
+    "Date": "1805",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of Gergovia",
+    "Type": "Battle",
+    "Date": "52 BC",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of Jonesborough",
+    "Type": "Battle",
+    "Date": "1864",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of Kosovo",
+    "Type": "Battle",
+    "Date": "1389",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of Mogadishu",
+    "Type": "Battle",
+    "Date": "1993",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of Oudenarde",
+    "Type": "Battle",
+    "Date": "1708",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of Rancagua",
+    "Type": "Battle",
+    "Date": "1814",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of Sedgemoor",
+    "Type": "Battle",
+    "Date": "1685",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of Stillman's Run",
+    "Type": "Battle",
+    "Date": "1832",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of the Dunes",
+    "Type": "Battle",
+    "Date": "1658",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of the Great Meadows",
+    "Type": "Battle",
+    "Date": "1754",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Battle of Vouill�",
+    "Type": "Battle",
+    "Date": "507",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Bosnian War",
+    "Type": "War",
+    "Date": "1992-1995",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Delta Force",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": "12"
+  },
+  {
+    "Title": "Freikorps",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": "12"
+  },
+  {
+    "Title": "Glendower's Rebellion",
+    "Type": "Uprising",
+    "Date": "1400-1415",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Hay-Herr�n Treaty",
+    "Type": "Treaty",
+    "Date": "1903",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Italian Wars",
+    "Type": "War",
+    "Date": "1494-1559",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Limited Nuclear Test Ban Treaty",
+    "Type": "Treaty",
+    "Date": "1963",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Operation Chromite",
+    "Type": "Operation",
+    "Date": "1950",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Operation Downfall",
+    "Type": "Operation",
+    "Date": "1945-1946",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Operation Vengeance",
+    "Type": "Operation",
+    "Date": "1943",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Penobscot Expedition",
+    "Type": "Operation",
+    "Date": "1779",
+    "Frequency": "12"
+  },
+  {
+    "Title": "siege of La Rochelle",
+    "Type": "Operation",
+    "Date": "1627-1628",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Treaty of C�rdoba",
+    "Type": "Treaty",
+    "Date": "1821",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Treaty of Nerchinsk",
+    "Type": "Treaty",
+    "Date": "1689",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Twelfth U.S. Army Group",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": "12"
+  },
+  {
+    "Title": "Tyrone's Rebellion",
+    "Type": "Uprising",
+    "Date": "1594-1603",
+    "Frequency": "12"
+  },
+  {
+    "Title": "U.S. Eighth Army",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": "12"
+  },
+  {
+    "Title": "War of the League of Cambrai",
+    "Type": "War",
+    "Date": "1508-1516",
+    "Frequency": "12"
+  },
+  {
+    "Title": "World War III",
+    "Type": "War",
+    "Date": "?",
+    "Frequency": "12"
+  },
+  {
+    "Title": "Anglo-Dutch Wars",
+    "Type": "War",
+    "Date": "1652-1674",
+    "Frequency": "11"
+  },
+  {
+    "Title": "Balkan Wars",
+    "Type": "War",
+    "Date": "1912-1913",
+    "Frequency": "11"
+  },
+  {
+    "Title": "Battle of Berlin",
+    "Type": "Battle",
+    "Date": "1945",
+    "Significance": "Soviet assault that ensured the downfall of the Third Reich",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Chaldiran",
+    "Type": "Battle",
+    "Date": "1514",
+    "Significance": "Ottoman victory over Safavid Persia",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Champion Hill",
+    "Type": "Battle",
+    "Date": "1863",
+    "Significance": "Ulysses S. Grant's victory that sealed the fate of Vicksburg",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Clontarf",
+    "Type": "Battle",
+    "Date": "1014",
+    "Significance": "Irish high-king Brian Boru was killed in this victory over the Vikings",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Dan-no-ura",
+    "Type": "Battle",
+    "Date": "1185",
+    "Significance": "The Minamoto clan defeated the Taira in this Japanese naval battle",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of El Caney",
+    "Type": "Battle",
+    "Date": "1898",
+    "Significance": "Took place simultaneous with the nearby assault on San Juan Hill",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Eutaw Springs",
+    "Type": "Battle",
+    "Date": "1781",
+    "Significance": "Indecisive clash between Britain and revolutionaries in South Carolina",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Evesham",
+    "Type": "Battle",
+    "Date": "1265",
+    "Significance": "Simon de Montfort was killed at this battle of the Second Barons' War",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Flamborough Head",
+    "Type": "Battle",
+    "Date": "1779",
+    "Significance": "John Paul Jones's victory over the HMS Serapis",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Guadalcanal",
+    "Type": "Battle",
+    "Date": "1942",
+    "Significance": "U.S. Marine landing on a Japanese-held island in the Solomons",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Kasserine Pass",
+    "Type": "Battle",
+    "Date": "1943",
+    "Significance": "Rommel's surprise attack on unprepared American troops in Tunisia",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Las Guasimas",
+    "Type": "Battle",
+    "Date": "1898",
+    "Significance": "The first Spanish-American battle fought by the Rough Riders",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Pichincha",
+    "Type": "Battle",
+    "Date": "1822",
+    "Significance": "Antonio Jose de Sucre's victory on a volcano near Quito, Ecuador",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Prestonpans",
+    "Type": "Battle",
+    "Date": "1745",
+    "Significance": "Bonnie Prince Charlie's \"Highland charge\" smashed a British army",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Riachuelo",
+    "Type": "Battle",
+    "Date": "1865",
+    "Significance": "Paraguay lost this naval battle in the War of the Triple Alliance",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Soissons",
+    "Type": "Battle",
+    "Date": "486",
+    "Significance": "Clovis's Franks ended Roman provincial rule in northern Gaul",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Towton",
+    "Type": "Battle",
+    "Date": "1461",
+    "Significance": "This battle fought in Yorkshire was the bloodiest of the Wars of the Roses",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of Watling Street",
+    "Type": "Battle",
+    "Date": "61 AD",
+    "Significance": "Roman victory in Britain over rebel queen Boudicca of the Iceni",
+    "Freq": 11
+  },
+  {
+    "Title": "Battle of York",
+    "Type": "Battle",
+    "Date": "1813",
+    "Significance": "Zebulon Pike was killed attacking the city of Toronto",
+    "Freq": 11
+  },
+  {
+    "Title": "Biafran War",
+    "Type": "War",
+    "Date": "1967-1970",
+    "Significance": "Nigerian civil conflict between Ibo and Hausa factions",
+    "Freq": 11
+  },
+  {
+    "Title": "Braddock Expedition",
+    "Type": "Operation",
+    "Date": "1755",
+    "Significance": "British strike against Fort Duquesne during the French and Indian War",
+    "Freq": 11
+  },
+  {
+    "Title": "Culpeper's Rebellion",
+    "Type": "Uprising",
+    "Date": "1677-1679",
+    "Significance": "North Carolina uprising against British Navigation Acts",
+    "Freq": 11
+  },
+  {
+    "Title": "Dacian Wars",
+    "Type": "War",
+    "Date": "86-106",
+    "Significance": "Roman campaigns beyond the Danube commemorated on Trajan's Column",
+    "Freq": 11
+  },
+  {
+    "Title": "elephants with which Hannibal crossed the Alps",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "Beasts who struggled to survive this attack of the",
+    "Freq": 11
+  },
+  {
+    "Title": "Great Sioux War",
+    "Type": "War",
+    "Date": "1876-1877",
+    "Significance": "Little Bighorn was part of this war between the U.S. and Native Americans",
+    "Freq": 11
+  },
+  {
+    "Title": "Operation Badr",
+    "Type": "Operation",
+    "Date": "1973",
+    "Significance": "Egyptian crossing of the Suez Canal at the start of the Yom Kippur War",
+    "Freq": 11
+  },
+  {
+    "Title": "Operation Protective Edge",
+    "Type": "Operation",
+    "Date": "2014",
+    "Significance": "Israeli action to suppress rocket attacks in the Gaza Strip",
+    "Freq": 11
+  },
+  {
+    "Title": "Pact of Plombi�res",
+    "Type": "Treaty",
+    "Date": "1858",
+    "Significance": "Secret agreement for France to support Italian unification",
+    "Freq": 11
+  },
+  {
+    "Title": "Rebellion of 1837",
+    "Type": "Uprising",
+    "Date": "1837-1838",
+    "Significance": "Linked uprisings against Britain's colonial government in Canada",
+    "Freq": 11
+  },
+  {
+    "Title": "Second Battle of the Marne",
+    "Type": "Battle",
+    "Date": "1918",
+    "Significance": "Counterattack by French and U.S. forces ended this German offensive",
+    "Freq": 11
+  },
+  {
+    "Title": "Second Battle of Ypres",
+    "Type": "Battle",
+    "Date": "1915",
+    "Significance": "First major German poison gas attack of World War I",
+    "Freq": 11
+  },
+  {
+    "Title": "siege of Leningrad",
+    "Type": "Operation",
+    "Date": "1941-1943",
+    "Significance": "900 days of blockade and starvation on Eastern Front of World War II",
+    "Freq": 11
+  },
+  {
+    "Title": "Sixth Crusade",
+    "Type": "Campaign",
+    "Date": "1228-1229",
+    "Significance": "Holy Roman Emperor Frederick II briefly regained access to Jerusalem",
+    "Freq": 11
+  },
+  {
+    "Title": "Stono Rebellion",
+    "Type": "Uprising",
+    "Date": "1739",
+    "Significance": "Slave rebellion in colonial South Carolina low country",
+    "Freq": 11
+  },
+  {
+    "Title": "Taif Agreement",
+    "Type": "Treaty",
+    "Date": "1989",
+    "Significance": "Framework to end civil war among militias in Leban",
+    "Freq": 11
+  },
+  {
+    "Title": "Treaty of Mortefontaine",
+    "Type": "Treaty",
+    "Date": "1800",
+    "Significance": "Ended the \"Quasi-War\" between the United States and France",
+    "Freq": 11
+  },
+  {
+    "Title": "Treaty of Ryswick",
+    "Type": "Treaty",
+    "Date": "1697",
+    "Significance": "This treaty signed in Holland ended the War of the League of Augsburg",
+    "Freq": 11
+  },
+  {
+    "Title": "Treaty of San Francisco",
+    "Type": "Treaty",
+    "Date": "1951",
+    "Significance": "Formally ended World War II between Japan and the Allies",
+    "Freq": 11
+  },
+  {
+    "Title": "Wakarusa War",
+    "Type": "War",
+    "Date": "1855",
+    "Significance": "Conflict of pro- and anti-slavery factions during \"Bleeding Kansas\"",
+    "Freq": 11
+  },
+  {
+    "Title": "War in the Vend�e",
+    "Type": "Uprising",
+    "Date": "1793-1796",
+    "Significance": "Counter-revolutionary uprising by Catholic royalists of western France",
+    "Freq": 11
+  },
+  {
+    "Title": "War of Chioggia",
+    "Type": "War",
+    "Date": "1378-1381",
+    "Significance": "Venice triumphed in this war for control of Mediterranean trade routes",
+    "Freq": 11
+  },
+  {
+    "Title": "War of the Third Coalition",
+    "Type": "War",
+    "Date": "1803-1806",
+    "Significance": "Napoleon's central European victory over a Russian-Austrian alliance",
+    "Freq": 11
+  },
+  {
+    "Title": "17-Point Agreement",
+    "Type": "Treaty",
+    "Date": "1951",
+    "Significance": "The Dalai Lama rejected this agreement granting China control of Tibet",
+    "Freq": 10
+  },
+  {
+    "Title": "82nd Airborne Division",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "U.S. Army paratroop unit based at Fort Bragg, North Carolina",
+    "Freq": 10
+  },
+  {
+    "Title": "Arab-Israeli wars",
+    "Type": "War",
+    "Date": "1948-",
+    "Significance": "Series of struggles for power in the Middle East",
+    "Freq": 10
+  },
+  {
+    "Title": "Battle of Barnet",
+    "Type": "Battle",
+    "Date": "1471",
+    "Significance": "The \"kingmaker\" Earl of Warwick was killed here by Yorkist soldiers",
+    "Freq.": 10
+  },
+  {
+    "Title": "Battle of Milazzo",
+    "Type": "Battle",
+    "Date": "1860",
+    "Significance": "Giuseppe Garibaldi's Sicilian victory over the troops of Naples",
+    "Freq.": 10
+  },
+  {
+    "Title": "Battle of Montaperti",
+    "Type": "Battle",
+    "Date": "1260",
+    "Significance": "Struggle between the Guelf and Ghibelline factions of Renaissance Italy",
+    "Freq.": 10
+  },
+  {
+    "Title": "Battle of Mycale",
+    "Type": "Battle",
+    "Date": "479 BC",
+    "Significance": "Greeks turned back a Persian invasion in this Ionian battle",
+    "Freq.": 10
+  },
+  {
+    "Title": "Battle of Palo Alto",
+    "Type": "Battle",
+    "Date": "1846",
+    "Significance": "Zachary Taylor's artillery helped win this first major Mexican War battle",
+    "Freq.": 10
+  },
+  {
+    "Title": "Battle of Pamplona",
+    "Type": "Battle",
+    "Date": "1521",
+    "Significance": "Jesuit founder Ignatius Loyola was wounded in the leg here",
+    "Freq.": 10
+  },
+  {
+    "Title": "Battle of Parker's Ferry",
+    "Type": "Battle",
+    "Date": "1781",
+    "Significance": "\"Swamp Fox\" Francis Marion ambushed a British column in South Carolina",
+    "Freq.": 10
+  },
+  {
+    "Title": "Battle of Pork Chop Hill",
+    "Type": "Battle",
+    "Date": "1953",
+    "Significance": "Attritional struggle late in the Korean War",
+    "Freq.": 10
+  },
+  {
+    "Title": "Battle of Preveza",
+    "Type": "Battle",
+    "Date": "1538",
+    "Significance": "Ottoman admiral Barbarossa defeated a Christian fleet of galleys",
+    "Freq.": 10
+  },
+  {
+    "Title": "Battle of Princeton",
+    "Type": "Battle",
+    "Date": "1777",
+    "Significance": "British troops sheltered in Nassau Hall during this battle",
+    "Freq.": 10
+  },
+  {
+    "Title": "Battle of Quebec",
+    "Type": "Battle",
+    "Date": "1775",
+    "Significance": "Benedict Arnold's failed assault on a British fortress in Canada",
+    "Freq.": 10
+  },
+  {
+    "Title": "Battle of Saint-Mihiel",
+    "Type": "Battle",
+    "Date": "1918",
+    "Significance": "American troops reduced a German salient east of Verdun",
+    "Freq.": 10
+  },
+  {
+    "Title": "Battle of Vimy Ridge",
+    "Type": "Battle",
+    "Date": "1917",
+    "Significance": "Canadian troops stormed German trenches during World War I",
+    "Freq.": 10
+  },
+  {
+    "Title": "Black War",
+    "Type": "War",
+    "Date": "c. 1825-1832",
+    "Significance": "Genocidal conflict between settlers and indigenous people of Tasmania",
+    "Freq.": 10
+  },
+  {
+    "Title": "Comprehensive Nuclear-Test-Ban Treaty",
+    "Type": "Treaty",
+    "Date": "1996",
+    "Significance": "International agreement against nuclear testing remains unratified",
+    "Freq.": 10
+  },
+  {
+    "Title": "Czechoslovak Legion",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "Operated along the Trans-Siberian Railroad during the Russian Civil War",
+    "Freq.": 10
+  },
+  {
+    "Title": "Eureka Stockade",
+    "Type": "Uprising",
+    "Date": "1854",
+    "Significance": "Site of uprising by Australian miners of the Victoria Gold Rush",
+    "Freq.": 10
+  },
+  {
+    "Title": "Five Pecks of Rice Society",
+    "Type": "Uprising",
+    "Date": "191-215",
+    "Significance": "Dissident Taoist sect that rebelled against late Han China",
+    "Freq.": 10
+  },
+  {
+    "Title": "German Eighth Army",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "Paul von Hindenburg gained fame leading this army in World War I",
+    "Freq.": 10
+  },
+  {
+    "Title": "Great Stand on the Ugra River",
+    "Type": "Operation",
+    "Date": "1480",
+    "Significance": "Ivan III of Moscow drove off the khan of the Golden Horde",
+    "Freq.": 10
+  },
+  {
+    "Title": "Greco-Turkish War",
+    "Type": "War",
+    "Date": "1919-1922",
+    "Significance": "Failure of Greek attempts to invade post-World War I Turkey",
+    "Freq.": 10
+  },
+  {
+    "Title": "invasion of Kuwait",
+    "Type": "Operation",
+    "Date": "1990",
+    "Significance": "Saddam Hussein's attack that led to the Persian Gulf War",
+    "Freq.": 10
+  },
+  {
+    "Title": "Lancaster House Agreement",
+    "Type": "Treaty",
+    "Date": "1979",
+    "Significance": "Ended Rhodesian war, laid foundations for independent Zimbabwe",
+    "Freq.": 10
+  },
+  {
+    "Title": "Mexican Wars of Independence",
+    "Type": "War",
+    "Date": "1810-1821",
+    "Significance": "Mexico's struggle to gain independence from Spain",
+    "Freq.": 10
+  },
+  {
+    "Title": "Morant Bay Rebellion",
+    "Type": "Uprising",
+    "Date": "1865",
+    "Significance": "Governor Eyre suppressed this anti-British uprising in Jamaica",
+    "Freq.": 10
+  },
+  {
+    "Title": "Operation Restore Hope",
+    "Type": "Operation",
+    "Date": "1992-1993",
+    "Significance": "U.S. intervention in Somalia led to a helicopter crash in Mogadishu",
+    "Freq.": 10
+  },
+  {
+    "Title": "Prut River Campaign",
+    "Type": "Operation",
+    "Date": "1710-1711",
+    "Significance": "Russo-Ottoman conflict during the Great Northern War",
+    "Freq.": 10
+  },
+  {
+    "Title": "Russian Imperial Guard",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "Elite household troops of tsarist Russia",
+    "Freq.": 10
+  },
+  {
+    "Title": "Spartacist uprising",
+    "Type": "Uprising",
+    "Date": "1919",
+    "Significance": "Communist uprising in Berlin against the Weimar Republic",
+    "Freq.": 10
+  },
+  {
+    "Title": "Treaty of Fort Jackson",
+    "Type": "Treaty",
+    "Date": "1814",
+    "Significance": "Ended war between the U.S. and Creek people after Horseshoe Bend",
+    "Freq.": 10
+  },
+  {
+    "Title": "Treaty of Wuchale",
+    "Type": "Treaty",
+    "Date": "1889",
+    "Significance": "Treaty between Italy and Ethiopia granted Italy colony of Eritrea",
+    "Freq.": 10
+  },
+  {
+    "Title": "Union I Corps",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "The first Union infantry unit to fight at both Antietam and Gettysburg",
+    "Freq.": 10
+  },
+  {
+    "Title": "Upper Canada Rebellion",
+    "Type": "Uprising",
+    "Date": "1837",
+    "Significance": "Ontario half of the Rebellion of 1837; tried to depose the Family Compact",
+    "Freq.": 10
+  },
+  {
+    "Title": "Yellow Jackets",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "Indiana militia company that fought against the Sh",
+    "Freq.": 10
+  },
+  {
+    "Title": "24th Regiment of Foot",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "British army unit that fought the Zulus at Isandlwana and Rorke's Drift",
+    "Freq.": 9
+  },
+  {
+    "Title": "Anglo-Irish Treaty",
+    "Type": "Treaty",
+    "Date": "1921",
+    "Significance": "Michael Collins was killed after signing this treaty for an Irish Free State",
+    "Freq.": 9
+  },
+  {
+    "Title": "August Revolution",
+    "Type": "Uprising",
+    "Date": "1945",
+    "Significance": "Early phase of Ho Chi Minh's struggle to free Vietnam from the French",
+    "Freq.": 9
+  },
+  {
+    "Title": "Battle of Ankara",
+    "Type": "Battle",
+    "Date": "1402",
+    "Significance": "Ottoman sultan Bayezid I was captured by Tamerlane",
+    "Freq.": 9
+  },
+  {
+    "Title": "Battle of Atlanta",
+    "Type": "Battle",
+    "Date": "1864",
+    "Significance": "James B. McPherson was killed at this Union victory over John Bell Hood",
+    "Freq.": 9
+  },
+  {
+    "Title": "Battle of Auerstedt",
+    "Type": "Battle",
+    "Date": "1806",
+    "Significance": "Marshal Davout's victory over Prussia, fought the same day as Jena",
+    "Freq.": 9
+  },
+  {
+    "Title": "Battle of Belleau Wood",
+    "Type": "Battle",
+    "Date": "1918",
+    "Significance": "U.S. Marines halted imperial Germany's spring offensive",
+    "Freq.": 9
+  },
+  {
+    "Title": "Battle of Cerro Cor�",
+    "Type": "Battle",
+    "Date": "1870",
+    "Significance": "Last battle of the War of the Triple Alliance, in which Francisco Solano L�pez died.",
+    "Freq.": 9
+  },
+  {
+    "Title": "Battle of Curzola",
+    "Type": "Battle",
+    "Date": "1298",
+    "Significance": "Venice's Adriatic galley fleet devastated by the Genoese",
+    "Freq.": 9
+  },
+  {
+    "Title": "Battle of Ecnomus",
+    "Type": "Battle",
+    "Date": "256 BC",
+    "Significance": "Large clash between Roman, Carthaginian fleets in First Punic War",
+    "Freq.": 9
+  },
+  {
+    "Title": "Battle of Fort Donelson",
+    "Type": "Battle",
+    "Date": "1862",
+    "Significance": "U.S. Grant called for \"unconditional surrender\" at this Tennessee fort",
+    "Freq.": 9
+  },
+  {
+    "Title": "Battle of Gravelotte",
+    "Type": "Battle",
+    "Date": "1870",
+    "Significance": "Costly Prussian victory that trapped French forces in Metz",
+    "Freq.": 9
+  },
+  {
+    "Title": "Battle of Himera",
+    "Type": "Battle",
+    "Date": "480 BC",
+    "Significance": "Syracusan Greek victory broke Carthaginian power in Sicily",
+    "Freq": 9
+  },
+  {
+    "Title": "Battle of Kulikovo",
+    "Type": "Battle",
+    "Date": "1380",
+    "Significance": "Moscow's victory over the Golden Horde near the Don River",
+    "Freq": 9
+  },
+  {
+    "Title": "Battle of Majuba Hill",
+    "Type": "Battle",
+    "Date": "1881",
+    "Significance": "British defeat in the First Boer War",
+    "Freq": 9
+  },
+  {
+    "Title": "Battle of Santa Cruz de Tenerife",
+    "Type": "Battle",
+    "Date": "1797",
+    "Significance": "Horatio Nelson lost an arm in this attack on the Canary Islands",
+    "Freq": 9
+  },
+  {
+    "Title": "Battle of Seven Oaks",
+    "Type": "Battle",
+    "Date": "1816",
+    "Significance": "Struggle between rival fur-trade companies in present-day Manitoba",
+    "Freq": 9
+  },
+  {
+    "Title": "Battle of Shrewsbury",
+    "Type": "Battle",
+    "Date": "1403",
+    "Significance": "Hotspur was killed by Henry IV's forces at this battle in the Welsh marches",
+    "Freq": 9
+  },
+  {
+    "Title": "Battle of the Allia",
+    "Type": "Battle",
+    "Date": "c. 390 BC",
+    "Significance": "Victory of the Gaulish Senones that led to an early sack of Rome",
+    "Freq": 9
+  },
+  {
+    "Title": "Battle of the Camel",
+    "Type": "Battle",
+    "Date": "656",
+    "Significance": "Ali's forces won this battle of the first Fitna, or Islamic civil war",
+    "Freq": 9
+  },
+  {
+    "Title": "Battle of the Caudine Forks",
+    "Type": "Battle",
+    "Date": "321 BC",
+    "Significance": "Roman army trapped and forced to surrender by the Samnites",
+    "Freq": 9
+  },
+  {
+    "Title": "Battle of the Yellow Sea",
+    "Type": "Battle",
+    "Date": "1904",
+    "Significance": "This Russo-Japanese War battle confined a Russian fleet to Port Arthur",
+    "Freq": 9
+  },
+  {
+    "Title": "Battle of Tolbiac",
+    "Type": "Battle",
+    "Date": "496",
+    "Significance": "Clovis's victory over the Alamanni",
+    "Freq": 9
+  },
+  {
+    "Title": "Battle of Waxhaws",
+    "Type": "Battle",
+    "Date": "1780",
+    "Significance": "Banastre Tarleton was accused of committing atrocities against Americans",
+    "Freq": 9
+  },
+  {
+    "Title": "Cambodian incursion",
+    "Type": "Operation",
+    "Date": "1969-1970",
+    "Significance": "Nixon administration's controversial attacks on the Khmer Rouge",
+    "Freq": 9
+  },
+  {
+    "Title": "Carnatic Wars",
+    "Type": "War",
+    "Date": "1746-1763",
+    "Significance": "British, French struggle for control of territories in southern India",
+    "Freq": 9
+  },
+  {
+    "Title": "Corinthian War",
+    "Type": "War",
+    "Date": "395-387 BC",
+    "Significance": "Conflict between Sparta and a coalition of Corinth/Thebes/Athens/Argos",
+    "Freq": 9
+  },
+  {
+    "Title": "First Battle of St. Albans",
+    "Type": "Battle",
+    "Date": "1455",
+    "Significance": "First major battle of the Wars of the Roses",
+    "Freq": 9
+  },
+  {
+    "Title": "French Revolutionary Wars",
+    "Type": "War",
+    "Date": "1792-1802",
+    "Significance": "Europe-wide conflict that led to the rise of Napoleon",
+    "Freq": 9
+  },
+  {
+    "Title": "Great Patriotic War",
+    "Type": "War",
+    "Date": "1941-1945",
+    "Significance": "Soviet term for the Eastern Front victory over Nazi Germany",
+    "Freq": 9
+  },
+  {
+    "Title": "Operation Anvil",
+    "Type": "Operation",
+    "Date": "1954",
+    "Significance": "British attempt to suppress the Mau Mau Rebellion",
+    "Freq": 9
+  },
+  {
+    "Title": "Operation Detachment",
+    "Type": "Operation",
+    "Date": "1945",
+    "Significance": "Codename for the U.S. Marine assault on Iwo Jima",
+    "Freq": 9
+  },
+  {
+    "Title": "Operation Hummingbird",
+    "Type": "Operation",
+    "Date": "1934",
+    "Significance": "Nazi codename for the purge known as the \"Night of the Long Knives\"",
+    "Freq": 9
+  },
+  {
+    "Title": "Operation Red Dawn",
+    "Type": "Operation",
+    "Date": "2003",
+    "Significance": "Capture of Saddam Hussein after the 2003 U.S. invasion of Iraq",
+    "Freq": 9
+  },
+  {
+    "Title": "Peace of Alais",
+    "Type": "Treaty",
+    "Date": "1629",
+    "Significance": "Temporary peace between Cardinal Richelieu and the Huguenots",
+    "Freq": 9
+  },
+  {
+    "Title": "Peace of Stralsund",
+    "Type": "Treaty",
+    "Date": "1370",
+    "Significance": "Ended the Hanseatic League's successful war against Danish king Valdemar",
+    "Freq": 9
+  },
+  {
+    "Title": "Russian Second Army",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "Alexander Samsonov's unit which was destroyed at the Battle of Tannenberg",
+    "Freq": 9
+  },
+  {
+    "Title": "Russo-Polish War",
+    "Type": "War",
+    "Date": "1919-1921",
+    "Significance": "Newly independent Poland repelled invasion by Trotsky's Red Army",
+    "Freq": 9
+  },
+  {
+    "Title": "Second Battle of St. Albans",
+    "Type": "Battle",
+    "Date": "1461",
+    "Significance": "Lancastrian victory over \"Kingmaker\" Warwick in the Wars of the Roses",
+    "Freq": 9
+  },
+  {
+    "Title": "Siege of Acre",
+    "Type": "Operation",
+    "Date": "1189-1191",
+    "Significance": "Bloody clash between Saladin and the armies of the Third Crusade",
+    "Freq": 9
+  },
+  {
+    "Title": "siege of Ladysmith",
+    "Type": "Operation",
+    "Date": "1899-1900",
+    "Significance": "Attack on a Natal town during the Second Boer War",
+    "Freq": 9
+  },
+  {
+    "Title": "St. Clair's Defeat",
+    "Type": "Battle",
+    "Date": "1791",
+    "Significance": "Shawnee and Miami forces defeated the U.S. Army on the Wabash River",
+    "Freq": 8
+  },
+  {
+    "Title": "2008 Russia-Georgia conflict",
+    "Type": "War",
+    "Date": "2008",
+    "Significance": "Brief war over control of separatist Caucasian regions",
+    "Freq": 8
+  },
+  {
+    "Title": "annexation of the Sudetenland",
+    "Type": "Operation",
+    "Date": "1938",
+    "Significance": "Nazi occupation of Czech border region after signing of the Munich Pact",
+    "Freq": 8
+  },
+  {
+    "Title": "April Revolution",
+    "Type": "Uprising",
+    "Date": "1960",
+    "Significance": "Protests that led to the fall of South Korean president Syngman Rhee",
+    "Freq": 8
+  },
+  {
+    "Title": "Battle of 73 Easting",
+    "Type": "Battle",
+    "Date": "1991",
+    "Significance": "Gulf War tank battle that smashed Iraq's Republican Guard",
+    "Freq": 8
+  },
+  {
+    "Title": "Battle of Anzio",
+    "Type": "Battle",
+    "Date": "1944",
+    "Significance": "Stalemate resulted from this Allied amphibious landing in Italy",
+    "Freq": 8
+  },
+  {
+    "Title": "Battle of Brandy Station",
+    "Type": "Battle",
+    "Date": "1863",
+    "Significance": "Jeb Stuart was surprised at this all-cavalry Civil War battle",
+    "Freq": 8
+  },
+  {
+    "Title": "Battle of Cape St. Vincent",
+    "Type": "Battle",
+    "Date": "1797",
+    "Significance": "Lord Nelson's heroics helped an outnumbered British fleet defcat the Spanish",
+    "Freq": 8
+  },
+  {
+    "Title": "Battle of Cherbourg",
+    "Type": "Battle",
+    "Date": "1864",
+    "Significance": "Confederate commerce raider Alabama sunk by USS Kearsarge",
+    "Freq": 8
+  },
+  {
+    "Title": "Battle of Fort Sumter",
+    "Type": "Battle",
+    "Date": "1861",
+    "Significance": "First shots of the Civil War fired in Charleston harbor",
+    "Freq": 8
+  },
+  {
+    "Title": "Battle of Glorieta Pass",
+    "Type": "Battle",
+    "Date": "1862",
+    "Significance": "Union triumph that ended the Confederate invasion of New Mexico",
+    "Freq": 8
+  },
+  {
+    "Title": "Battle of Hue",
+    "Type": "Battle",
+    "Date": "1968",
+    "Significance": "U.S. Marine Corps action to drive North Vietnamese out of contested city",
+    "Freq": 8
+  },
+  {
+    "Title": "Battle of Jumonville Glen",
+    "Type": "Battle",
+    "Date": "1754",
+    "Significance": "George Washington led this ambush that started the French and Indian War",
+    "Freq": 8
+  },
+  {
+    "Title": "Battle of Junin",
+    "Type": "Battle",
+    "Date": "1824",
+    "Significance": "Simon Bolivar won this cavalry battle in highland Peru",
+    "Freq": 8
+  },
+  {
+    "Title": "Battle of Karnal",
+    "Type": "Battle",
+    "Date": "1739",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Khalkhin Gol",
+    "Type": "Battle",
+    "Date": "1939",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Lesnaya",
+    "Type": "Battle",
+    "Date": "1708",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Maip�",
+    "Type": "Battle",
+    "Date": "1818",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Monterrey",
+    "Type": "Battle",
+    "Date": "1846",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Mortimer's Cross",
+    "Type": "Battle",
+    "Date": "1461",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of New Market",
+    "Type": "Battle",
+    "Date": "1864",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Paoli",
+    "Type": "Battle",
+    "Date": "1777",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Peachtree Creek",
+    "Type": "Battle",
+    "Date": "1864",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Pelusium",
+    "Type": "Battle",
+    "Date": "525 BC",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Perryville",
+    "Type": "Battle",
+    "Date": "1862",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Qarqar",
+    "Type": "Battle",
+    "Date": "853 BC",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Sinop",
+    "Type": "Battle",
+    "Date": "1853",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of the Colline Gate",
+    "Type": "Battle",
+    "Date": "82 BC",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of the Metaurus",
+    "Type": "Battle",
+    "Date": "207 BC",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of the Rosebud",
+    "Type": "Battle",
+    "Date": "1876",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Valcour Island",
+    "Type": "Battle",
+    "Date": "1776",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Vertieres",
+    "Type": "Battle",
+    "Date": "1803",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Battle of Wilson's Creek",
+    "Type": "Battle",
+    "Date": "1861",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Cresap's War",
+    "Type": "War",
+    "Date": "1730-1738",
+    "Frequency": "8"
+  },
+  {
+    "Title": "First Balkan War",
+    "Type": "War",
+    "Date": "1912-1913",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Great Jewish Revolt",
+    "Type": "Uprising",
+    "Date": "66-73",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Irish Civil War",
+    "Type": "War",
+    "Date": "1922-1923",
+    "Frequency": "8"
+  },
+  {
+    "Title": "King William's War",
+    "Type": "War",
+    "Date": "1689-1697",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Kosovo War",
+    "Type": "War",
+    "Date": "1998-1999",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Mahdist Wars",
+    "Type": "War",
+    "Date": "1881-1899",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Mercenary War",
+    "Type": "War",
+    "Date": "240-238 BC",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Operation Michael",
+    "Type": "Operation",
+    "Date": "1918",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Operation Turquoise",
+    "Type": "Operation",
+    "Date": "1994",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Ragamuffin War",
+    "Type": "War",
+    "Date": "1835-1845",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Samnite Wars",
+    "Type": "War",
+    "Date": "343-290 BC",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Second Anglo-Dutch War",
+    "Type": "War",
+    "Date": "1665-1667",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Second Chechen War",
+    "Type": "War",
+    "Date": "1999-2009",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Servile Wars",
+    "Type": "War",
+    "Date": "135 BC-71 BC",
+    "Frequency": "8"
+  },
+  {
+    "Title": "siege of Metz",
+    "Type": "Operation",
+    "Date": "1870",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Special Air Service",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": "8"
+  },
+  {
+    "Title": "Third Sacred War",
+    "Type": "War",
+    "Date": "356-346 BC",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Treaty of Breda",
+    "Type": "Treaty",
+    "Date": "1667",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Treaty of Cateau-Cambr�sis",
+    "Type": "Treaty",
+    "Date": "1559",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Treaty of Dover",
+    "Type": "Treaty",
+    "Date": "1670",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Treaty of Kiel",
+    "Type": "Treaty",
+    "Date": "1814",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Treaty of Kutchuk-Kainardji",
+    "Type": "Treaty",
+    "Date": "1774",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Treaty of Madrid",
+    "Type": "Treaty",
+    "Date": "1526",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Treaty of Moultrie Creek",
+    "Type": "Treaty",
+    "Date": "1823",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Treaty of Stolbovo",
+    "Type": "Treaty",
+    "Date": "1617",
+    "Frequency": "8"
+  },
+  {
+    "Title": "Washington Naval Treaty",
+    "Type": "Treaty",
+    "Date": "1922",
+    "Frequency": "8"
+  },
+  {
+    "title": "Wuchang Uprising",
+    "type": "Uprising",
+    "date": "1911",
+    "frequency": 8
+  },
+  {
+    "title": "14 July Revolution",
+    "type": "Uprising",
+    "date": "1958",
+    "frequency": 7
+  },
+  {
+    "title": "1668 Treaty of Aix-la-Chapelle",
+    "type": "Treaty",
+    "date": "1668",
+    "frequency": 7
+  },
+  {
+    "title": "442nd Regimental Combat Team",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": 7
+  },
+  {
+    "title": "8888 Uprising",
+    "type": "Uprising",
+    "date": "1988",
+    "frequency": 7
+  },
+  {
+    "title": "93rd Regiment of Foot",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": 7
+  },
+  {
+    "title": "Anglo-Zanzibar War",
+    "type": "War",
+    "date": "1896",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Amphipolis",
+    "type": "Battle",
+    "date": "422 BC",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Ball's Bluff",
+    "type": "Battle",
+    "date": "1861",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Bentonville",
+    "type": "Battle",
+    "date": "1865",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Blue Licks",
+    "type": "Battle",
+    "date": "1782",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Bushy Run",
+    "type": "Battle",
+    "date": "1763",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Colenso",
+    "type": "Battle",
+    "date": "1899",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Gilboa",
+    "type": "Battle",
+    "date": "11th century BC?",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Ilipa",
+    "type": "Battle",
+    "date": "206 BC",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Kunersdorf",
+    "type": "Battle",
+    "date": "1759",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Lake Poyang",
+    "type": "Battle",
+    "date": "1363",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Las Navas de Tolosa",
+    "type": "Battle",
+    "date": "1212",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Magenta",
+    "type": "Battle",
+    "date": "1859",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Maiwand",
+    "type": "Battle",
+    "date": "1880",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Malvern Hill",
+    "type": "Battle",
+    "date": "1862",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Mantinea",
+    "type": "Battle",
+    "date": "362 BC",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Muye",
+    "type": "Battle",
+    "date": "c. 1046 BC",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Nagashino",
+    "type": "Battle",
+    "date": "1575",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Noryang",
+    "type": "Battle",
+    "date": "1598",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Opis",
+    "type": "Battle",
+    "date": "539 BC",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Oriskany",
+    "type": "Battle",
+    "date": "1777",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of South Mountain",
+    "type": "Battle",
+    "date": "1862",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Stoke Field",
+    "type": "Battle",
+    "date": "1487",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Talavera",
+    "type": "Battle",
+    "date": "1809",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Tanga",
+    "type": "Battle",
+    "date": "1914",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of the Herrings",
+    "type": "Battle",
+    "date": "1429",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of the River Plate",
+    "type": "Battle",
+    "date": "1939",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of the Saintes",
+    "type": "Battle",
+    "date": "1782",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Thymbra",
+    "type": "Battle",
+    "date": "547 BC",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Tondibi",
+    "type": "Battle",
+    "date": "1591",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Tora Bora",
+    "type": "Battle",
+    "date": "2001",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Uhud",
+    "type": "Battle",
+    "date": "625",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Valmy",
+    "type": "Battle",
+    "date": "1792",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Vittorio Veneto",
+    "type": "Battle",
+    "date": "1918",
+    "frequency": 7
+  },
+  {
+    "title": "Battle of Waterberg",
+    "type": "Battle",
+    "date": "1904",
+    "frequency": 7
+  },
+  {
+    "title": "Case Blue",
+    "type": "Operation",
+    "date": "1942",
+    "frequency": 7
+  },
+  {
+    "title": "Cisplatine War",
+    "type": "War",
+    "date": "1825-1828",
+    "frequency": 7
+  },
+  {
+    "Title": "Emin Pasha Relief Expedition",
+    "Type": "Operation",
+    "Date": "1886-1889",
+    "Frequency": 7
+  },
+  {
+    "Title": "Fetterman Fight",
+    "Type": "Battle",
+    "Date": "1866",
+    "Frequency": 7
+  },
+  {
+    "Title": "First Treaty of Fort Stanwix",
+    "Type": "Treaty",
+    "Date": "1768",
+    "Frequency": 7
+  },
+  {
+    "Title": "Five-Day Revolt of March 1848",
+    "Type": "Uprising",
+    "Date": "1848",
+    "Frequency": 7
+  },
+  {
+    "Title": "Jacobite Rebellion of 1715",
+    "Type": "Uprising",
+    "Date": "1715-1716",
+    "Frequency": 7
+  },
+  {
+    "Title": "Maji Maji uprising",
+    "Type": "Uprising",
+    "Date": "1905-1907",
+    "Frequency": 7
+  },
+  {
+    "Title": "Mississippi Rifles",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 7
+  },
+  {
+    "Title": "New START",
+    "Type": "Treaty",
+    "Date": "2011",
+    "Frequency": 7
+  },
+  {
+    "Title": "Operation Citadel",
+    "Type": "Operation",
+    "Date": "1943",
+    "Frequency": 7
+  },
+  {
+    "Title": "Operation Greif",
+    "Type": "Operation",
+    "Date": "1944",
+    "Frequency": 7
+  },
+  {
+    "Title": "Operation Opera",
+    "Type": "Operation",
+    "Date": "1981",
+    "Frequency": 7
+  },
+  {
+    "Title": "Operation Searchlight",
+    "Type": "Operation",
+    "Date": "1971",
+    "Frequency": 7
+  },
+  {
+    "Title": "Operation Shingle",
+    "Type": "Operation",
+    "Date": "1944",
+    "Frequency": 7
+  },
+  {
+    "Title": "Peace of Antalcidas",
+    "Type": "Treaty",
+    "Date": "387 BC",
+    "Frequency": 7
+  },
+  {
+    "Title": "Peace of Callias",
+    "Type": "Treaty",
+    "Date": "449 BC?",
+    "Frequency": 7
+  },
+  {
+    "Title": "Peace of Prague",
+    "Type": "Treaty",
+    "Date": "1635",
+    "Frequency": 7
+  },
+  {
+    "Title": "Rising of the North",
+    "Type": "Uprising",
+    "Date": "1569-1570",
+    "Frequency": 7
+  },
+  {
+    "Title": "Roman conquest of Britain",
+    "Type": "Operation",
+    "Date": "43-87",
+    "Frequency": 7
+  },
+  {
+    "Title": "Second Schleswig War",
+    "Type": "War",
+    "Date": "1864",
+    "Frequency": 7
+  },
+  {
+    "Title": "Siege of Kazan",
+    "Type": "Battle",
+    "Date": "1552",
+    "Frequency": 7
+  },
+  {
+    "Title": "Simla Agreement",
+    "Type": "Treaty",
+    "Date": "1972",
+    "Frequency": 7
+  },
+  {
+    "Title": "Sino-Indian War",
+    "Type": "War",
+    "Date": "1962",
+    "Frequency": 7
+  },
+  {
+    "Title": "Stonewall Brigade",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 7
+  },
+  {
+    "Title": "Strategic Arms Limitation Treaties",
+    "Type": "Treaty",
+    "Date": "1969-1979",
+    "Frequency": 7
+  },
+  {
+    "Title": "Treaty of Brundisium",
+    "Type": "Treaty",
+    "Date": "40 BC",
+    "Frequency": 7
+  },
+  {
+    "Title": "Treaty of Fort Wayne",
+    "Type": "Treaty",
+    "Date": "1803",
+    "Frequency": 7
+  },
+  {
+    "Title": "Treaty of Paris of 1814",
+    "Type": "Treaty",
+    "Date": "1814",
+    "Frequency": 7
+  },
+  {
+    "Title": "Treaty of Teschen",
+    "Type": "Treaty",
+    "Date": "1779",
+    "Frequency": 7
+  },
+  {
+    "Title": "Tripartite Pact",
+    "Type": "Treaty",
+    "Date": "1940",
+    "Frequency": 7
+  },
+  {
+    "Title": "Wolseley Expedition",
+    "Type": "Operation",
+    "Date": "1870",
+    "Frequency": 7
+  },
+  {
+    "Title": "XI Corps",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 7
+  },
+  {
+    "Title": "1829 Treaty of Adrianople",
+    "Type": "Treaty",
+    "Date": "1829",
+    "Frequency": 6
+  },
+  {
+    "Title": "1839 Treaty of London",
+    "Type": "Treaty",
+    "Date": "1839",
+    "Frequency": 6
+  },
+  {
+    "Title": "1948 Arab-Israeli War",
+    "Type": "War",
+    "Date": "1948-1949",
+    "Frequency": 6
+  },
+  {
+    "Title": "256th Squadron",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 6
+  },
+  {
+    "Title": "Anti-Comintern Pact",
+    "Type": "Treaty",
+    "Date": "1936",
+    "Frequency": 6
+  },
+  {
+    "Title": "Anti-Rent War",
+    "Type": "Uprising",
+    "Date": "1839-1845",
+    "Frequency": 6
+  },
+  {
+    "Title": "Army Group North",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 6
+  },
+  {
+    "Title": "Bambatha Rebellion",
+    "Type": "Uprising",
+    "Date": "1906",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of al-Mansurah",
+    "Type": "Battle",
+    "Date": "1250",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Belmont",
+    "Type": "Battle",
+    "Date": "1861",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Bloody Run",
+    "Type": "Battle",
+    "Date": "1763",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Brice's Crossroads",
+    "Type": "Battle",
+    "Date": "1864",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Camerone",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1863",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Chippawa",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1814",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Covadonga",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "c. 718",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Crocus Field",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "353 or 352 BC",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Hamburger Hill",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1969",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Harlem Heights",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1776",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Jericho",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "unknown",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Kleidion",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1014",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Lake Okeechobee",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1837",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Mabila",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1540",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Marignano",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1515",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Monte de las Cruces",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1810",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Nancy",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1477",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Neville's Cross",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1346",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Pydna",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "168 BC",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Valverde",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1862",
+    "Frequency": 6
+  },
+  {
+    "Title": "Battle of Wisconsin Heights",
+    "Type": "Battle",
+    "Creator": null,
+    "Date": "1832",
+    "Frequency": 6
+  },
+  {
+    "Title": "Bohemian Revolt",
+    "Type": "Uprising",
+    "Creator": null,
+    "Date": "1618-1620",
+    "Frequency": 6
+  },
+  {
+    "Title": "Bryan-Chamorro Treaty",
+    "Type": "Treaty",
+    "Creator": null,
+    "Date": "1914",
+    "Frequency": 6
+  },
+  {
+    "Title": "Carlist War",
+    "Type": "War",
+    "Creator": null,
+    "Date": "1833-1876",
+    "Frequency": 6
+  },
+  {
+    "Title": "Convention of Constantinople",
+    "Type": "Treaty",
+    "Creator": null,
+    "Date": "1888",
+    "Frequency": 6
+  },
+  {
+    "Title": "Fourth Anglo-Mysore War",
+    "Type": "War",
+    "Creator": null,
+    "Date": "1798-1799",
+    "Frequency": 6
+  },
+  {
+    "Title": "Hundred Days Offensive",
+    "Type": "Operation",
+    "Creator": null,
+    "Date": "1918",
+    "Frequency": 6
+  },
+  {
+    "Title": "IX Corps",
+    "Type": "Military Unit",
+    "Creator": null,
+    "Date": null,
+    "Frequency": 6
+  },
+  {
+    "Title": "Kappel Wars",
+    "Type": "War",
+    "Creator": null,
+    "Date": "1529-1531",
+    "Frequency": 6
+  },
+  {
+    "Title": "Khmelnytsky Uprising",
+    "Type": "Uprising",
+    "Creator": null,
+    "Date": "1648-1657",
+    "Frequency": 6
+  },
+  {
+    "Title": "Lapland War",
+    "Type": "War",
+    "Creator": null,
+    "Date": "1944-1945",
+    "Frequency": 6
+  },
+  {
+    "Title": "Lord Dunmore's War",
+    "Type": "War",
+    "Creator": null,
+    "Date": "1774",
+    "Frequency": 6
+  },
+  {
+    "Title": "Maroon Wars",
+    "Type": "War",
+    "Creator": null,
+    "Date": "1728-1796",
+    "Frequency": 6
+  },
+  {
+    "Title": "Michigan Brigade",
+    "Type": "Military Unit",
+    "Creator": null,
+    "Date": null,
+    "Frequency": 6
+  },
+  {
+    "Title": "Modoc War",
+    "Type": "War",
+    "Creator": null,
+    "Date": "1872-1873",
+    "Frequency": 6
+  },
+  {
+    "Title": "Operation Crossroads",
+    "Type": "Operation",
+    "Creator": null,
+    "Date": "1946",
+    "Frequency": 6
+  },
+  {
+    "Title": "Operation Decisive Storm",
+    "Type": "Operation",
+    "Creator": null,
+    "Date": "2015-",
+    "Frequency": 6
+  },
+  {
+    "Title": "Operation Magic Carpet",
+    "Type": "Operation",
+    "Creator": null,
+    "Date": "1949-1950",
+    "Frequency": 6
+  },
+  {
+    "Title": "Operation Menu",
+    "Type": "Operation",
+    "Creator": null,
+    "Date": "1969-1970",
+    "Frequency": 6
+  },
+  {
+    "Title": "Operation Neptune",
+    "Type": "Operation",
+    "Creator": null,
+    "Date": "1944",
+    "Frequency": 6
+  },
+  {
+    "Title": "Operation Phantom Fury",
+    "Type": "Operation",
+    "Creator": null,
+    "Date": "2004",
+    "Frequency": 6
+  },
+  {
+    "Title": "Operation Serval",
+    "Type": "Operation",
+    "Creator": null,
+    "Date": "2012-2014",
+    "Frequency": 6
+  },
+  {
+    "Title": "Operation Supercharge",
+    "Type": "Operation",
+    "Creator": null,
+    "Date": "1942",
+    "Frequency": 6
+  },
+  {
+    "Title": "Panthay Rebellion",
+    "Type": "Uprising",
+    "Creator": null,
+    "Date": "1856-1873",
+    "Frequency": 6
+  },
+  {
+    "Title": "People's Crusade",
+    "Type": "Campaign",
+    "Creator": null,
+    "Date": "1096",
+    "Frequency": 6
+  },
+  {
+    "Title": "Philippine-American War",
+    "Type": "War",
+    "Creator": null,
+    "Date": "1899-1902",
+    "Frequency": 6
+  },
+  {
+    "Title": "Potsdam Giants",
+    "Type": "Military Unit",
+    "Creator": null,
+    "Date": null,
+    "Frequency": 6
+  },
+  {
+    "Title": "Reinsurance Treaty",
+    "Type": "Treaty",
+    "Creator": null,
+    "Date": "1887",
+    "Frequency": 6
+  },
+  {
+    "Title": "Revolt of the Three Feudatories",
+    "Type": "Uprising",
+    "Creator": null,
+    "Date": "1673-1681",
+    "Frequency": 6
+  },
+  {
+    "Title": "Samian War",
+    "Type": "War",
+    "Creator": null,
+    "Date": "440-439 BC",
+    "Frequency": 6
+  },
+  {
+    "Title": "Second Anglo-Afghan War",
+    "Type": "War",
+    "Date": "1878-1880",
+    "Frequency": 6
+  },
+  {
+    "Title": "Second Samnite War",
+    "Type": "War",
+    "Date": "326-304 BC",
+    "Frequency": 6
+  },
+  {
+    "Title": "Siege of Boston",
+    "Type": "Operation",
+    "Date": "1775-1776",
+    "Frequency": 6
+  },
+  {
+    "Title": "Siege of Harfleur",
+    "Type": "Battle",
+    "Date": "1415",
+    "Frequency": 6
+  },
+  {
+    "Title": "Three Glorious Days",
+    "Type": "Uprising",
+    "Date": "1830",
+    "Frequency": 6
+  },
+  {
+    "Title": "Toluid Civil War",
+    "Type": "War",
+    "Date": "1260-1264",
+    "Frequency": 6
+  },
+  {
+    "Title": "Treaty of Altranstadt",
+    "Type": "Treaty",
+    "Date": "1706",
+    "Frequency": 6
+  },
+  {
+    "Title": "Treaty of Andrusovo",
+    "Type": "Treaty",
+    "Date": "1667",
+    "Frequency": 6
+  },
+  {
+    "Title": "Treaty of Hubertusburg",
+    "Type": "Treaty",
+    "Date": "1763",
+    "Frequency": 6
+  },
+  {
+    "Title": "Treaty of Hudaybiyyah",
+    "Type": "Treaty",
+    "Date": "628",
+    "Frequency": 6
+  },
+  {
+    "Title": "Treaty of Le Goulet",
+    "Type": "Treaty",
+    "Date": "1200",
+    "Frequency": 6
+  },
+  {
+    "Title": "Treaty of Villafranca",
+    "Type": "Treaty",
+    "Date": "1859",
+    "Frequency": 6
+  },
+  {
+    "Title": "Treaty of Wedmore",
+    "Type": "Treaty",
+    "Date": "878",
+    "Frequency": 6
+  },
+  {
+    "Title": "U.S. Army Camel Corps",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 6
+  },
+  {
+    "Title": "U.S. Sixth Fleet",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 6
+  },
+  {
+    "Title": "War of the Seventh Coalition",
+    "Type": "War",
+    "Date": "1815",
+    "Frequency": 6
+  },
+  {
+    "Title": "Yamasee War",
+    "Type": "War",
+    "Date": "1715-1717",
+    "Frequency": 6
+  },
+  {
+    "Title": "Zanj Rebellion",
+    "Type": "Uprising",
+    "Date": "869-883",
+    "Frequency": 6
+  },
+  {
+    "Title": "\"Black Buck\" Raids",
+    "Type": "Operation",
+    "Date": "1982",
+    "Frequency": 5
+  },
+  {
+    "Title": "15 Khordad uprising",
+    "Type": "Uprising",
+    "Date": "1963",
+    "Frequency": 5
+  },
+  {
+    "Title": "1814 Treaty of Fontainebleau",
+    "Type": "Treaty",
+    "Date": "1814",
+    "Frequency": 5
+  },
+  {
+    "Title": "1956 Battle of Mitla Pass",
+    "Type": "Battle",
+    "Date": "1956",
+    "Frequency": 5
+  },
+  {
+    "Title": "21st Army Group",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 5
+  },
+  {
+    "Title": "69th New York Infantry Regiment",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 5
+  },
+  {
+    "Title": "9th Indiana Volunteers",
+    "Type": "Military Unit",
+    "Date": null,
+    "Frequency": 5
+  },
+  {
+    "Title": "Angolan Civil War",
+    "Type": "War",
+    "Date": "1975-2002",
+    "Frequency": 5
+  },
+  {
+    "Title": "ANZUS Treaty",
+    "Type": "Treaty",
+    "Date": "1951",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Agnadello",
+    "Type": "Battle",
+    "Date": "1509",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Alamance",
+    "Type": "Battle",
+    "Date": "1771",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Algiers",
+    "Type": "Battle",
+    "Date": "1956-1957",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Arginusae",
+    "Type": "Battle",
+    "Date": "406 BC",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Bennington",
+    "Type": "Battle",
+    "Date": "1777",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Black Jack",
+    "Type": "Battle",
+    "Date": "1856",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Calatafimi",
+    "Type": "Battle",
+    "Date": "1860",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Caseros",
+    "Type": "Battle",
+    "Date": "1852",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Castillon",
+    "Type": "Battle",
+    "Date": "1453",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Cedar Creek",
+    "Type": "Battle",
+    "Date": "1864",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Chioggia",
+    "Type": "Battle",
+    "Date": "1380",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Coronel",
+    "Type": "Battle",
+    "Date": "1914",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Edson's Ridge",
+    "Type": "Battle",
+    "Date": "1942",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Fariskur",
+    "Type": "Battle",
+    "Date": "1250",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Fort Necessity",
+    "Type": "Battle",
+    "Date": "1754",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of France",
+    "Type": "Battle",
+    "Date": "1940",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Fulford Gate",
+    "Type": "Battle",
+    "Date": "1066",
+    "Frequency": 5
+  },
+  {
+    "Title": "Battle of Hubbardton",
+    "Type": "Battle",
+    "Date": "1777",
+    "Significance": "Green Mountain Boys fought in this only Revolutionary battle in Vermont",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Kalinga",
+    "Type": "Battle",
+    "Date": "265-264 BC",
+    "Significance": "Ashoka's bloody conquest of an independent Indian state",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Khafji",
+    "Type": "Battle",
+    "Date": "1991",
+    "Significance": "Early clash between Saudi and Iraqi forces in the Persian Gulf War",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Lake Champlain",
+    "Type": "Battle",
+    "Date": "1814",
+    "Significance": "Ended British amphibious invasion of upstate New York in War of 1812",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Las Salinas",
+    "Type": "Battle",
+    "Date": "1538",
+    "Significance": "Conflict in Peru between factions of Spanish conquistadors",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Lissa",
+    "Type": "Battle",
+    "Date": "1866",
+    "Significance": "Adriatic clash of Italian and Austrian ironclads in Seven Weeks' War",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Maldon",
+    "Type": "Battle",
+    "Date": "991",
+    "Significance": "An Old English poem laments this defeat by Viking invaders",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Mars-la-Tour",
+    "Type": "Battle",
+    "Date": "1870",
+    "Significance": "Cavalry deathride outside Metz during the Franco-Prussian War",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Mons Graupius",
+    "Type": "Battle",
+    "Date": "c. 83",
+    "Significance": "Tacitus wrote about this Roman battle in what is now Scotland",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Nashville",
+    "Type": "Battle",
+    "Date": "1864",
+    "Significance": "George Thomas's Union forces destroyed J.B. Hood's Army of Tennessee",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Pleiku Airbase",
+    "Type": "Battle",
+    "Date": "1965",
+    "Significance": "Viet Cong attack on U.S. advisors in South Vietnam prompted Marine landing",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Preston",
+    "Type": "Battle",
+    "Date": "1648",
+    "Significance": "Cromwell's victory over Lancashire Royalists during 2nd English Civil War",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Samugarh",
+    "Type": "Battle",
+    "Date": "1658",
+    "Significance": "Aurangzeb defeated Dara Shikoh in this Mughal civil conflict",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of San Pasqual",
+    "Type": "Battle",
+    "Date": "1846",
+    "Significance": "Mexican War clash between Stephen Kearny's army and Californio lancers",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Santiago",
+    "Type": "Battle",
+    "Date": "1898",
+    "Significance": "U.S. land and naval forces seized Cuban ports during the Spanish-American War",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Savannah",
+    "Type": "Battle",
+    "Date": "1779",
+    "Significance": "Casimir Pulaski was killed at this American Revolutionary War defeat",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Sellasia",
+    "Type": "Battle",
+    "Date": "221 BC",
+    "Significance": "Macedon and the Achaean League triumphed over Cleomenes III of Sparta",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of the Margus",
+    "Type": "Battle",
+    "Date": "285",
+    "Significance": "Emperor Diocletian won this Roman civil conflict in the Balkans",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of the Spurs",
+    "Type": "Battle",
+    "Date": "1513",
+    "Significance": "Cavalry skirmish during Henry VIII's invasion of France",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Varna",
+    "Type": "Battle",
+    "Date": "1444",
+    "Significance": "Ottomans destroyed an army of Polish and Hungarian knights",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Wagram",
+    "Type": "Battle",
+    "Date": "1809",
+    "Significance": "Napoleon's victory over Archduke Charles of Austria",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Wakefield",
+    "Type": "Battle",
+    "Date": "1460",
+    "Significance": "The Duke of York was killed in this Lancastrian victory",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Warsaw",
+    "Type": "Battle",
+    "Date": "1920",
+    "Significance": "Red Army's defeat on the Vistula in the Russo-Polish War",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of Washita River",
+    "Type": "Battle",
+    "Date": "1868",
+    "Significance": "Custer's 7th Cavalry killed the Cheyenne leader Black Kettle",
+    "Freq.": 5
+  },
+  {
+    "Title": "Battle of White Marsh",
+    "Type": "Battle",
+    "Date": "1777",
+    "Significance": "Skirmish between Washington and Howe before the Valley Forge encampment",
+    "Freq.": 5
+  },
+  {
+    "Title": "Brusilov Offensive",
+    "Type": "Operation",
+    "Date": "1916",
+    "Significance": "Russian breakthrough of Austrian lines on Eastern Front of World War I",
+    "Freq.": 5
+  },
+  {
+    "Title": "Cactus Air Force",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "U.S. Army Air Forces operating out of Henderson Field on Guadalcanal",
+    "Freq.": 5
+  },
+  {
+    "Title": "Case Anton",
+    "Type": "Operation",
+    "Date": "1942",
+    "Significance": "German and Italian military occupation of Vichy France",
+    "Freq.": 5
+  },
+  {
+    "Title": "Denmark Vesey's Rebellion",
+    "Type": "Uprising",
+    "Date": "1822",
+    "Significance": "Failed attempt to raise a slave rebellion in Charleston, South Carolina",
+    "Freq.": 5
+  },
+  {
+    "Title": "Eastern Front of World War II",
+    "Type": "Campaign",
+    "Date": "1941-1945",
+    "Significance": "Vast mechanized conflict between Axis and Soviet forces",
+    "Freq.": 5
+  },
+  {
+    "Title": "Emu War",
+    "Type": "War",
+    "Date": "1932",
+    "Significance": "Australian army attempt to control marauding flightless birds",
+    "Freq.": 5
+  },
+  {
+    "Title": "Great Siege of Gibraltar",
+    "Type": "Operation",
+    "Date": "1779-1783",
+    "Significance": "French and Spanish attempt to seize \"The Rock\" dur",
+    "Freq.": 5
+  },
+  {
+    "Title": "Honey War",
+    "Type": "War",
+    "Date": "1839",
+    "Significance": "Territorial boundary dispute between Iowa and Missouri",
+    "Freq.": 5
+  },
+  {
+    "Title": "Indian National Army",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "Japanese-backed force that fought against the British in World War II",
+    "Freq.": 5
+  },
+  {
+    "Title": "Ingrian War",
+    "Type": "War",
+    "Date": "1610-1617",
+    "Significance": "Sweden seized Baltic territory from Russia during the Time of Troubles",
+    "Freq.": 5
+  },
+  {
+    "Title": "International Brigades",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "Foreign volunteers who fought for the republic during the Spanish Civil War",
+    "Freq.": 5
+  },
+  {
+    "Title": "Iron Brigade",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "Wisconsin and Indiana troops who fought at Antietam and Gettysburg",
+    "Freq.": 5
+  },
+  {
+    "Title": "Kokoda Track",
+    "Type": "Campaign",
+    "Date": "1942",
+    "Significance": "Clash between Japanese and Australian soldiers in",
+    "Freq.": 5
+  },
+  {
+    "Title": "Konfrontasi",
+    "Type": "Operation",
+    "Date": "1963-1966",
+    "Significance": "Conflict in Borneo between Sukarno's Indonesia and Malaysia-U.K. alliance",
+    "Freq.": 5
+  },
+  {
+    "Title": "Lafayette Escadrille",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "American pilots who fought for France in the early stages of World War I",
+    "Freq.": 5
+  },
+  {
+    "Title": "Lansing-Ishii Agreement",
+    "Type": "Treaty",
+    "Date": "1917",
+    "Significance": "U.S.-Japanese agreement regarding policy toward China during WWI",
+    "Freq.": 5
+  },
+  {
+    "Title": "Malayan Emergency",
+    "Type": "Uprising",
+    "Date": "1948-1960",
+    "Significance": "Anti-colonial jungle conflict between British and communist guerrillas",
+    "Freq.": 5
+  },
+  {
+    "title": "Marrakech Agreement",
+    "type": "Treaty",
+    "creator": null,
+    "date": "1994",
+    "frequency": 5
+  },
+  {
+    "title": "Musket Wars",
+    "type": "War",
+    "creator": null,
+    "date": "1807-1845",
+    "frequency": 5
+  },
+  {
+    "title": "Ninth Crusade",
+    "type": "War",
+    "creator": null,
+    "date": "1271-1272",
+    "frequency": 5
+  },
+  {
+    "title": "Nivelle Offensive",
+    "type": "Operation",
+    "creator": null,
+    "date": "1917",
+    "frequency": 5
+  },
+  {
+    "title": "Operation Cast Lead",
+    "type": "Operation",
+    "creator": null,
+    "date": "2008-2009",
+    "frequency": 5
+  },
+  {
+    "title": "Operation Musketeer",
+    "type": "Operation",
+    "creator": null,
+    "date": "1956",
+    "frequency": 5
+  },
+  {
+    "title": "Operation New Dawn",
+    "type": "Operation",
+    "creator": null,
+    "date": "2010-2011",
+    "frequency": 5
+  },
+  {
+    "title": "Operation Paul Bunyan",
+    "type": "Operation",
+    "creator": null,
+    "date": "1976",
+    "frequency": 5
+  },
+  {
+    "title": "Operation Watch on the Rhine",
+    "type": "Operation",
+    "creator": null,
+    "date": "1944",
+    "frequency": 5
+  },
+  {
+    "title": "Operation Watchtower",
+    "type": "Operation",
+    "creator": null,
+    "date": "1942",
+    "frequency": 5
+  },
+  {
+    "title": "Operation Zapata",
+    "type": "Operation",
+    "creator": null,
+    "date": "1961",
+    "frequency": 5
+  },
+  {
+    "title": "Race to the Sea",
+    "type": "Operation",
+    "creator": null,
+    "date": "1914",
+    "frequency": 5
+  },
+  {
+    "title": "Rhodesian Bush War",
+    "type": "War",
+    "creator": null,
+    "date": "1964-1979",
+    "frequency": 5
+  },
+  {
+    "title": "Sand War",
+    "type": "War",
+    "creator": null,
+    "date": "1963",
+    "frequency": 5
+  },
+  {
+    "title": "Second Barbary War",
+    "type": "War",
+    "creator": null,
+    "date": "1815-1816",
+    "frequency": 5
+  },
+  {
+    "title": "Second Battle of Bedriacum",
+    "type": "Battle",
+    "creator": null,
+    "date": "69",
+    "frequency": 5
+  },
+  {
+    "title": "Siege of Bexar",
+    "type": "Operation",
+    "creator": null,
+    "date": "1835",
+    "frequency": 5
+  },
+  {
+    "title": "Siege of Paris",
+    "type": "Battle",
+    "creator": null,
+    "date": "1870-1871",
+    "frequency": 5
+  },
+  {
+    "title": "Siege of Sarajevo",
+    "type": "Operation",
+    "creator": null,
+    "date": "1992-1996",
+    "frequency": 5
+  },
+  {
+    "title": "South Sudanese Civil War",
+    "type": "War",
+    "creator": null,
+    "date": "2013-2020",
+    "frequency": 5
+  },
+  {
+    "title": "Third Anglo-Mysore War",
+    "type": "War",
+    "creator": null,
+    "date": "1789-1792",
+    "frequency": 5
+  },
+  {
+    "title": "Third Mithridatic War",
+    "type": "War",
+    "creator": null,
+    "date": "73-63 BC",
+    "frequency": 5
+  },
+  {
+    "title": "Treaty of Casco",
+    "type": "Treaty",
+    "creator": null,
+    "date": "1678",
+    "frequency": 5
+  },
+  {
+    "title": "Treaty of Dancing Rabbit Creek",
+    "type": "Treaty",
+    "creator": null,
+    "date": "1830",
+    "frequency": 5
+  },
+  {
+    "title": "Treaty of Neuilly",
+    "type": "Treaty",
+    "creator": null,
+    "date": "1919",
+    "frequency": 5
+  },
+  {
+    "title": "Treaty of Perpetual Peace",
+    "type": "Treaty",
+    "creator": null,
+    "date": "1502",
+    "frequency": 5
+  },
+  {
+    "title": "Treaty of Riga",
+    "type": "Treaty",
+    "creator": null,
+    "date": "1921",
+    "frequency": 5
+  },
+  {
+    "title": "Treaty of Tientsin",
+    "type": "Treaty",
+    "creator": null,
+    "date": "1858",
+    "frequency": 5
+  },
+  {
+    "title": "Tullahoma Campaign",
+    "type": "Operation",
+    "creator": null,
+    "date": "1863",
+    "frequency": 5
+  },
+  {
+    "title": "Union II Corps",
+    "type": "Military Unit",
+    "creator": null,
+    "date": null,
+    "frequency": 5
+  },
+  {
+    "title": "Virginia Regiment",
+    "type": "Military Unit",
+    "creator": null,
+    "date": null,
+    "frequency": 5
+  },
+  {
+    "title": "War of Knives",
+    "type": "War",
+    "creator": null,
+    "date": "1799-1800",
+    "frequency": 5
+  },
+  {
+    "title": "War of the First Coalition",
+    "type": "War",
+    "creator": null,
+    "date": "1792-1797",
+    "frequency": 5
+  },
+  {
+    "title": "War of the League of Cognac",
+    "type": "War",
+    "creator": null,
+    "date": "1526-1530",
+    "frequency": 5
+  },
+  {
+    "title": "War of the Quadruple Alliance",
+    "type": "War",
+    "creator": null,
+    "date": "1718-1720",
+    "frequency": 5
+  },
+  {
+    "title": "War of the Rough Wooing",
+    "type": "War",
+    "creator": null,
+    "date": "1543-1551",
+    "frequency": 5
+  },
+  {
+    "title": "War of the Sixth Coalition",
+    "type": "War",
+    "creator": null,
+    "date": "1813-1814",
+    "frequency": 5
+  },
+  {
+    "title": "�lys�e Treaty",
+    "type": "Treaty",
+    "creator": null,
+    "date": "1963",
+    "frequency": 4
+  },
+  {
+    "title": "15th Hussars",
+    "type": "Military Unit",
+    "creator": null,
+    "date": null,
+    "frequency": 4
+  },
+  {
+    "title": "62nd Army",
+    "type": "Military Unit",
+    "creator": null,
+    "date": null,
+    "frequency": 4
+  },
+  {
+    "title": "Anglo-Mysore War",
+    "type": "War",
+    "creator": null,
+    "date": "1767-1799",
+    "frequency": 4
+  },
+  {
+    "title": "Army Group Center",
+    "type": "Military Unit",
+    "creator": null,
+    "date": null,
+    "frequency": 4
+  },
+  {
+    "title": "Basic Treaty of 1972",
+    "type": "Treaty",
+    "creator": null,
+    "date": "1972",
+    "frequency": 4
+  },
+  {
+    "title": "Battle of Ad Decimum",
+    "type": "Battle",
+    "creator": null,
+    "date": "533",
+    "frequency": 4
+  },
+  {
+    "title": "Battle of Appomattox Court House",
+    "type": "Battle",
+    "creator": null,
+    "date": "1865",
+    "frequency": 4
+  },
+  {
+    "title": "Battle of Aquae Sextiae",
+    "type": "Battle",
+    "creator": null,
+    "date": "102 BC",
+    "frequency": 4
+  },
+  {
+    "Title": "Battle of Ascalon",
+    "Type": "Battle",
+    "Date": "1099",
+    "Significance": "Army of the First Crusade defended Jerusalem against the Fatimids",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Beachy Head",
+    "Type": "Battle",
+    "Date": "1690",
+    "Significance": "French victory in the English Channel over an Anglo-Dutch fleet",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Benevento",
+    "Type": "Battle",
+    "Date": "1266",
+    "Significance": "Charles of Anjou won this clash between the Guelphs and the Ghibellines",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Bloody Brook",
+    "Type": "Battle",
+    "Date": "1675",
+    "Significance": "Ambush of colonial militia during King Philip's War",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Bower Hill",
+    "Type": "Battle",
+    "Date": "1794",
+    "Significance": "Western Pennsylvania site of conflict during the Whiskey Rebellion",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Cambrai",
+    "Type": "Battle",
+    "Date": "1917",
+    "Significance": "The first mass use of tanks to break through World",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Campaldino",
+    "Type": "Battle",
+    "Date": "1289",
+    "Significance": "Dante fought in this battle between Guelfs and Ghibellines",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Cedar Mountain",
+    "Type": "Battle",
+    "Date": "1862",
+    "Significance": "Stonewall Jackson defeated Union general Nathaniel",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Dyrrhachium",
+    "Type": "Battle",
+    "Date": "48 BC",
+    "Significance": "Pompey the Great fended off an attack by Julius Ca",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Dyrrhachium",
+    "Type": "Battle",
+    "Date": "1081",
+    "Significance": "Robert Guiscard's Normans defeated a Byzantine army",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Ezra Church",
+    "Type": "Battle",
+    "Date": "1864",
+    "Significance": "Oliver Howard's Union troops repelled Confederates west of Atlanta",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Fleurus",
+    "Type": "Battle",
+    "Date": "1794",
+    "Significance": "French revolutionary victory over the Austrian Netherlands",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Fontenoy",
+    "Type": "Battle",
+    "Date": "1745",
+    "Significance": "Marshal Saxe's victory over Cumberland in the War of Austrian Succession",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Gaines Mill",
+    "Type": "Battle",
+    "Date": "1862",
+    "Significance": "Confederate victory in the second of the Seven Days battles",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Gazala",
+    "Type": "Battle",
+    "Date": "1942",
+    "Significance": "Rommel's triumph over Allied Eighth Army in the de",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Hakodate",
+    "Type": "Battle",
+    "Date": "1868-1869",
+    "Significance": "Meiji forces won this battle on Hokkaido, destroying the Ezo Republic",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Jaffa",
+    "Type": "Battle",
+    "Date": "1192",
+    "Significance": "Richard I's victory over Saladin in last battle of the Third Crusade",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Lake Borgne",
+    "Type": "Battle",
+    "Date": "1814",
+    "Significance": "British naval victory prior to the Battle of New Orleans",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Langport",
+    "Type": "Battle",
+    "Date": "1645",
+    "Significance": "The New Model Army's victory over Lord Goring's western Royalists",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Longue-Pointe",
+    "Type": "Battle",
+    "Date": "1775",
+    "Significance": "Ethan Allen was captured by the British at this battle near Montreal",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Magnesia",
+    "Type": "Battle",
+    "Date": "190 BC",
+    "Significance": "Roman victory over the Seleucid Empire",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Malakoff",
+    "Type": "Battle",
+    "Date": "1855",
+    "Significance": "French troops stormed a Russian redoubt outside Sevastopol",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Marciano",
+    "Type": "Battle",
+    "Date": "1554",
+    "Significance": "Siena became part of Tuscany after this battle of the Italian Wars",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Modder River",
+    "Type": "Battle",
+    "Date": "1899",
+    "Significance": "British Guards suffered heavy losses attacking Boer entrenchments",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Mylae",
+    "Type": "Battle",
+    "Date": "260 BC",
+    "Significance": "Roman naval victory against Carthage off the coast of Sicily",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Nedao",
+    "Type": "Battle",
+    "Date": "454",
+    "Significance": "Group of Germanic peoples defeated the Huns after the death of Attila",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Nicopolis",
+    "Type": "Battle",
+    "Date": "1396",
+    "Significance": "At this clash on the Danube, Ottomans routed a crusading army",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Norfolk",
+    "Type": "Battle",
+    "Date": "1991",
+    "Significance": "Destruction of Iraqi tank forces near the end of the Persian Gulf War",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Nu'uanu",
+    "Type": "Battle",
+    "Date": "1795",
+    "Significance": "Completed King Kamehameha's conquest of Oahu",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Plattsburgh",
+    "Type": "Battle",
+    "Date": "1814",
+    "Significance": "American naval victory on Lake Champlain late in the War of 1812",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Raphia",
+    "Type": "Battle",
+    "Date": "217 BC",
+    "Significance": "Ptolemy IV's victory over Antiochus III's Seleucid",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Reading",
+    "Type": "Battle",
+    "Date": "1688",
+    "Significance": "Skirmish that was one of few open conflicts of the",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Rocroi",
+    "Type": "Battle",
+    "Date": "1643",
+    "Significance": "French triumph over the Spanish tercios of the Army of Flanders",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Roli�a",
+    "Type": "Battle",
+    "Date": "1808",
+    "Significance": "Wellington's first victory in the Peninsular War",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Seringapatam",
+    "Type": "Battle",
+    "Date": "1799",
+    "Significance": "Tipu Sultan was killed at this last battle of the Mysore Wars",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Spion Kop",
+    "Type": "Battle",
+    "Date": "1900",
+    "Significance": "Failed British attempt to relieve Ladysmith during the Second Boer War",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of the Bogside",
+    "Type": "Battle",
+    "Date": "1969",
+    "Significance": "Communal violence in Derry at the start of the Northern Ireland Troubles",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of the Golden Spurs",
+    "Type": "Battle",
+    "Date": "1302",
+    "Significance": "Flemish infantry humiliated the knights of Philip IV of France",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of the Muthul",
+    "Type": "Battle",
+    "Date": "108 BC",
+    "Significance": "Indecisive clash between Rome and Jugurtha of Numidia",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of the Pelennor Fields",
+    "Type": "Battle",
+    "Date": "TA 3019",
+    "Significance": "Battle outside Minas Tirith from J. R. R. Tolkien's Lord of the Rings",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of the Terek River",
+    "Type": "Battle",
+    "Date": "1395",
+    "Significance": "Timur's victory over khan Tokhtamysh of the Golden Horde",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Tinchebray",
+    "Type": "Battle",
+    "Date": "1106",
+    "Significance": "Henry I of England's army captured his brother, Ro",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Tricamarum",
+    "Type": "Battle",
+    "Date": "533",
+    "Significance": "Justinian's final Byzantine victory over the Vandals of North Africa",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Vercellae",
+    "Type": "Battle",
+    "Date": "101 BC",
+    "Significance": "Gaius Marius's victory over the Cimbri",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Vimeiro",
+    "Type": "Battle",
+    "Date": "1808",
+    "Significance": "Wellington ended General Junot's invasion of Portugal",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Vincennes",
+    "Type": "Battle",
+    "Date": "1779",
+    "Significance": "George Rogers Clark seized a British-held fort in",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Vinchy",
+    "Type": "Battle",
+    "Date": "717",
+    "Significance": "Charles Martel's victory over Chilperic II in a Fr",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Wavre",
+    "Type": "Battle",
+    "Date": "1815",
+    "Significance": "Battle between Prussians and pursuing French the s",
+    "Frequency": 4
+  },
+  {
+    "Title": "Battle of Williamsburg",
+    "Type": "Battle",
+    "Date": "1862",
+    "Significance": "Confederate delaying action against Hooker during the Peninsula\nCampaign",
+    "Frequency": 4
+  },
+  {
+    "Title": "Black Watch",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "The British Army's first kilted unit, also known as the \"Royal\nHighlanders\"",
+    "Frequency": 4
+  },
+  {
+    "Title": "Boxer Protocol",
+    "Type": "Treaty",
+    "Date": "1901",
+    "Significance": "\"Unequal treaty\" that imposed an indemnity in silver after the Boxer\nRebellion",
+    "Frequency": 4
+  },
+  {
+    "Title": "Bulavin Rebellion",
+    "Type": "Uprising",
+    "Date": "1707-1708",
+    "Significance": "Cossack uprising against Peter the Great",
+    "Frequency": 4
+  },
+  {
+    "Title": "Carolinas Campaign",
+    "Type": "Operation",
+    "Date": "1865",
+    "Significance": "William Tecumseh Sherman's follow-up to his march across Georgia",
+    "Frequency": 4
+  },
+  {
+    "Title": "Chapultepec Accords",
+    "Type": "Treaty",
+    "Date": "1992",
+    "Significance": "Agreement with the FMLN ended El Salvador's civil war",
+    "Frequency": 4
+  },
+  {
+    "Title": "Conquest of the Desert",
+    "Type": "Operation",
+    "Date": "1872-1884",
+    "Significance": "Argentina's campaign against the indigenous peoples of Patagonia",
+    "Frequency": 4
+  },
+  {
+    "Title": "Darfur War",
+    "Type": "War",
+    "Date": "2003-",
+    "Significance": "Ongoing conflict that includes ethnic cleansing in western regions of\nSudan",
+    "Frequency": 4
+  },
+  {
+    "Title": "February Revolution of 1848",
+    "Type": "Uprising",
+    "Date": "1848",
+    "Significance": "French Second Republic established after the fall of Louis Philippe",
+    "Frequency": 4
+  },
+  {
+    "Title": "First Messernian War",
+    "Type": "War",
+    "Date": "743-724 BC",
+    "Significance": "Critical stage in the rise of ancient Sparta",
+    "Frequency": 4
+  },
+  {
+    "Title": "French Second Army",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "Marshal Petain led this army in the World War I defense of Verdun",
+    "Frequency": 4
+  },
+  {
+    "Title": "Fries's Rebellion",
+    "Type": "Uprising",
+    "Date": "1799-1800",
+    "Significance": "Pennsylvania tax protest against the Quasi-War with France",
+    "Frequency": 4
+  },
+  {
+    "Title": "King's African Rifles",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "British colonial force raised in Kenya, Uganda, Tanzania",
+    "Frequency": 4
+  },
+  {
+    "Title": "King's German Legion",
+    "Type": "Military Unit",
+    "Date": null,
+    "Significance": "German troops who fought for Britain in the Napole",
+    "Frequency": 4
+  },
+  {
+    "Title": "Lamian War",
+    "Type": "War",
+    "Date": "323-322 BC",
+    "Significance": "Athens and its allies rose up against the post-Ale",
+    "Frequency": 4
+  },
+  {
+    "Title": "Leisler's rebellion",
+    "Type": "Uprising",
+    "Date": "1689-1691",
+    "Significance": "Rebellion of merchants in colonial New York",
+    "Frequency": 4
+  },
+  {
+    "Title": "Newport Rising",
+    "Type": "Uprising",
+    "Date": "1839",
+    "Significance": "Uprising of Welsh Chartists, who were transported to Australia",
+    "Frequency": 4
+  },
+  {
+    "Title": "Niihau Incident",
+    "Type": "Operation",
+    "Date": "1941",
+    "Significance": "A Japanese Zero crash-landed on an isolated island",
+    "Frequency": 4
+  },
+  {
+    "Title": "Nine-Power Treaty",
+    "Type": "Treaty",
+    "Date": "1922",
+    "Significance": "The 1922 Washington conference confirmed the Open Door Policy for\nChina",
+    "Frequency": 4
+  },
+  {
+    "Title": "Noum�a Accord",
+    "Type": "Treaty",
+    "Date": "1998",
+    "Significance": "Agreement to schedule independence referendums for New Caledonia",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Agatha",
+    "Type": "Operation",
+    "Date": "1946",
+    "Significance": "British security operation that led to the bombing of the King David Hotel",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Allied Force",
+    "Type": "Operation",
+    "Date": "1999",
+    "Significance": "NATO bombing of Yugoslavia during the war for Kosovo",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Cobra",
+    "Type": "Operation",
+    "Date": "1944",
+    "Significance": "Patton's breakout from the hedgerows of Normandy",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Deep Freeze",
+    "Type": "Operation",
+    "Date": "1955-",
+    "Significance": "U.S. military supply missions to Antarctic research stations",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Felix",
+    "Type": "Operation",
+    "Date": "1940-1941",
+    "Significance": "Never-executed Nazi plan to seize Gibraltar during World War II",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Focus",
+    "Type": "Operation",
+    "Date": "1967",
+    "Significance": "Series of Israeli airstrikes at the start of the Six-Day War",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Gibraltar",
+    "Type": "Operation",
+    "Date": "1965",
+    "Significance": "Infiltration operation that led to the Indo-Pakistani War of 1965",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Iceberg",
+    "Type": "Operation",
+    "Date": "1945",
+    "Significance": "Amphibious invasion of Okinawa late in World War II",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Jock Scott",
+    "Type": "Operation",
+    "Date": "1952",
+    "Significance": "British forces arrest leaders of the Mau Mau Rebellion",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Lightfoot",
+    "Type": "Operation",
+    "Date": "1942",
+    "Significance": "Eighth Army's attack through the Axis minefields at El Alamein",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Little Vittles",
+    "Type": "Operation",
+    "Date": "1948",
+    "Significance": "USAF airlift of candy to children during the blockade of Berlin",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Provide Comfort",
+    "Type": "Operation",
+    "Date": "1991-1996",
+    "Significance": "Aid mission to the Kurds of northern Iraq after the First Gulf War",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Rosselsprung",
+    "Type": "Operation",
+    "Date": "1944",
+    "Significance": "Failed German attempt to capture the Yugoslav partisan leader Tito",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Tailwind",
+    "Type": "Operation",
+    "Date": "1970",
+    "Significance": "U.S. incursion into Laos during the Vietnam War",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Ten-Go",
+    "Type": "Operation",
+    "Date": "1945",
+    "Significance": "Suicidal attack that led to the sinking of Japanese battleship Yamato",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Typhoon",
+    "Type": "Operation",
+    "Date": "1941",
+    "Significance": "Nazi Germany's winter tank attack on Moscow",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Uphold Democracy",
+    "Type": "Operation",
+    "Date": "1994-1995",
+    "Significance": "U.S. intervention to restore Haitian president Jean-Bertrand Aristide",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Winter Storm",
+    "Type": "Operation",
+    "Date": "1942",
+    "Significance": "Failed German attempt to break the Soviet grip on Stalingrad",
+    "Frequency": 4
+  },
+  {
+    "Title": "Operation Z",
+    "Type": "Operation",
+    "Date": "1941",
+    "Significance": "Japanese codename for the attack on Pearl Harbor",
+    "Frequency": 4
+  },
+  {
+    "Title": "Peace of Constance",
+    "Type": "Treaty",
+    "Date": "1183",
+    "Significance": "Settlement between Emperor Frederick Barbarossa and the Lombard\nLeague",
+    "Frequency": 4
+  },
+  {
+    "Title": "Peace of Karlowitz",
+    "Type": "Treaty",
+    "Date": "1699",
+    "Significance": "Austria's rollback of Ottoman expansion in eastern Europe",
+    "Frequency": 4
+  },
+  {
+    "title": "Peace of Kn�red",
+    "type": "Treaty",
+    "date": 1613,
+    "frequency": 4
+  },
+  {
+    "title": "Peace of Lodi",
+    "type": "Treaty",
+    "date": 1454,
+    "frequency": 4
+  },
+  {
+    "title": "Peace of Venice",
+    "type": "Treaty",
+    "date": 1177,
+    "frequency": 4
+  },
+  {
+    "title": "peltasts",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": 4
+  },
+  {
+    "title": "Pennsylvania Reserves",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": 4
+  },
+  {
+    "title": "Pueblo Revolt",
+    "type": "Uprising",
+    "date": 1680,
+    "frequency": 4
+  },
+  {
+    "title": "Ratlines",
+    "type": "Operation",
+    "date": "mid 20th c.",
+    "frequency": 4
+  },
+  {
+    "title": "Second Battle of Hakata Bay",
+    "type": "Battle",
+    "date": 1281,
+    "frequency": 4
+  },
+  {
+    "title": "Second English Civil War",
+    "type": "War",
+    "date": 1648,
+    "frequency": 4
+  },
+  {
+    "title": "Siege of Cawnpore",
+    "type": "Battle",
+    "date": 1857,
+    "frequency": 4
+  },
+  {
+    "title": "Siege of Compi�gne",
+    "type": "Operation",
+    "date": 1430,
+    "frequency": 4
+  },
+  {
+    "title": "Siege of Madras",
+    "type": "Battle",
+    "date": "1758-1759",
+    "frequency": 4
+  },
+  {
+    "title": "Simla Accord",
+    "type": "Treaty",
+    "date": 1914,
+    "frequency": 4
+  },
+  {
+    "title": "Stafford and Lovell rebellion",
+    "type": "Uprising",
+    "date": 1486,
+    "frequency": 4
+  },
+  {
+    "title": "Sullivan Expedition",
+    "type": "Operation",
+    "date": 1779,
+    "frequency": 4
+  },
+  {
+    "title": "Tambov Rebellion",
+    "type": "Uprising",
+    "date": "1919-1921",
+    "frequency": 4
+  },
+  {
+    "title": "Task Force Smith",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": 4
+  },
+  {
+    "title": "Third Battle of Panipat",
+    "type": "Battle",
+    "date": 1761,
+    "frequency": 4
+  },
+  {
+    "title": "Treaty of Aigun",
+    "type": "Treaty",
+    "date": 1858,
+    "frequency": 4
+  },
+  {
+    "title": "Treaty of Jassy",
+    "type": "Treaty",
+    "date": 1792,
+    "frequency": 4
+  },
+  {
+    "title": "Treaty of Margus",
+    "type": "Treaty",
+    "date": 435,
+    "frequency": 4
+  },
+  {
+    "title": "Treaty of Medina del Campo",
+    "type": "Treaty",
+    "date": 1489,
+    "frequency": 4
+  },
+  {
+    "title": "Treaty of Nijmegen",
+    "type": "Treaty",
+    "date": "1678-1679",
+    "frequency": 4
+  },
+  {
+    "title": "Treaty of Perth",
+    "type": "Treaty",
+    "date": 1266,
+    "frequency": 4
+  },
+  {
+    "title": "V Corps",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": 4
+  },
+  {
+    "title": "Wars of the Diadochi",
+    "type": "War",
+    "date": "322 BC-281 BC",
+    "frequency": 4
+  },
+  {
+    "title": "X Corps",
+    "type": "Military Unit",
+    "date": null,
+    "frequency": 4
+  }
+]

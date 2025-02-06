@@ -1,0 +1,5000 @@
+[
+  {
+    "Title": "Parthenon",
+    "Type": "Building",
+    "Creator": "Ictinus and Callicrates\nPericles (patron)",
+    "Date": "447 BC",
+    "Freq.": "344"
+  },
+  {
+    "Title": "Mona Lisa",
+    "Type": "Painting",
+    "Creator": "Leonardo da Vinci",
+    "Date": "1500",
+    "Freq.": "338"
+  },
+  {
+    "Title": "Statue of Liberty",
+    "Type": "Sculpture",
+    "Creator": "Fr�d�ric-Auguste Bartholdi (sculptor)\nGustave Eiffel (engineer)",
+    "Date": "1886",
+    "Freq.": "333"
+  },
+  {
+    "Title": "Guernica",
+    "Type": "Painting",
+    "Creator": "Pablo Picasso",
+    "Date": "1937",
+    "Freq.": "311"
+  },
+  {
+    "Title": "Mount Rushmore",
+    "Type": "Sculpture",
+    "Creator": "Gutzon Borglum",
+    "Date": "1927-1941",
+    "Freq.": "304"
+  },
+  {
+    "Title": "Sistine Chapel",
+    "Type": "Building",
+    "Creator": "Giovanni Del Dolci\nPope Sixtus IV (patron)",
+    "Date": "1473",
+    "Freq.": "268"
+  },
+  {
+    "Title": "Saint Paul's Cathedral",
+    "Type": "Building",
+    "Creator": "Christopher Wren",
+    "Date": "1708",
+    "Freq.": "259"
+  },
+  {
+    "Title": "The Thinker",
+    "Type": "Sculpture",
+    "Creator": "Auguste Rodin",
+    "Date": "1900",
+    "Freq.": "253"
+  },
+  {
+    "Title": "The Persistence of Memory",
+    "Type": "Painting",
+    "Creator": "Salvador Dal�",
+    "Date": "1931",
+    "Freq.": "245"
+  },
+  {
+    "Title": "Nighthawks",
+    "Type": "Painting",
+    "Creator": "Edward Hopper",
+    "Date": "1942",
+    "Freq.": "243"
+  },
+  {
+    "Title": "Taj Mahal",
+    "Type": "Building",
+    "Creator": "Ustad Ahmad Lahori\nShah Jahan (patron)",
+    "Date": "1632",
+    "Freq.": "240"
+  },
+  {
+    "Title": "Notre Dame Cathedral",
+    "Type": "Building",
+    "Creator": "Maurice de Sully (patron)",
+    "Date": "1160-1345",
+    "Freq.": "238"
+  },
+  {
+    "Title": "American Gothic",
+    "Type": "Painting",
+    "Creator": "Grant Wood",
+    "Date": "1930",
+    "Freq.": "233"
+  },
+  {
+    "Title": "The Night Watch",
+    "Type": "Painting",
+    "Creator": "Rembrandt",
+    "Date": "1642",
+    "Freq.": "226"
+  },
+  {
+    "Title": "Lincoln Memorial",
+    "Type": "Building",
+    "Creator": "Henry Bacon",
+    "Date": "1922\n1793-1811\n(reconstructed",
+    "Freq.": "221"
+  },
+  {
+    "Title": "United States Capitol",
+    "Type": "Building",
+    "Creator": "Wiliam Thornton (original)\nBenjamin Latrobe, Charles Bullfinch, et al.\n(revisions)",
+    "Date": "1815-1826)",
+    "Freq.": "213"
+  },
+  {
+    "Title": "Fallingwater",
+    "Type": "Building",
+    "Creator": "Frank Lloyd Wright",
+    "Date": "1936",
+    "Freq.": "211"
+  },
+  {
+    "Title": "The Last Supper",
+    "Type": "Painting",
+    "Creator": "Leonardo da Vinci",
+    "Date": "1495-1498",
+    "Freq.": "209"
+  },
+  {
+    "Title": "The Gates of Hell",
+    "Type": "Sculpture",
+    "Creator": "Auguste Rodin",
+    "Date": "1880",
+    "Freq.": "206"
+  },
+  {
+    "Title": "The School of Athens",
+    "Type": "Painting",
+    "Creator": "Raphael",
+    "Date": "1509",
+    "Freq.": "199"
+  },
+  {
+    "Title": "The Birth of Venus",
+    "Type": "Painting",
+    "Creator": "Sandro Botticelli",
+    "Date": "1480",
+    "Freq.": "194"
+  },
+  {
+    "Title": "The Starry Night",
+    "Type": "Painting",
+    "Creator": "Vincent van Gogh",
+    "Date": "1889",
+    "Freq.": "194"
+  },
+  {
+    "Title": "Las Meninas",
+    "Type": "Painting",
+    "Creator": "Diego Vel�zquez",
+    "Date": "1656",
+    "Freq.": "190"
+  },
+  {
+    "Title": "David",
+    "Type": "Sculpture",
+    "Creator": "Michelangelo Buonarotti",
+    "Date": "1504",
+    "Freq.": "179"
+  },
+  {
+    "Title": "Bayeux Tapestry",
+    "Type": "Tapestry",
+    "Creator": "Bishop Odo (patron)",
+    "Date": "1080",
+    "Freq.": "178"
+  },
+  {
+    "Title": "Liberty Leading the People",
+    "Type": "Painting",
+    "Creator": "Eug�ne Delacroix",
+    "Date": "1830",
+    "Freq.": "177"
+  },
+  {
+    "Title": "St. Peter's Basilica",
+    "Type": "Building",
+    "Creator": "Donato Bramante (first architect)\nPope Julius II (patron)",
+    "Date": "1626",
+    "Freq.": "176"
+  },
+  {
+    "Title": "The Third of May, 1808",
+    "Type": "Painting",
+    "Creator": "Francisco Goya",
+    "Date": "1814",
+    "Freq.": "171"
+  },
+  {
+    "Title": "Empire State Building",
+    "Type": "Building",
+    "Creator": "(Firm of) Shreve, Lamb & Harmon",
+    "Date": "1931",
+    "Freq.": "169"
+  },
+  {
+    "Title": "The Death of Marat",
+    "Type": "Painting",
+    "Creator": "Jacques-Louis David",
+    "Date": "1793",
+    "Freq": "169"
+  },
+  {
+    "Title": "Westminster Abbey",
+    "Type": "Building",
+    "Creator": "Henry III of England (patron)",
+    "Date": "1245",
+    "Freq": "168"
+  },
+  {
+    "Title": "Eiffel Tower",
+    "Type": "Building",
+    "Creator": "Gustave Eiffel",
+    "Date": "1889",
+    "Freq": "167"
+  },
+  {
+    "Title": "David",
+    "Type": "Sculpture",
+    "Creator": "Donatello",
+    "Date": "c. 1440",
+    "Freq": "165"
+  },
+  {
+    "Title": "The Arnolfini Wedding",
+    "Type": "Painting",
+    "Creator": "Jan van Eyck",
+    "Date": "1434",
+    "Freq": "165"
+  },
+  {
+    "Title": "Hanging Gardens of Babylon",
+    "Type": "Building",
+    "Creator": "Nebuchadnezzar II (patron)",
+    "Date": "c. 600 BC",
+    "Freq": "164"
+  },
+  {
+    "Title": "Sunday Afternoon on the Island of La Grande Jatte",
+    "Type": "Painting",
+    "Creator": "Georges Seurat",
+    "Date": "1886",
+    "Freq": "164"
+  },
+  {
+    "Title": "Gateway Arch",
+    "Type": "Building",
+    "Creator": "Eero Saarinen",
+    "Date": "1965",
+    "Freq": "163"
+  },
+  {
+    "Title": "Piet�",
+    "Type": "Sculpture",
+    "Creator": "Michelangelo Buonarotti",
+    "Date": "1499",
+    "Freq": "163"
+  },
+  {
+    "Title": "Water Lilies",
+    "Type": "Painting",
+    "Creator": "Claude Monet",
+    "Date": "1899",
+    "Freq": "161"
+  },
+  {
+    "Title": "Hagia Sophia",
+    "Type": "Building",
+    "Creator": "Isidore of Miletus and Anthemius of Tralles",
+    "Date": "537",
+    "Freq": "160"
+  },
+  {
+    "Title": "Justinian the Great (patron)",
+    "Type": null,
+    "Creator": null,
+    "Date": null,
+    "Freq": null
+  },
+  {
+    "Title": "Roman Pantheon",
+    "Type": "Building",
+    "Creator": "Apollodorus of Damascus (traditionally)",
+    "Date": "c. 125",
+    "Freq": "154"
+  },
+  {
+    "Title": "Hadrian (patron)",
+    "Type": null,
+    "Creator": null,
+    "Date": null,
+    "Freq": null
+  },
+  {
+    "Title": "Arrangement in Gray and Black, No. 1: The Artist's Mother",
+    "Type": "Painting",
+    "Creator": "James McNeill Whistler",
+    "Date": "1871",
+    "Freq": "152"
+  },
+  {
+    "Title": "Uffizi Palace",
+    "Type": "Building",
+    "Creator": "Giorgio Vasari",
+    "Date": "1560-1581",
+    "Freq": "151"
+  },
+  {
+    "Title": "Cosimo I de' Medici (patron)",
+    "Type": null,
+    "Creator": null,
+    "Date": null,
+    "Freq": null
+  },
+  {
+    "Title": "Solomon R. Guggenheim Museum",
+    "Type": "Building",
+    "Creator": "Frank Lloyd Wright",
+    "Date": "1959",
+    "Freq": "150"
+  },
+  {
+    "Title": "Angkor Wat",
+    "Type": "Building",
+    "Creator": "Suryavarman II (patron)",
+    "Date": "12th century",
+    "Freq": "148"
+  },
+  {
+    "Title": "The Scream",
+    "Type": "Painting",
+    "Creator": "Edvard Munch",
+    "Date": "1893",
+    "Freq": "148"
+  },
+  {
+    "Title": "World Trade Center",
+    "Type": "Building",
+    "Creator": "Minoru Yamasaki",
+    "Date": "begun 1966",
+    "Freq": "148"
+  },
+  {
+    "Title": "Great Sphinx of Giza",
+    "Type": "Sculpture",
+    "Creator": "Khafre (probable patron)",
+    "Date": "c. 2500 BC",
+    "Freq": "145"
+  },
+  {
+    "Title": "Chrysler Building",
+    "Type": "Building",
+    "Creator": "William Van Alen",
+    "Date": "1930",
+    "Freq": "144"
+  },
+  {
+    "Title": "The Kiss",
+    "Type": "Sculpture",
+    "Creator": "Auguste Rodin",
+    "Date": "1886",
+    "Freq": "144"
+  },
+  {
+    "Title": "Gattamelata",
+    "Type": "Sculpture",
+    "Creator": "Donatello",
+    "Date": "1445",
+    "Freq": "143"
+  },
+  {
+    "Title": "Fountain",
+    "Type": "Sculpture",
+    "Creator": "Marcel Duchamp",
+    "Date": "1916",
+    "Freq": "142"
+  },
+  {
+    "Title": "The Ecstasy of Saint Teresa",
+    "Type": "Sculpture",
+    "Creator": "Gianlorenzo Bernini",
+    "Date": "1646",
+    "Freq": "142"
+  },
+  {
+    "Title": "Olympia",
+    "Type": "Painting",
+    "Creator": "�douard Manet",
+    "Date": "1863",
+    "Freq": "141"
+  },
+  {
+    "Title": "Church of the Sagrada Familia",
+    "Type": "Building",
+    "Creator": "Antonio Gaud�",
+    "Date": "begun 1882",
+    "Freq": "140"
+  },
+  {
+    "Title": "Venus de Milo",
+    "Type": "Sculpture",
+    "Creator": "Alexandros of Antioch",
+    "Date": "340 BC",
+    "Freq": "140"
+  },
+  {
+    "Title": "Praxiteles (former, mistaken attribution)",
+    "Type": null,
+    "Creator": null,
+    "Date": null,
+    "Freq": null
+  },
+  {
+    "Title": "Monticello",
+    "Type": "Building",
+    "Creator": "Thomas Jefferson",
+    "Date": "1768",
+    "Freq": "139"
+  },
+  {
+    "Title": "Temple of Jerusalem",
+    "Type": "Building",
+    "Creator": "Solomon (patron)",
+    "Date": "10th century BC",
+    "Freq": "138"
+  },
+  {
+    "Title": "Garden of Earthly Delights",
+    "Type": "Painting",
+    "Creator": "Hieronymus Bosch",
+    "Date": "1500",
+    "Freq": "137"
+  },
+  {
+    "Title": "Venus of Urbino",
+    "Type": "Painting",
+    "Creator": "Titian",
+    "Date": "1538",
+    "Freq": "137"
+  },
+  {
+    "Title": "Bird in Space",
+    "Type": "Sculpture",
+    "Creator": "Constantin Br�ncusi",
+    "Date": "1919",
+    "Freq": "136"
+  },
+  {
+    "Title": "Luncheon on the Grass",
+    "Type": "Painting",
+    "Creator": "�douard Manet",
+    "Date": "1863",
+    "Freq": "136"
+  },
+  {
+    "Title": "Last Judgment",
+    "Type": "Painting",
+    "Creator": "Michelangelo Buonarotti",
+    "Date": "1534",
+    "Freq": "133"
+  },
+  {
+    "Title": "Great Pyramid of Giza",
+    "Type": "Building",
+    "Creator": "Khufu (patron)",
+    "Date": "c. 2570 BC",
+    "Freq": "130"
+  },
+  {
+    "Title": "Hemiunu (architect)",
+    "Type": null,
+    "Creator": null,
+    "Date": null,
+    "Freq": null
+  },
+  {
+    "Title": "Colossus of Rhodes",
+    "Type": "Sculpture",
+    "Creator": "Chares of Lindos",
+    "Date": "292 BC",
+    "Freq": "129"
+  },
+  {
+    "Title": "Palace of Versailles",
+    "Type": "Building",
+    "Creator": "Louis Le Vau, Charles Le Brun, Andr� Le N�tre, et al.",
+    "Date": "1669",
+    "Freq": "127"
+  },
+  {
+    "Title": "Louis XIV of France (patron)",
+    "Type": null,
+    "Creator": null,
+    "Date": null,
+    "Freq": null
+  },
+  {
+    "Title": "Cathedral of Florence",
+    "Type": "Building",
+    "Creator": "Filippo Brunelleschi",
+    "Date": "1420",
+    "Freq": "124"
+  },
+  {
+    "Title": "Les Demoiselles d'Avignon",
+    "Type": "Painting",
+    "Creator": "Pablo Picasso",
+    "Date": "1907",
+    "Freq": "124"
+  },
+  {
+    "Title": "Washington Crossing the Delaware",
+    "Type": "Painting",
+    "Creator": "Emanuel Leutze",
+    "Date": "1851",
+    "Freq": "124"
+  },
+  {
+    "Title": "Impression: Sunrise",
+    "Type": "Painting",
+    "Creator": "Claude Monet",
+    "Date": "1872",
+    "Freq": "123"
+  },
+  {
+    "Title": "Abu Simbel",
+    "Type": "Building",
+    "Creator": "Ramses II (patron)",
+    "Date": "1250 BC",
+    "Freq": "119"
+  },
+  {
+    "Title": "Campbell's Soup Cans",
+    "Type": "Painting",
+    "Creator": "Andy Warhol",
+    "Date": "1962",
+    "Freq": "119"
+  },
+  {
+    "Title": "Perseus With the Head Of Medusa",
+    "Type": "Sculpture",
+    "Creator": "Benvenuto Cellini",
+    "Date": "1563",
+    "Freq.": "89"
+  },
+  {
+    "Title": "Statue of Zeus at Olympia",
+    "Type": "Sculpture",
+    "Creator": "Phidias",
+    "Date": "c. 435 BC",
+    "Freq.": "89"
+  },
+  {
+    "Title": "Arc de Triomphe",
+    "Type": "Monument",
+    "Creator": "Jean Fran�ois Chalgrin",
+    "Date": "1833-1836",
+    "Freq.": "88"
+  },
+  {
+    "Title": "Marilyn Monroe",
+    "Type": "Painting",
+    "Creator": "Andy Warhol",
+    "Date": "1962",
+    "Freq.": "87"
+  },
+  {
+    "Title": "Whaam!",
+    "Type": "Painting",
+    "Creator": "Roy Lichtenstein",
+    "Date": "1963",
+    "Freq.": "86"
+  },
+  {
+    "Title": "Lobster Trap and Fish Tail",
+    "Type": "Sculpture",
+    "Creator": "Alexander Calder",
+    "Date": "1939",
+    "Freq.": "84"
+  },
+  {
+    "Title": "Man at the Crossroads",
+    "Type": "Painting",
+    "Creator": "Diego Rivera",
+    "Date": "1933",
+    "Freq.": "84"
+  },
+  {
+    "Title": "Sydney Opera House",
+    "Type": "Building",
+    "Creator": "J�rn Utzon",
+    "Date": "1973",
+    "Freq.": "84"
+  },
+  {
+    "Title": "The Creation of Adam",
+    "Type": "Painting",
+    "Creator": "Michelangelo Buonarotti",
+    "Date": "1512",
+    "Freq.": "84"
+  },
+  {
+    "Title": "Taliesin",
+    "Type": "Building",
+    "Creator": "Frank Lloyd Wright",
+    "Date": "1911",
+    "Freq.": "83"
+  },
+  {
+    "Title": "Bronco Buster",
+    "Type": "Sculpture",
+    "Creator": "Frederic Remington",
+    "Date": "1901",
+    "Freq.": "82"
+  },
+  {
+    "Title": "Melencolia I",
+    "Type": "Woodcut",
+    "Creator": "Albrecht D�rer",
+    "Date": "1514",
+    "Freq.": "82"
+  },
+  {
+    "Title": "The Age of Bronze",
+    "Type": "Sculpture",
+    "Creator": "Auguste Rodin",
+    "Date": "1875",
+    "Freq.": "82"
+  },
+  {
+    "Title": "Death of General Wolfe",
+    "Type": "Painting",
+    "Creator": "Benjamin West",
+    "Date": "1770",
+    "Freq.": "81"
+  },
+  {
+    "Title": "Robie House",
+    "Type": "Building",
+    "Creator": "Frank Lloyd Wright",
+    "Date": "1910",
+    "Freq.": "78"
+  },
+  {
+    "Title": "Seagram Building",
+    "Type": "Building",
+    "Creator": "Philip Johnson and Ludwig Mies Van der Rohe",
+    "Date": "1956",
+    "Freq.": "78"
+  },
+  {
+    "Title": "The Bath",
+    "Type": "Painting",
+    "Creator": "Mary Cassatt",
+    "Date": "1891",
+    "Freq.": "78"
+  },
+  {
+    "Title": "The Treachery of Images",
+    "Type": "Painting",
+    "Creator": "Rene Magritte",
+    "Date": "1928-29",
+    "Freq.": "78"
+  },
+  {
+    "Title": "Sistine Chapel ceiling",
+    "Type": "Painting",
+    "Creator": "Michelangelo Buonarroti",
+    "Date": "1508-1512",
+    "Freq.": "77"
+  },
+  {
+    "Title": "The Raft of the Medusa",
+    "Type": "Painting",
+    "Creator": "Th�odore G�ricault",
+    "Date": "1818",
+    "Freq.": "77"
+  },
+  {
+    "Title": "Walt Disney Concert Hall",
+    "Type": "Building",
+    "Creator": "Frank Gehry",
+    "Date": "2003",
+    "Freq.": "77"
+  },
+  {
+    "Title": "Brandenburg Gate",
+    "Type": "Building",
+    "Creator": "Karl Gotthard Langhans",
+    "Date": "1788-1791",
+    "Freq.": "75"
+  },
+  {
+    "Title": "Florence Cathedral Baptistery",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "11th century",
+    "Freq.": "75"
+  },
+  {
+    "Title": "Houses of Parliament",
+    "Type": "Building",
+    "Creator": "Sir Charles Barry",
+    "Date": "1870",
+    "Freq.": "74"
+  },
+  {
+    "Title": "Rouen Cathedral",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "12th century",
+    "Freq.": "73"
+  },
+  {
+    "Title": "Laocoon and His Sons",
+    "Type": "Sculpture",
+    "Creator": "Agesander, Athenodoros, and Polydorus",
+    "Date": "1st century BC",
+    "Freq.": "72"
+  },
+  {
+    "Title": "The Dance",
+    "Type": "Painting",
+    "Creator": "Henri Matisse",
+    "Date": "1910",
+    "Freq.": "72"
+  },
+  {
+    "Title": "Haystacks",
+    "Type": "Painting",
+    "Creator": "Claude Monet",
+    "Date": "1891",
+    "Freq.": "70"
+  },
+  {
+    "Title": "Lincoln Center for the Performing Arts",
+    "Type": "Building",
+    "Creator": "Eero Saarinen and Philip Johnson",
+    "Date": "1972",
+    "Freq.": "70"
+  },
+  {
+    "Title": "Black Paintings",
+    "Type": "Painting",
+    "Creator": "Francisco de Goya",
+    "Date": "1819-1823",
+    "Freq.": "68"
+  },
+  {
+    "Title": "Death of Socrates",
+    "Type": "Painting",
+    "Creator": "Jacques-Louis David",
+    "Date": "1787",
+    "Freq.": "68"
+  },
+  {
+    "Title": "Independence Hall",
+    "Type": "Building",
+    "Creator": "Edmund Wooley and Andrew Hamilton",
+    "Date": "1732-1753",
+    "Freq.": "68"
+  },
+  {
+    "Title": "Tennis Court Oath",
+    "Type": "Painting",
+    "Creator": "Jacques-Louis David",
+    "Date": "1791",
+    "Freq.": "68"
+  },
+  {
+    "Title": "A Bar at the Folies-Berg�re",
+    "Type": "Painting",
+    "Creator": "�douard Manet",
+    "Date": "1882",
+    "Freq.": "67"
+  },
+  {
+    "Title": "L.H.O.O.Q",
+    "Type": "Painting",
+    "Creator": "Marcel Duchamp",
+    "Date": "1919",
+    "Freq.": "67"
+  },
+  {
+    "Title": "The Night Caf�",
+    "Type": "Painting",
+    "Creator": "Vincent van Gogh",
+    "Date": "1888",
+    "Freq.": "67"
+  },
+  {
+    "Title": "The Swing",
+    "Type": "Painting",
+    "Creator": "Jean-Honor� Fragonard",
+    "Date": "1765",
+    "Freq.": "67"
+  },
+  {
+    "Title": "View of Toledo",
+    "Type": "Painting",
+    "Creator": "El Greco",
+    "Date": "1604",
+    "Freq.": "67"
+  },
+  {
+    "Title": "Museum of Pop Culture",
+    "Type": "Building",
+    "Creator": "Frank Gehry",
+    "Date": "2000",
+    "Freq.": "66"
+  },
+  {
+    "Title": "Nocturne in Black and Gold: The Falling Rocket",
+    "Type": "Painting",
+    "Creator": "James McNeill Whistler",
+    "Date": "1877",
+    "Freq.": "66"
+  },
+  {
+    "Title": "Guggenheim Museum Bilbao",
+    "Type": "Building",
+    "Creator": "Frank Gehry",
+    "Date": "1997",
+    "Freq.": "65"
+  },
+  {
+    "Title": "The Sleeping Gypsy",
+    "Type": "Painting",
+    "Creator": "Henri Rousseau",
+    "Date": "1897",
+    "Freq.": "65"
+  },
+  {
+    "Title": "Vitruvian Man",
+    "Type": "Drawing",
+    "Creator": "Leonardo da Vinci",
+    "Date": "1490",
+    "Freq.": "64"
+  },
+  {
+    "Title": "Winged Victory of Samothrace",
+    "Type": "Sculpture",
+    "Creator": "unknown",
+    "Date": "c. 200 BC",
+    "Freq.": "64"
+  },
+  {
+    "Title": "Carnegie Hall",
+    "Type": "Building",
+    "Creator": "William Tuthill",
+    "Date": "opened 1891",
+    "Freq.": "63"
+  },
+  {
+    "Title": "Erechtheum",
+    "Type": "Building",
+    "Creator": "Mnesicles",
+    "Date": "421-407 BC",
+    "Freq.": "63"
+  },
+  {
+    "Title": "The Great Wave off Kanagawa",
+    "Type": "Print",
+    "Creator": "Katsushika Hokusai",
+    "Date": "1826",
+    "Freq.": "63"
+  },
+  {
+    "Title": "Saturn Devouring His Son",
+    "Type": "Painting",
+    "Creator": "Francisco de Goya",
+    "Date": "1821",
+    "Freq.": "62"
+  },
+  {
+    "Title": "Second Temple",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "c. 516 BC",
+    "Freq.": "62"
+  },
+  {
+    "Title": "The Yellow Christ",
+    "Type": "Painting",
+    "Creator": "Paul Gauguin",
+    "Date": "1889",
+    "Frequency": "62"
+  },
+  {
+    "Title": "Wainwright Building",
+    "Type": "Building",
+    "Creator": "Louis Sullivan and Dankmar Adler",
+    "Date": "1891",
+    "Frequency": "62"
+  },
+  {
+    "Title": "Crystal Palace",
+    "Type": "Building",
+    "Creator": "Joseph Paxton",
+    "Date": "1851",
+    "Frequency": "61"
+  },
+  {
+    "Title": "Vietnam Veterans Memorial",
+    "Type": "Monument",
+    "Creator": "Maya Lin",
+    "Date": "1982",
+    "Frequency": "61"
+  },
+  {
+    "Title": "Endless Column",
+    "Type": "Sculpture",
+    "Creator": "Constantin Br�ncusi",
+    "Date": "1938",
+    "Frequency": "60"
+  },
+  {
+    "Title": "Dying Slave",
+    "Type": "Sculpture",
+    "Creator": "Michelangelo Buonarotti",
+    "Date": "1516",
+    "Frequency": "59"
+  },
+  {
+    "Title": "The Son of Man",
+    "Type": "Painting",
+    "Creator": "Rene Magritte",
+    "Date": "1964",
+    "Frequency": "59"
+  },
+  {
+    "Title": "The Tribute Money",
+    "Type": "Painting",
+    "Creator": "Masaccio",
+    "Date": "1425",
+    "Frequency": "59"
+  },
+  {
+    "Title": "A Burial at Ornans",
+    "Type": "Painting",
+    "Creator": "Gustave Courbet",
+    "Date": "1849",
+    "Frequency": "58"
+  },
+  {
+    "Title": "Broadway Boogie-Woogie",
+    "Type": "Painting",
+    "Creator": "Piet Mondrian",
+    "Date": "1942",
+    "Frequency": "58"
+  },
+  {
+    "Title": "Tomb of Pope Julius II",
+    "Type": "Sculpture",
+    "Creator": "Michelangelo Buonarotti",
+    "Date": "1545",
+    "Frequency": "57"
+  },
+  {
+    "Title": "Chop Suey",
+    "Type": "Painting",
+    "Creator": "Edward Hopper",
+    "Date": "1929",
+    "Frequency": "56"
+  },
+  {
+    "Title": "Massacre at Chios",
+    "Type": "Painting",
+    "Creator": "Eug�ne Delacroix",
+    "Date": "1824",
+    "Frequency": "56"
+  },
+  {
+    "Title": "Ghent Altarpiece",
+    "Type": "Painting",
+    "Creator": "Jan and Hubert van Eyck",
+    "Date": "1415",
+    "Frequency": "55"
+  },
+  {
+    "Title": "Athenaeum Portrait of George Washington",
+    "Type": "Painting",
+    "Creator": "Gilbert Stuart",
+    "Date": "1796",
+    "Frequency": "54"
+  },
+  {
+    "Title": "Moulin Rouge",
+    "Type": "Building",
+    "Creator": "Charles Z�dler and Joseph Oller (founders)",
+    "Date": "1889",
+    "Frequency": "54"
+  },
+  {
+    "Title": "One World Trade Center",
+    "Type": "Building",
+    "Creator": "David Childs",
+    "Date": "2014",
+    "Frequency": "54"
+  },
+  {
+    "Title": "The Death of Sardanapalus",
+    "Type": "Painting",
+    "Creator": "Eug�ne Delacroix",
+    "Date": "1827",
+    "Frequency": "54"
+  },
+  {
+    "Title": "Landscape with the Fall of Icarus",
+    "Type": "Painting",
+    "Creator": "Pieter Bruegel the Elder",
+    "Date": "c. 1558",
+    "Frequency": "53"
+  },
+  {
+    "Title": "Temple of Artemis at Ephesus",
+    "Type": "Building",
+    "Creator": "Chersiphron and Metagenes",
+    "Date": "c. 550",
+    "Frequency": "53"
+  },
+  {
+    "Title": "Thirty-six Views of Mount Fuji",
+    "Type": "Print",
+    "Creator": "Hokusai Katsushika",
+    "Date": "1826-1833",
+    "Frequency": "53"
+  },
+  {
+    "Title": "Covent Garden",
+    "Type": "Building",
+    "Creator": "Edward Middleton Barry",
+    "Date": "1857-1858",
+    "Frequency": "52"
+  },
+  {
+    "Title": "Golden Salt Cellar of Francis I",
+    "Type": "Sculpture",
+    "Creator": "Benvenuto Cellini",
+    "Date": "c. 1540",
+    "Frequency": "52"
+  },
+  {
+    "Title": "Migrant Mother",
+    "Type": "Photograph",
+    "Creator": "Dorothea Lange",
+    "Date": "1936",
+    "Frequency": "52"
+  },
+  {
+    "Title": "The Calling of Saint Matthew",
+    "Type": "Painting",
+    "Creator": "Caravaggio",
+    "Date": "1599",
+    "Frequency": "52"
+  },
+  {
+    "Title": "The Fighting Temeraire",
+    "Type": "Painting",
+    "Creator": "J. M. W. Turner",
+    "Date": "1838",
+    "Frequency": "52"
+  },
+  {
+    "Title": "Three Musicians",
+    "Type": "Painting",
+    "Creator": "Pablo Picasso",
+    "Date": "1921",
+    "Frequency": "52"
+  },
+  {
+    "Title": "A Rake's Progress",
+    "Type": "Painting",
+    "Creator": "William Hogarth",
+    "Date": "1732-1733",
+    "Frequency": "51"
+  },
+  {
+    "Title": "Domus Aurea",
+    "Type": "Building",
+    "Creator": "Nero (patron)",
+    "Date": "68 AD",
+    "Frequency": "51"
+  },
+  {
+    "Title": "Full Fathom Five",
+    "Type": "Painting",
+    "Creator": "Jackson Pollock",
+    "Date": "1947",
+    "Frequency": "51"
+  },
+  {
+    "Title": "Knight, Death, and the Devil",
+    "Type": "Woodcut",
+    "Creator": "Albrecht D�rer",
+    "Date": "1513",
+    "Frequency": "51"
+  },
+  {
+    "Title": "Sunflowers",
+    "Type": "Painting",
+    "Creator": "Vincent van Gogh",
+    "Date": "1888",
+    "Frequency": "51"
+  },
+  {
+    "Title": "The Course of Empire",
+    "Type": "Painting",
+    "Creator": "Thomas Cole",
+    "Date": "1836",
+    "Frequency": "51"
+  },
+  {
+    "Title": "Apollo and Daphne",
+    "Type": "Sculpture",
+    "Creator": "Gianlorenzo Bernini",
+    "Date": "1616",
+    "Frequency": "50"
+  },
+  {
+    "Title": "Bridge of Sighs",
+    "Type": "Building",
+    "Creator": "Antonio Contino",
+    "Date": "c. 1600",
+    "Frequency": "50"
+  },
+  {
+    "Title": "Lavender Mist",
+    "Type": "Painting",
+    "Creator": "Jackson Pollock",
+    "Date": "1950",
+    "Frequency": "50"
+  },
+  {
+    "Title": "Breezing Up",
+    "Type": "Painting",
+    "Creator": "Winslow Homer",
+    "Date": "1876",
+    "Frequency": "48"
+  },
+  {
+    "Title": "Early Sunday Morning",
+    "Type": "Painting",
+    "Creator": "Edward Hopper",
+    "Date": "1930",
+    "Frequency": "48"
+  },
+  {
+    "Title": "French Panth�on",
+    "Type": "Building",
+    "Creator": "Jacques Germain Soufflot",
+    "Date": "1789",
+    "Frequency": "48"
+  },
+  {
+    "Title": "John Hancock Tower",
+    "Type": "Building",
+    "Creator": "I. M. Pei",
+    "Date": "1973",
+    "Frequency": "48"
+  },
+  {
+    "Title": "Lady with an Ermine",
+    "Type": "Painting",
+    "Creator": "Leonardo da Vinci",
+    "Date": "1490",
+    "Frequency": "48"
+  },
+  {
+    "Title": "Madonna of the Long Neck",
+    "Type": "Painting",
+    "Creator": "Parmigianino",
+    "Date": "1540",
+    "Frequency": "48"
+  },
+  {
+    "Title": "Portrait of Dr. Gachet",
+    "Type": "Painting",
+    "Creator": "Vincent van Gogh",
+    "Date": "1890",
+    "Frequency": "48"
+  },
+  {
+    "Title": "Cleopatra's Needles",
+    "Type": "Sculpture",
+    "Creator": "unknown",
+    "Date": "1450 BC",
+    "Frequency": "47"
+  },
+  {
+    "Title": "House of Wisdom",
+    "Type": "Building",
+    "Creator": "Abbasid Caliphate",
+    "Date": "8th century",
+    "Frequency": "47"
+  },
+  {
+    "Title": "Library of Alexandria",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "3rd century BCE",
+    "Frequency": "47"
+  },
+  {
+    "Title": "The Laughing Cavalier",
+    "Type": "Painting",
+    "Creator": "Frans Hals",
+    "Date": "1624",
+    "Frequency": "47"
+  },
+  {
+    "Title": "Brancacci Chapel",
+    "Type": "Painting",
+    "Creator": "Pietro Brancacci (patron)",
+    "Date": "begun 1386",
+    "Frequency": "46"
+  },
+  {
+    "Title": "Disputation of the Holy Sacrament",
+    "Type": "Painting",
+    "Creator": "Raphael",
+    "Date": "1509",
+    "Freq": "46"
+  },
+  {
+    "Title": "Mont Sainte-Victoire",
+    "Type": "Painting",
+    "Creator": "Paul C�zanne",
+    "Date": "1882",
+    "Freq": "46"
+  },
+  {
+    "Title": "The Kiss",
+    "Type": "Painting",
+    "Creator": "Gustav Klimt",
+    "Date": "1908",
+    "Freq": "46"
+  },
+  {
+    "Title": "Embarkation for Cythera",
+    "Type": "Painting",
+    "Creator": "Jean Antoine Watteau",
+    "Date": "1717",
+    "Freq": "45"
+  },
+  {
+    "Title": "Frieze of Life",
+    "Type": "Painting",
+    "Creator": "Edvard Munch",
+    "Date": "1890s",
+    "Freq": "45"
+  },
+  {
+    "Title": "Paul Revere",
+    "Type": "Painting",
+    "Creator": "John Singleton Copley",
+    "Date": "1765",
+    "Freq": "45"
+  },
+  {
+    "Title": "The Disasters of War",
+    "Type": "Painting",
+    "Creator": "Francisco de Goya",
+    "Date": "1810",
+    "Freq": "45"
+  },
+  {
+    "Title": "The Hunters in the Snow",
+    "Type": "Painting",
+    "Creator": "Pieter Bruegel the Elder",
+    "Date": "1565",
+    "Freq": "45"
+  },
+  {
+    "Title": "Bathers at Asni�res",
+    "Type": "Painting",
+    "Creator": "Georges Seurat",
+    "Date": "1884",
+    "Freq": "44"
+  },
+  {
+    "Title": "Farnsworth House",
+    "Type": "Building",
+    "Creator": "Ludwig Mies van der Rohe",
+    "Date": "1951",
+    "Freq": "44"
+  },
+  {
+    "Title": "Flamingo",
+    "Type": "Sculpture",
+    "Creator": "Alexander Calder",
+    "Date": "1974",
+    "Freq": "44"
+  },
+  {
+    "Title": "Georges Pompidou Center",
+    "Type": "Building",
+    "Creator": "Renzo Piano, Richard Rogers, and Gianfranco Franchini",
+    "Date": "opened 1977",
+    "Freq": "44"
+  },
+  {
+    "Title": "Hermes Bearing the Infant Dionysus",
+    "Type": "Sculpture",
+    "Creator": "Praxiteles",
+    "Date": "4th century BC",
+    "Freq": "44"
+  },
+  {
+    "Title": "Schonbrunn Palace",
+    "Type": "Building",
+    "Creator": "Fischer von Erlach",
+    "Date": "1688",
+    "Freq": "44"
+  },
+  {
+    "Title": "Daughters of Revolution",
+    "Type": "Painting",
+    "Creator": "Grant Wood",
+    "Date": "1932",
+    "Freq": "43"
+  },
+  {
+    "Title": "El Escorial",
+    "Type": "Building",
+    "Creator": "Juan Bautista de Toledo and Juan de Herrera",
+    "Date": "1584",
+    "Freq": "43"
+  },
+  {
+    "Title": "Keck Observatory",
+    "Type": "Building",
+    "Creator": "University of California",
+    "Date": "1993",
+    "Freq": "43"
+  },
+  {
+    "Title": "Kindred Spirits",
+    "Type": "Painting",
+    "Creator": "Asher Durand",
+    "Date": "1849",
+    "Freq": "43"
+  },
+  {
+    "Title": "Patience and Fortitude",
+    "Type": "Sculpture",
+    "Creator": "Edward Clark Potter",
+    "Date": "1911",
+    "Freq": "43"
+  },
+  {
+    "Title": "The Descent from the Cross",
+    "Type": "Painting",
+    "Creator": "Peter Paul Rubens",
+    "Date": "1611",
+    "Freq": "43"
+  },
+  {
+    "Title": "Blue Mosque",
+    "Type": "Building",
+    "Creator": "Sedefhar Mehmet Aga",
+    "Date": "1609-1616",
+    "Freq": "42"
+  },
+  {
+    "Title": "Temple of Kukulkan",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "9th-12th centuries",
+    "Freq": "42"
+  },
+  {
+    "Title": "Discobolus",
+    "Type": "Sculpture",
+    "Creator": "Myron",
+    "Date": "450 BC",
+    "Freq": "41"
+  },
+  {
+    "Title": "Flatiron Building",
+    "Type": "Building",
+    "Creator": "Daniel Burnham and John Wellborn Root",
+    "Date": "1902",
+    "Freq": "41"
+  },
+  {
+    "Title": "La Grande Odalisque",
+    "Type": "Painting",
+    "Creator": "Jean-Auguste-Dominique Ingres",
+    "Date": "1814",
+    "Freq": "41"
+  },
+  {
+    "Title": "The Surrender of Breda",
+    "Type": "Painting",
+    "Creator": "Diego Vel�zquez",
+    "Date": "1635",
+    "Freq": "40"
+  },
+  {
+    "Title": "The Toilet of Venus",
+    "Type": "Painting",
+    "Creator": "Diego Vel�zquez",
+    "Date": "1650",
+    "Freq": "40"
+  },
+  {
+    "Title": "Portrait of Adele Bloch-Bauer",
+    "Type": "Painting",
+    "Creator": "Gustav Klimt",
+    "Date": "1903",
+    "Freq": "39"
+  },
+  {
+    "Title": "The Helga Pictures",
+    "Type": "Painting",
+    "Creator": "Andrew Wyeth",
+    "Date": "1971-1985",
+    "Freq": "39"
+  },
+  {
+    "Title": "The Slave Ship",
+    "Type": "Painting",
+    "Creator": "J. M. W. Turner",
+    "Date": "1840",
+    "Freq": "39"
+  },
+  {
+    "Title": "Where Do We Come From? What Are We? Where Are We Going?",
+    "Type": "Painting",
+    "Creator": "Paul Gauguin",
+    "Date": "1897",
+    "Freq": "39"
+  },
+  {
+    "Title": "Marriage a la Mode",
+    "Type": "Painting",
+    "Creator": "William Hogarth",
+    "Date": "1745",
+    "Freq": "38"
+  },
+  {
+    "Title": "Moulin de la Galette",
+    "Type": "Painting",
+    "Creator": "Pierre Auguste Renoir",
+    "Date": "1876",
+    "Freq": "38"
+  },
+  {
+    "Title": "Palazzo Vecchio",
+    "Type": "Building",
+    "Creator": "Arnolfo di Cambio",
+    "Date": "1299",
+    "Freq": "38"
+  },
+  {
+    "Title": "Parson Weems' Fable",
+    "Type": "Painting",
+    "Creator": "Grant Wood",
+    "Date": "1939",
+    "Freq": "38"
+  },
+  {
+    "Title": "Self-Portrait with Bandaged Ear",
+    "Type": "Painting",
+    "Creator": "Vincent van Gogh",
+    "Date": "1889",
+    "Freq": "38"
+  },
+  {
+    "Title": "The White Girl",
+    "Type": "Painting",
+    "Creator": "James McNeill Whistler",
+    "Date": "1861-1862",
+    "Freq": "38"
+  },
+  {
+    "Title": "Cornaro Chapel",
+    "Type": "Building",
+    "Creator": "Gianlorenzo Bernini",
+    "Date": "1652",
+    "Freq": "37"
+  },
+  {
+    "Title": "Propylaca",
+    "Type": "Building",
+    "Creator": "Mnesicles",
+    "Date": "begun 437 BC",
+    "Freq": "37"
+  },
+  {
+    "Title": "Casa Rosada",
+    "Type": "Building",
+    "Creator": "Francesco Tamburini",
+    "Date": "1882",
+    "Freq": "36"
+  },
+  {
+    "Title": "Cloud Gate",
+    "Type": "Sculpture",
+    "Creator": "Anish Kapoor",
+    "Date": "2006",
+    "Freq": "36"
+  },
+  {
+    "Title": "Drowning Girl",
+    "Type": "Painting",
+    "Creator": "Roy Lichtenstein",
+    "Date": "1963",
+    "Freq": "36"
+  },
+  {
+    "Title": "Santa Maria delle Grazie",
+    "Type": "Building",
+    "Creator": "Guiniforte Solari",
+    "Date": "1469",
+    "Freq": "36"
+  },
+  {
+    "Title": "The Dance Class",
+    "Type": "Painting",
+    "Creator": "Edgar Degas",
+    "Date": "1874",
+    "Freq": "36"
+  },
+  {
+    "Title": "The Green Line",
+    "Type": "Painting",
+    "Creator": "Henri Matisse",
+    "Date": "1905",
+    "Freq": "36"
+  },
+  {
+    "Title": "The Rape of Europa",
+    "Type": "Painting",
+    "Creator": "Titian",
+    "Date": "1562",
+    "Freq": "36"
+  },
+  {
+    "Title": "Aristotle Contemplating the Bust of Homer",
+    "Type": "Painting",
+    "Creator": "Rembrandt",
+    "Date": "1653",
+    "Freq": "35"
+  },
+  {
+    "Title": "Ascending and Descending",
+    "Type": "Drawing",
+    "Creator": "M. C. Escher",
+    "Date": "1960",
+    "Freq": "35"
+  },
+  {
+    "Title": "Belshazzar's Feast",
+    "Type": "Painting",
+    "Creator": "Rembrandt",
+    "Date": "1635",
+    "Freq": "35"
+  },
+  {
+    "Title": "Napoleon Crossing the Alps",
+    "Type": "Painting",
+    "Creator": "Jacques-Louis David",
+    "Date": "1801",
+    "Freq": "35"
+  },
+  {
+    "Title": "Baldacchino",
+    "Type": "Sculpture",
+    "Creator": "Gianlorenzo Bernini",
+    "Date": "1633",
+    "Freq": "34"
+  },
+  {
+    "Title": "Boy with a Pipe",
+    "Type": "Painting",
+    "Creator": "Pablo Picasso",
+    "Date": "1905",
+    "Freq": "34"
+  },
+  {
+    "Title": "Drawing Hands",
+    "Type": "Lithograph",
+    "Creator": "M. C. Escher",
+    "Date": "1948",
+    "Freq": "34"
+  },
+  {
+    "Title": "Moon and Half Dome",
+    "Type": "Photograph",
+    "Creator": "Ansel Adams",
+    "Date": "1960",
+    "Freq": "34"
+  },
+  {
+    "Title": "Peasant Wedding",
+    "Type": "Painting",
+    "Creator": "Pieter Bruegel the Elder",
+    "Date": "1566",
+    "Freq": "34"
+  },
+  {
+    "Title": "The Milkmaid",
+    "Type": "Painting",
+    "Creator": "Jan Vermeer",
+    "Date": "1658",
+    "Freq": "34"
+  },
+  {
+    "Title": "The Oxbow",
+    "Type": "Painting",
+    "Creator": "Thomas Cole",
+    "Date": "1836",
+    "Freq": "34"
+  },
+  {
+    "Title": "The Red Room",
+    "Type": "Painting",
+    "Creator": "Henri Matisse",
+    "Date": "1908",
+    "Freq": "34"
+  },
+  {
+    "Title": "Trevi Fountain",
+    "Type": "Sculpture",
+    "Creator": "Nicola Salvi",
+    "Date": "1762",
+    "Freq": "34"
+  },
+  {
+    "Title": "Woman",
+    "Type": "Painting",
+    "Creator": "Willem de Kooning",
+    "Date": "1954",
+    "Freq": "34"
+  },
+  {
+    "Title": "Women of Algiers",
+    "Type": "Painting",
+    "Creator": "Eug�ne Delacroix",
+    "Date": "1834",
+    "Freq": "34"
+  },
+  {
+    "Title": "Autumn Rhythm",
+    "Type": "Painting",
+    "Creator": "Jackson Pollock",
+    "Date": "1950",
+    "Freq": "33"
+  },
+  {
+    "Title": "Golconda",
+    "Type": "Painting",
+    "Creator": "Rene Magritte",
+    "Date": "1953",
+    "Freq": "33"
+  },
+  {
+    "Title": "Swans Reflecting Elephants",
+    "Type": "Painting",
+    "Creator": "Salvador Dali",
+    "Date": "1937",
+    "Freq": "33"
+  },
+  {
+    "Title": "The Stone Breakers",
+    "Type": "Painting",
+    "Creator": "Gustave Courbet",
+    "Date": "1849",
+    "Freq": "33"
+  },
+  {
+    "Title": "The Temptation of St. Anthony",
+    "Type": "Painting",
+    "Creator": "Hieronymus Bosch",
+    "Date": "1874",
+    "Freq": "33"
+  },
+  {
+    "Title": "Tuileries Palace",
+    "Type": "Building",
+    "Creator": "Philibert de l'Orme",
+    "Date": "1564",
+    "Freq": "33"
+  },
+  {
+    "Title": "Venus Victrix",
+    "Type": "Sculpture",
+    "Creator": "Antonio Canova",
+    "Date": "1804",
+    "Freq": "33"
+  },
+  {
+    "Title": "At the Moulin Rouge",
+    "Type": "Painting",
+    "Creator": "Henri de Toulouse Lautrec",
+    "Date": "1892",
+    "Freq": "32"
+  },
+  {
+    "Title": "Join, or Die",
+    "Type": "Drawing",
+    "Creator": "Benjamin Franklin",
+    "Date": "1754",
+    "Freq": "32"
+  },
+  {
+    "Title": "L'Absinthe",
+    "Type": "Painting",
+    "Creator": "Edgar Degas",
+    "Date": "1876",
+    "Freq": "32"
+  },
+  {
+    "Title": "Pitti Palace",
+    "Type": "Building",
+    "Creator": "Luca Fancelli",
+    "Date": "15th century",
+    "Freq": "32"
+  },
+  {
+    "Title": "Taliesin West",
+    "Type": "Building",
+    "Creator": "Frank Lloyd Wright",
+    "Date": "1937-1959",
+    "Freq": "32"
+  },
+  {
+    "Title": "The Gates",
+    "Type": "Sculpture",
+    "Creator": "Christo and Jeanne-Claude",
+    "Date": "2005",
+    "Freq": "32"
+  },
+  {
+    "Title": "The Hallucinogenic Toreador",
+    "Type": "Painting",
+    "Creator": "Salvador Dal�",
+    "Date": "1970",
+    "Freq": "32"
+  },
+  {
+    "Title": "The Swimming Hole",
+    "Type": "Painting",
+    "Creator": "Thomas Eakins",
+    "Date": "1885",
+    "Freq": "32"
+  },
+  {
+    "Title": "Trajan's Column",
+    "Type": "Monument",
+    "Creator": "Apollodorus of Damascus",
+    "Date": "113",
+    "Freq": "32"
+  },
+  {
+    "Title": "Aphrodite of Knidos",
+    "Type": "Sculpture",
+    "Creator": "Praxiteles",
+    "Date": "4th century BC",
+    "Freq": "31"
+  },
+  {
+    "Title": "Bedroom in Arles",
+    "Type": "Painting",
+    "Creator": "Vincent van Gogh",
+    "Date": "1888",
+    "Freq": "31"
+  },
+  {
+    "Title": "Lamentation",
+    "Type": "Painting",
+    "Creator": "Giotto di Bondone",
+    "Date": "1306",
+    "Freq": "31"
+  },
+  {
+    "Title": "Max Schmitt in a Single Scull",
+    "Type": "Painting",
+    "Creator": "Thomas Eakins",
+    "Date": "1871",
+    "Freq": "31"
+  },
+  {
+    "Title": "Moonrise, Hernandez, New Mexico",
+    "Type": "Photograph",
+    "Creator": "Ansel Adams",
+    "Date": "1941",
+    "Freq": "31"
+  },
+  {
+    "Title": "Neuschwanstein Castle",
+    "Type": "Building",
+    "Creator": "Eduard Riedel",
+    "Date": "1886",
+    "Freq": "31"
+  },
+  {
+    "Title": "The Blue Nude",
+    "Type": "Painting",
+    "Creator": "Henri Matisse",
+    "Date": "1907",
+    "Freq": "31"
+  },
+  {
+    "Title": "The Boating Party",
+    "Type": "Painting",
+    "Creator": "Mary Cassatt",
+    "Date": "1894",
+    "Freq": "31"
+  },
+  {
+    "Title": "The New Orleans Cotton Exchange",
+    "Type": "Painting",
+    "Creator": "Edgar Degas",
+    "Date": "1873",
+    "Freq": "31"
+  },
+  {
+    "Title": "Transamerica Pyramid",
+    "Type": "Building",
+    "Creator": "William Pereira",
+    "Date": "1972",
+    "Freq": "31"
+  },
+  {
+    "Title": "Adoration of the Magi",
+    "Type": "Painting",
+    "Creator": "Giotto di Bondone",
+    "Date": "c. 1301",
+    "Freq": "30"
+  },
+  {
+    "Title": "Castel Sant'Angelo",
+    "Type": "Building",
+    "Creator": "Hadrian (patron)",
+    "Date": "AD 130s",
+    "Freq": "30"
+  },
+  {
+    "Title": "Crucifixion, Corpus Hypercubus",
+    "Type": "Painting",
+    "Creator": "Salvador Dali",
+    "Date": "1954",
+    "Freq": "30"
+  },
+  {
+    "Title": "Mr. and Mrs. Andrews",
+    "Type": "Painting",
+    "Creator": "Thomas Gainsborough",
+    "Date": "1749",
+    "Freq": "30"
+  },
+  {
+    "Title": "Ophelia",
+    "Type": "Painting",
+    "Creator": "John Everett Millais",
+    "Date": "1851",
+    "Freq": "30"
+  },
+  {
+    "Title": "Orsanmichele",
+    "Type": "Building",
+    "Creator": "Francesco Talenti, Neri di Fioravante, and Benci di Cione",
+    "Date": "1337",
+    "Freq.": "30"
+  },
+  {
+    "Title": "Raising the Flag on Iwo Jima",
+    "Type": "Photograph",
+    "Creator": "Joe Rosenthal",
+    "Date": "1945",
+    "Freq.": "30"
+  },
+  {
+    "Title": "Snap the Whip",
+    "Type": "Painting",
+    "Creator": "Winslow Homer",
+    "Date": "1872",
+    "Freq.": "30"
+  },
+  {
+    "Title": "Spiral Jetty",
+    "Type": "Sculpture",
+    "Creator": "Robert Smithson",
+    "Date": "1970",
+    "Freq.": "30"
+  },
+  {
+    "Title": "The Expulsion from the Garden of Eden",
+    "Type": "Painting",
+    "Creator": "Masaccio",
+    "Date": "c. 1425",
+    "Freq.": "30"
+  },
+  {
+    "Title": "The Jewish Bride",
+    "Type": "Painting",
+    "Creator": "Rembrandt",
+    "Date": "1665",
+    "Freq.": "30"
+  },
+  {
+    "Title": "The Voyage of Life",
+    "Type": "Painting",
+    "Creator": "Thomas Cole",
+    "Date": "1840",
+    "Freq.": "30"
+  },
+  {
+    "Title": "Chartres Cathedral",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "begun 1145",
+    "Freq.": "29"
+  },
+  {
+    "Title": "Crazy Horse Memorial",
+    "Type": "Sculpture",
+    "Creator": "Korczak Ziolkowski",
+    "Date": "begun 1948",
+    "Freq.": "29"
+  },
+  {
+    "Title": "Detroit Industry",
+    "Type": "Painting",
+    "Creator": "Diego Rivera",
+    "Date": "1933",
+    "Freq.": "29"
+  },
+  {
+    "Title": "Lansdowne portrait",
+    "Type": "Painting",
+    "Creator": "Gilbert Stuart",
+    "Date": "1796",
+    "Freq.": "29"
+  },
+  {
+    "Title": "Madonna of the Goldfinch",
+    "Type": "Painting",
+    "Creator": "Raphael",
+    "Date": "1505-1506",
+    "Freq.": "29"
+  },
+  {
+    "Title": "Relativity",
+    "Type": "Drawing",
+    "Creator": "M. C. Escher",
+    "Date": "1953",
+    "Freq.": "29"
+  },
+  {
+    "Title": "Sacred and Profane Love",
+    "Type": "Painting",
+    "Creator": "Titian",
+    "Date": "1514",
+    "Freq.": "29"
+  },
+  {
+    "Title": "Sleeping Muse",
+    "Type": "Sculpture",
+    "Creator": "Constantin Br�ncusi",
+    "Date": "1910",
+    "Freq.": "29"
+  },
+  {
+    "Title": "The Artist's Studio",
+    "Type": "Painting",
+    "Creator": "Gustave Courbet",
+    "Date": "1855",
+    "Freq.": "29"
+  },
+  {
+    "Title": "The Card Players",
+    "Type": "Painting",
+    "Creator": "Paul C�zanne",
+    "Date": "1890",
+    "Freq.": "29"
+  },
+  {
+    "Title": "The Problem We All Live With",
+    "Type": "Painting",
+    "Creator": "Norman Rockwell",
+    "Date": "1964",
+    "Freq.": "29"
+  },
+  {
+    "Title": "The Shard",
+    "Type": "Building",
+    "Creator": "Renzo Piano",
+    "Date": "2012",
+    "Freq.": "29"
+  },
+  {
+    "Title": "The Supper at Emmaus",
+    "Type": "Painting",
+    "Creator": "Caravaggio",
+    "Date": "1602",
+    "Freq.": "29"
+  },
+  {
+    "Title": "Anne Frank House",
+    "Type": "Building",
+    "Creator": "Dirk van Delft",
+    "Date": "1635",
+    "Freq.": "28"
+  },
+  {
+    "Title": "Banqueting House at Whitehall",
+    "Type": "Building",
+    "Creator": "Inigo Jones",
+    "Date": "1622",
+    "Freq.": "28"
+  },
+  {
+    "Title": "Biltmore House",
+    "Type": "Building",
+    "Creator": "Richard Morris Hunt and Frederick Law Olmsted",
+    "Date": "1889-1895",
+    "Freq.": "28"
+  },
+  {
+    "Title": "Blue Poles",
+    "Type": "Painting",
+    "Creator": "Jackson Pollock",
+    "Date": "1952",
+    "Freq.": "28"
+  },
+  {
+    "Title": "Bronze Horseman",
+    "Type": "Sculpture",
+    "Creator": "�tienne Maurice Falconet",
+    "Date": "1782",
+    "Freq.": "28"
+  },
+  {
+    "Title": "Mrs. Siddons as the Tragic Muse",
+    "Type": "Painting",
+    "Creator": "Joshua Reynolds",
+    "Date": "1784",
+    "Freq.": "28"
+  },
+  {
+    "Title": "Sanssouci",
+    "Type": "Building",
+    "Creator": "Georg Wenzeslaus von Knobelsdorff",
+    "Date": "1745-1747",
+    "Freq.": "28"
+  },
+  {
+    "Title": "St. Jerome in His Study",
+    "Type": "Etching",
+    "Creator": "Albrecht D�rer",
+    "Date": "1514",
+    "Freq.": "28"
+  },
+  {
+    "Title": "Taipei 101",
+    "Type": "Building",
+    "Creator": "C. Y. Lee & Partners",
+    "Date": "2004",
+    "Freq.": "28"
+  },
+  {
+    "Title": "The Nude Maja",
+    "Type": "Painting",
+    "Creator": "Francisco de Goya",
+    "Date": "1800",
+    "Freq.": "28"
+  },
+  {
+    "Title": "Bedlam",
+    "Type": "Building",
+    "Creator": "Robert Hooke",
+    "Date": "1676",
+    "Freq.": "27"
+  },
+  {
+    "Title": "Bicycle Wheel",
+    "Type": "Sculpture",
+    "Creator": "Marcel Duchamp",
+    "Date": "1913",
+    "Freq.": "27"
+  },
+  {
+    "Title": "Isenheim Altarpiece",
+    "Type": "Painting",
+    "Creator": "Matthias Gr�newald",
+    "Date": "1509",
+    "Freq.": "27"
+  },
+  {
+    "Title": "Johnson Wax Administration Building",
+    "Type": "Building",
+    "Creator": "Frank Lloyd Wright",
+    "Date": "1936-1939",
+    "Freq.": "27"
+  },
+  {
+    "Title": "The Music Lesson",
+    "Type": "Painting",
+    "Creator": "Jan Vermeer",
+    "Date": "1662-1665",
+    "Freq.": "27"
+  },
+  {
+    "Title": "The Railway",
+    "Type": "Painting",
+    "Creator": "�douard Manet",
+    "Date": "1873",
+    "Freq.": "27"
+  },
+  {
+    "Title": "The Table of Silence",
+    "Type": "Sculpture",
+    "Creator": "Constantin Br�ncusi",
+    "Date": "1937",
+    "Freq.": "27"
+  },
+  {
+    "Title": "Apostolic Palace",
+    "Type": "Building",
+    "Creator": "Donato Bramante",
+    "Date": "1589",
+    "Freq.": "26"
+  },
+  {
+    "Title": "Beethoven Frieze",
+    "Type": "Painting",
+    "Creator": "Gustav Klimt",
+    "Date": "1902",
+    "Freq.": "26"
+  },
+  {
+    "Title": "Church of the Holy Sepulcher",
+    "Type": "Building",
+    "Creator": "Constantine the Great (patron)",
+    "Date": "1144",
+    "Freq.": "26"
+  },
+  {
+    "Title": "Cow's Skull: Red, White, and Blue",
+    "Type": "Painting",
+    "Creator": "Georgia O'Keeffe",
+    "Date": "1931",
+    "Freq.": "26"
+  },
+  {
+    "Title": "Irises",
+    "Type": "Painting",
+    "Creator": "Vincent van Gogh",
+    "Date": "1889",
+    "Freq.": "26"
+  },
+  {
+    "Title": "Marilyn Diptych",
+    "Type": "Painting",
+    "Creator": "Andy Warhol",
+    "Date": "1962",
+    "Freq.": "26"
+  },
+  {
+    "Title": "Palais Garnier",
+    "Type": "Building",
+    "Creator": "Charles Garnier",
+    "Date": "1861",
+    "Freq.": "26"
+  },
+  {
+    "Title": "Portrait of Pope Innocent X",
+    "Type": "Painting",
+    "Creator": "Diego Vel�zquez",
+    "Date": "1650",
+    "Freq.": "26"
+  },
+  {
+    "Title": "The Sick Child",
+    "Type": "Painting",
+    "Creator": "Edvard Munch",
+    "Date": "1886 and 1896",
+    "Freq.": "26"
+  },
+  {
+    "Title": "The Three Graces",
+    "Type": "Painting",
+    "Creator": "Peter Paul Rubens",
+    "Date": "1639",
+    "Freq.": "26"
+  },
+  {
+    "Title": "The Last Supper",
+    "Type": "Painting",
+    "Creator": "Tintoretto",
+    "Date": "1592-94",
+    "Freq.": 21
+  },
+  {
+    "Title": "The Menaced Assassin",
+    "Type": "Painting",
+    "Creator": "Ren� Magritte",
+    "Date": "1926",
+    "Freq.": 21
+  },
+  {
+    "Title": "The Storm on the Sea of Galilee",
+    "Type": "Painting",
+    "Creator": "Rembrandt",
+    "Date": "1633",
+    "Freq.": 21
+  },
+  {
+    "Title": "\"Tank Man\" photograph",
+    "Type": "Photograph",
+    "Creator": "Jeff Widener",
+    "Date": "1989",
+    "Freq.": 20
+  },
+  {
+    "Title": "A Harlot's Progress",
+    "Type": "Painting",
+    "Creator": "William Hogarth",
+    "Date": "1732",
+    "Freq.": 20
+  },
+  {
+    "Title": "Arch of Titus",
+    "Type": "Monument",
+    "Creator": "Rabirius (disputed)",
+    "Date": "AD 81",
+    "Freq.": 20
+  },
+  {
+    "Title": "Departure of the Volunteers",
+    "Type": "Sculpture",
+    "Creator": "Fran�ois Rude",
+    "Date": "1836",
+    "Freq.": 20
+  },
+  {
+    "Title": "Glass House",
+    "Type": "Building",
+    "Creator": "Philip Johnson",
+    "Date": "1947",
+    "Freq.": 20
+  },
+  {
+    "Title": "Isle of the Dead",
+    "Type": "Painting",
+    "Creator": "Arnold B�cklin",
+    "Date": "1880-86",
+    "Freq.": 20
+  },
+  {
+    "Title": "Lake Shore Drive Apartments",
+    "Type": "Building",
+    "Creator": "Ludwig Mies van der Rohe",
+    "Date": "1951",
+    "Freq.": 20
+  },
+  {
+    "Title": "Mares of Diomedes",
+    "Type": "Sculpture",
+    "Creator": "Gutzon Borglum",
+    "Date": "1904",
+    "Freq.": 20
+  },
+  {
+    "Title": "N�tre Dame du Haut",
+    "Type": "Building",
+    "Creator": "Le Corbusier",
+    "Date": "1953-55",
+    "Freq.": 20
+  },
+  {
+    "Title": "Penn Station",
+    "Type": "Building",
+    "Creator": "McKim, Mead, and White (originally)",
+    "Date": "1905-1910",
+    "Freq.": 20
+  },
+  {
+    "Title": "Portrait of Suzanne Bloch",
+    "Type": "Painting",
+    "Creator": "Pablo Picasso",
+    "Date": "1904",
+    "Freq.": 20
+  },
+  {
+    "Title": "Ryugyong Hotel",
+    "Type": "Building",
+    "Creator": "Baikdoosan Architects & Engineers",
+    "Date": "1987",
+    "Freq.": 20
+  },
+  {
+    "Title": "The Conversion of St. Paul",
+    "Type": "Painting",
+    "Creator": "Caravaggio",
+    "Date": "1600",
+    "Freq.": 20
+  },
+  {
+    "Title": "The Human Condition",
+    "Type": "Painting",
+    "Creator": "Ren� Magritte",
+    "Date": "1933",
+    "Freq.": 20
+  },
+  {
+    "Title": "The Joy of Life",
+    "Type": "Painting",
+    "Creator": "Henri Matisse",
+    "Date": "1906",
+    "Freq.": 20
+  },
+  {
+    "Title": "Beata Beatrix",
+    "Type": "Painting",
+    "Creator": "Dante Gabriel Rossetti",
+    "Date": "1864",
+    "Freq.": 19
+  },
+  {
+    "Title": "Brighton Hotel",
+    "Type": "Building",
+    "Creator": "John Whichcord Jr.",
+    "Date": "1864",
+    "Freq.": 19
+  },
+  {
+    "Title": "Chapultepec Castle",
+    "Type": "Building",
+    "Creator": "Francisco Bambitelli",
+    "Date": "1863",
+    "Freq.": 19
+  },
+  {
+    "Title": "Death in the Sick Room",
+    "Type": "Painting",
+    "Creator": "Edvard Munch",
+    "Date": "1893",
+    "Freq.": 19
+  },
+  {
+    "Title": "Dogs Playing Poker",
+    "Type": "Painting",
+    "Creator": "C. M. Coolidge",
+    "Date": "1903-1910",
+    "Freq.": 19
+  },
+  {
+    "Title": "Gherkin",
+    "Type": "Building",
+    "Creator": "Foster and partners",
+    "Date": "2003",
+    "Freq.": 19
+  },
+  {
+    "Title": "La Fenice",
+    "Type": "Building",
+    "Creator": "Aldo Rossi (most recent)",
+    "Date": "1792, 1837, 2003",
+    "Freq.": 19
+  },
+  {
+    "Title": "Little Dancer of Fourteen Years",
+    "Type": "Sculpture",
+    "Creator": "Edgar Degas",
+    "Date": "1880",
+    "Freq.": 19
+  },
+  {
+    "Title": "Nightmare",
+    "Type": "Painting",
+    "Creator": "Henry Fuseli",
+    "Date": "1781",
+    "Freq.": 19
+  },
+  {
+    "Title": "Rhinoceros",
+    "Type": "Woodcut",
+    "Creator": "Albrecht D�rer",
+    "Date": "1515",
+    "Freq.": 19
+  },
+  {
+    "Title": "Stag at Sharkey's",
+    "Type": "Painting",
+    "Creator": "George Bellows",
+    "Date": "1909",
+    "Freq.": 19
+  },
+  {
+    "Title": "The Battle of San Romano",
+    "Type": "Painting",
+    "Creator": "Paolo Uccello",
+    "Date": "1438-1455",
+    "Freq.": 19
+  },
+  {
+    "Title": "Waldorf-Astoria Hotel",
+    "Type": "Building",
+    "Creator": "Schultze & Weaver",
+    "Date": "1931",
+    "Freq.": 19
+  },
+  {
+    "Title": "Wanderer Above the Sea of Fog",
+    "Type": "Painting",
+    "Creator": "Caspar David Friedrich",
+    "Date": "c. 1818",
+    "Freq.": 19
+  },
+  {
+    "Title": "Allegory of Painting",
+    "Type": "Painting",
+    "Creator": "Jan Vermeer",
+    "Date": "1665",
+    "Freq.": 18
+  },
+  {
+    "Title": "Bayreuth Festspielhaus",
+    "Type": "Building",
+    "Creator": "Richard Wagner",
+    "Date": "1876",
+    "Freq.": 18
+  },
+  {
+    "Title": "Houses at L'Estaque",
+    "Type": "Painting",
+    "Creator": "Georges Braque",
+    "Date": "1908",
+    "Freq.": 18
+  },
+  {
+    "Title": "Iolani Palace",
+    "Type": "Building",
+    "Creator": "Thomas J. Baker, Charles J. Wall, Isaac Moore",
+    "Date": "1879",
+    "Freq.": 18
+  },
+  {
+    "Title": "Leinster House",
+    "Type": "Building",
+    "Creator": "Richard Cassels",
+    "Date": "1745-1748",
+    "Freq.": 18
+  },
+  {
+    "Title": "Lobster Telephone",
+    "Type": "Sculpture",
+    "Creator": "Salvador Dal�",
+    "Date": "1936",
+    "Freq.": 18
+  },
+  {
+    "Title": "Man in a Red Turban",
+    "Type": "Painting",
+    "Creator": "Jan van Eyck",
+    "Date": "1433",
+    "Freq.": 18
+  },
+  {
+    "Title": "Paris Street; Rainy Day",
+    "Type": "Painting",
+    "Creator": "Gustave Caillebotte",
+    "Date": "1877",
+    "Freq.": 18
+  },
+  {
+    "Title": "The Execution of the Emperor Maximilian",
+    "Type": "Painting",
+    "Creator": "�douard Manet",
+    "Date": "1869",
+    "Freq.": 18
+  },
+  {
+    "Title": "The Gleaners",
+    "Type": "Painting",
+    "Creator": "Jean-Fran�ois Millet",
+    "Date": "1857",
+    "Freq.": 18
+  },
+  {
+    "Title": "TWA terminal",
+    "Type": "Building",
+    "Creator": "Eero Saarinen",
+    "Date": "1959",
+    "Freq.": 18
+  },
+  {
+    "Title": "16th Street Baptist Church",
+    "Type": "Building",
+    "Creator": "Wallace Rayfield",
+    "Date": "1873",
+    "Freq.": 17
+  },
+  {
+    "Title": "A Girl with a Watering Can",
+    "Type": "Painting",
+    "Creator": "Pierre-Auguste Renoir",
+    "Date": "1876",
+    "Freq.": 17
+  },
+  {
+    "Title": "Apollo Sauroctonos",
+    "Type": "Sculpture",
+    "Creator": "Praxiteles",
+    "Date": "1st-2nd century",
+    "Freq.": 17
+  },
+  {
+    "Title": "Djinguereber Mosque",
+    "Type": "Building",
+    "Creator": "Abu Es Haq es Saheli",
+    "Date": "1327",
+    "Freq.": 17
+  },
+  {
+    "Title": "Dying Gaul",
+    "Type": "Sculpture",
+    "Creator": "unknown",
+    "Date": "c. 225 BC",
+    "Freq.": 17
+  },
+  {
+    "Title": "Fagus Factory",
+    "Type": "Building",
+    "Creator": "Walter Gropius",
+    "Date": "1911",
+    "Freq.": 17
+  },
+  {
+    "Title": "Declaration of Independence",
+    "Type": "Painting",
+    "Creator": "John Trumbull",
+    "Date": "1819",
+    "Freq.": "14"
+  },
+  {
+    "Title": "Elective Affinities",
+    "Type": "Painting",
+    "Creator": "Ren� Magritte",
+    "Date": "1933",
+    "Freq.": "14"
+  },
+  {
+    "Title": "Entry of Christ into Brussels",
+    "Type": "Painting",
+    "Creator": "James Ensor",
+    "Date": "1889",
+    "Freq.": "14"
+  },
+  {
+    "Title": "Hearst Castle",
+    "Type": "Building",
+    "Creator": "Julia Morgan",
+    "Date": "1919",
+    "Freq.": "14"
+  },
+  {
+    "Title": "Holyrood Palace",
+    "Type": "Building",
+    "Creator": "William Bruce",
+    "Date": "1671",
+    "Freq.": "14"
+  },
+  {
+    "Title": "John F. Kennedy Presidential Library",
+    "Type": "Building",
+    "Creator": "I. M. Pei",
+    "Date": "1979",
+    "Freq.": "14"
+  },
+  {
+    "Title": "Monolith, the Face of Half Dome",
+    "Type": "Photograph",
+    "Creator": "Ansel Adams",
+    "Date": "1927",
+    "Freq.": "14"
+  },
+  {
+    "Title": "Pyramid of the Moon",
+    "Type": "Building",
+    "Creator": "Teotihuacanos",
+    "Date": "2nd-5th centuries",
+    "Freq.": "14"
+  },
+  {
+    "Title": "Running Fence",
+    "Type": "Sculpture",
+    "Creator": "Christo and Jeanne-Claude",
+    "Date": "1976",
+    "Freq.": "14"
+  },
+  {
+    "Title": "Salvator Mundi",
+    "Type": "Painting",
+    "Creator": "Leonardo da Vinci",
+    "Date": "c. 1500",
+    "Freq.": "14"
+  },
+  {
+    "Title": "Santa Maria Novella",
+    "Type": "Building",
+    "Creator": "Leone Battista Alberti",
+    "Date": "1456-1470",
+    "Freq.": "14"
+  },
+  {
+    "Title": "Self-portrait with Thorn Necklace and Hummingbird",
+    "Type": "Painting",
+    "Creator": "Frida Kahlo",
+    "Date": "1940",
+    "Freq.": "14"
+  },
+  {
+    "Title": "The Ancient of Days",
+    "Type": "Etching",
+    "Creator": "William Blake",
+    "Date": "1794",
+    "Freq.": "14"
+  },
+  {
+    "Title": "The Apotheosis of Washington",
+    "Type": "Painting",
+    "Creator": "Constantino Brumidi",
+    "Date": "1865",
+    "Freq.": "14"
+  },
+  {
+    "Title": "The Battle of Anghiari",
+    "Type": "Painting",
+    "Creator": "Leonardo da Vinci",
+    "Date": "1503",
+    "Freq.": "14"
+  },
+  {
+    "Title": "The Lion of Belfort",
+    "Type": "Sculpture",
+    "Creator": "Fr�d�ric Auguste Bartholdi",
+    "Date": "1880",
+    "Freq.": "14"
+  },
+  {
+    "Title": "The Merry Drinker",
+    "Type": "Painting",
+    "Creator": "Franz Hals",
+    "Date": "1628-30",
+    "Freq.": "14"
+  },
+  {
+    "Title": "The Raising of the Cross",
+    "Type": "Painting",
+    "Creator": "Peter Paul Rubens",
+    "Date": "1610",
+    "Freq.": "14"
+  },
+  {
+    "Title": "The Walking Man",
+    "Type": "Sculpture",
+    "Creator": "Auguste Rodin",
+    "Date": "1878",
+    "Freq.": "14"
+  },
+  {
+    "Title": "United Nations Headquarters",
+    "Type": "Building",
+    "Creator": "Wallace K. Harrison (primary)",
+    "Date": "1952",
+    "Freq.": "14"
+  },
+  {
+    "Title": "Vienna State Opera",
+    "Type": "Building",
+    "Creator": "August Sicard von Sicardsburg, Eduard van der Null",
+    "Date": "1861",
+    "Freq.": "14"
+  },
+  {
+    "Title": "Bamiyan Buddhas",
+    "Type": "Sculpture",
+    "Creator": "unknown",
+    "Date": "544-644",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Compositions",
+    "Type": "Painting",
+    "Creator": "Wassily Kandinsky",
+    "Date": "1910s-20s",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Crystal Cathedral",
+    "Type": "Building",
+    "Creator": "Philip Johnson",
+    "Date": "1980",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Federal Hall",
+    "Type": "Building",
+    "Creator": "Alexander Jackson Davis",
+    "Date": "1700",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Fight with Cudgels",
+    "Type": "Painting",
+    "Creator": "Francisco Goya",
+    "Date": "1820-1823",
+    "Freq.": "13"
+  },
+  {
+    "Title": "For the Love of God",
+    "Type": "Sculpture",
+    "Creator": "Damien Hirst",
+    "Date": "2007",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Gas",
+    "Type": "Painting",
+    "Creator": "Edward Hopper",
+    "Date": "1940",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Just What Is It That Makes Today's Homes So Different, So Appealing?",
+    "Type": "Painting",
+    "Creator": "Richard Hamilton",
+    "Date": "1956",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Los Caprichos",
+    "Type": "Print",
+    "Creator": "Francisco de Goya",
+    "Date": "1797-1798",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Massacre in Korea",
+    "Type": "Painting",
+    "Creator": "Pablo Picasso",
+    "Date": "1951",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Nassau Hall",
+    "Type": "Building",
+    "Creator": "Robert Smith",
+    "Date": "1756",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Palace of the Governors",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "1610",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Palacio de La Moneda",
+    "Type": "Building",
+    "Creator": "Joaqu�n Toesca",
+    "Date": "1784-1805",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Self-Portrait in Spherical Mirror",
+    "Type": "Drawing",
+    "Creator": "M. C. Escher",
+    "Date": "1935",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Snow Storm: Hannibal and His Army Crossing the Alps",
+    "Type": "Painting",
+    "Creator": "J. M. W. Turner",
+    "Date": "1812",
+    "Freq.": "13"
+  },
+  {
+    "Title": "The Apotheosis of Homer",
+    "Type": "Painting",
+    "Creator": "Jean-Auguste-Dominique Ingres",
+    "Date": "1827",
+    "Freq.": "13"
+  },
+  {
+    "Title": "The Astronomer",
+    "Type": "Painting",
+    "Creator": "Jan Vermeer",
+    "Date": "1688",
+    "Freq.": "13"
+  },
+  {
+    "Title": "The Battle of Issus",
+    "Type": "Painting",
+    "Creator": "Albrecht Altdorfer",
+    "Date": "1529",
+    "Freq.": "13"
+  },
+  {
+    "Title": "The Circus",
+    "Type": "Painting",
+    "Creator": "Georges Seurat",
+    "Date": "1891",
+    "Freq.": "13"
+  },
+  {
+    "Title": "The Dinner Party",
+    "Type": "Sculpture",
+    "Creator": "Judy Chicago",
+    "Date": "1979",
+    "Freq.": "13"
+  },
+  {
+    "Title": "The Massacre of the Innocents",
+    "Type": "Painting",
+    "Creator": "Peter Paul Rubens",
+    "Date": "1612 and 1638",
+    "Freq.": "13"
+  },
+  {
+    "Title": "The Motherland Calls",
+    "Type": "Sculpture",
+    "Creator": "Yevgeny Vuchetich",
+    "Date": "1967",
+    "Freq.": "13"
+  },
+  {
+    "Title": "Wheat Field With Crows",
+    "Type": "Painting",
+    "Creator": "Vincent van Gogh",
+    "Date": "1890",
+    "Freq": "13"
+  },
+  {
+    "Title": "Alba Madonna",
+    "Type": "Painting",
+    "Creator": "Raphael",
+    "Date": "1510",
+    "Freq": "12"
+  },
+  {
+    "Title": "Athena Promachos",
+    "Type": "Sculpture",
+    "Creator": "Phidias",
+    "Date": "456 BC",
+    "Freq": "12"
+  },
+  {
+    "Title": "Atomium",
+    "Type": "Building",
+    "Creator": "Andr� and Jean Polak\nAndr� Waterkeyn",
+    "Date": "1958",
+    "Freq": "12"
+  },
+  {
+    "Title": "Death and the Miser",
+    "Type": "Painting",
+    "Creator": "Hieronymus Bosch",
+    "Date": "c. 1494",
+    "Freq": "12"
+  },
+  {
+    "Title": "Dynamism of a Dog on a Leash",
+    "Type": "Painting",
+    "Creator": "Giacomo Balla",
+    "Date": "1912",
+    "Freq": "12"
+  },
+  {
+    "Title": "Ginevra de' Benci",
+    "Type": "Painting",
+    "Creator": "Leonardo da Vinci",
+    "Date": "c. 1474",
+    "Freq": "12"
+  },
+  {
+    "Title": "Juche Tower",
+    "Type": "Building",
+    "Creator": "Attributed to Kim Jong-Il",
+    "Date": "1982",
+    "Freq": "12"
+  },
+  {
+    "Title": "Lion Gate",
+    "Type": "Monument",
+    "Creator": "unknown",
+    "Date": "1250 BC",
+    "Freq": "12"
+  },
+  {
+    "Title": "Mercury Fountain",
+    "Type": "Sculpture",
+    "Creator": "Alexander Calder",
+    "Date": "1937",
+    "Freq": "12"
+  },
+  {
+    "Title": "Mount Palomar Observatory",
+    "Type": "Building",
+    "Creator": "Caltech (sponsor)",
+    "Date": "1936",
+    "Freq": "12"
+  },
+  {
+    "Title": "Nuclear Energy",
+    "Type": "Sculpture",
+    "Creator": "Henry Moore",
+    "Date": "1967",
+    "Freq": "12"
+  },
+  {
+    "Title": "Seattle Central Library",
+    "Type": "Building",
+    "Creator": "Rem Koolhaas, Joshua Prince-Ramus",
+    "Date": "2002",
+    "Freq": "12"
+  },
+  {
+    "Title": "Shwedagon Pagoda",
+    "Type": "Building",
+    "Creator": "unknown, attributed to King Okkalapa of Dagon",
+    "Date": "unknown",
+    "Freq": "12"
+  },
+  {
+    "Title": "Soft Construction with Boiled Beans",
+    "Type": "Painting",
+    "Creator": "Salvador Dal�",
+    "Date": "1936",
+    "Freq": "12"
+  },
+  {
+    "Title": "Tempietto",
+    "Type": "Building",
+    "Creator": "Donato Bramante\nFerdinand and Isabella of Spain (patrons)",
+    "Date": "1502",
+    "Freq": "12"
+  },
+  {
+    "Title": "Temple of Zeus at Olympia",
+    "Type": "Building",
+    "Creator": "Libon",
+    "Date": "5C BC",
+    "Freq": "12"
+  },
+  {
+    "Title": "The Bride Stripped Bare by Her Bachelors, Even",
+    "Type": "Sculpture",
+    "Creator": "Marcel Duchamp",
+    "Date": "1915-1923",
+    "Freq": "12"
+  },
+  {
+    "Title": "The Derby at Epsom",
+    "Type": "Painting",
+    "Creator": "Th�odore G�ricault",
+    "Date": "1821",
+    "Freq": "12"
+  },
+  {
+    "Title": "The Gate of the Kiss",
+    "Type": "Sculpture",
+    "Creator": "Constantin Br�ncusi",
+    "Date": "1938",
+    "Freq": "12"
+  },
+  {
+    "Title": "The Minute Man",
+    "Type": "Sculpture",
+    "Creator": "Daniel Chester French",
+    "Date": "1874",
+    "Freq": "12"
+  },
+  {
+    "Title": "The Third-Class Carriage",
+    "Type": "Painting",
+    "Creator": "Honor� Daumier",
+    "Date": "1864",
+    "Freq": "12"
+  },
+  {
+    "Title": "The Turkish Bath",
+    "Type": "Painting",
+    "Creator": "Jean-Auguste-Dominique Ingres\nFliminio Ponzio, Carlo Maderno, Carlo Rainaldi, et al.",
+    "Date": "1862",
+    "Freq": "12"
+  },
+  {
+    "Title": "Villa Borghese",
+    "Type": "Building",
+    "Creator": "et al.",
+    "Date": "1592-1672",
+    "Freq": "12"
+  },
+  {
+    "Title": "Violin and Candlestick",
+    "Type": "Painting",
+    "Creator": "Georges Braque",
+    "Date": "1910",
+    "Freq": "12"
+  },
+  {
+    "Title": "Wesleyan Methodist Church",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "1843",
+    "Freq": "12"
+  },
+  {
+    "Title": "Yad Vashem",
+    "Type": "Monument",
+    "Creator": "Mordecai Shenhavi",
+    "Date": "1953",
+    "Freq": "12"
+  },
+  {
+    "Title": "Apollo Belvedere",
+    "Type": "Sculpture",
+    "Creator": "Leochares (probable)",
+    "Date": "4th century BC",
+    "Freq": "11"
+  },
+  {
+    "Title": "Auditorium Building",
+    "Type": "Building",
+    "Creator": "Louis Sullivan and Dankmar Adler",
+    "Date": "1889",
+    "Freq": "11"
+  },
+  {
+    "Title": "Ch�teau Frontenac",
+    "Type": "Building",
+    "Creator": "Bruce Price",
+    "Date": "1892",
+    "Freq": "11"
+  },
+  {
+    "Title": "Christ and St. Thomas",
+    "Type": "Sculpture",
+    "Creator": "Andrea del Verrocchio",
+    "Date": "1467-1483",
+    "Freq": "11"
+  },
+  {
+    "Title": "Cotopaxi",
+    "Type": "Painting",
+    "Creator": "Frederic Church",
+    "Date": "1862",
+    "Freq": "11"
+  },
+  {
+    "Title": "Elysee Palace",
+    "Type": "Building",
+    "Creator": "Armand-Claude Mollet",
+    "Date": "1722",
+    "Freq": "11"
+  },
+  {
+    "Title": "Gin Lane",
+    "Type": "Print",
+    "Creator": "William Hogarth",
+    "Date": "1751",
+    "Freq": "11"
+  },
+  {
+    "Title": "Judith and Holofernes",
+    "Type": "Sculpture",
+    "Creator": "Donatello",
+    "Date": "1460",
+    "Freq": "11"
+  },
+  {
+    "Title": "Madonna of the Pomegranate",
+    "Type": "Painting",
+    "Creator": "Sandro Botticelli",
+    "Date": "1487",
+    "Freq": "11"
+  },
+  {
+    "Title": "My God, Help Me to Survive this Deadly Love",
+    "Type": "Painting",
+    "Creator": "Dmitri Vrubel",
+    "Date": "1990",
+    "Freq": "11"
+  },
+  {
+    "Title": "St. Stephen's Cathedral",
+    "Type": "Building",
+    "Creator": "Rudolf IV (patron) and others",
+    "Date": "1137",
+    "Freq": "11"
+  },
+  {
+    "Title": "Starry Night over the Rh�ne",
+    "Type": "Painting",
+    "Creator": "Vincent van Gogh",
+    "Date": "1888",
+    "Freq": "11"
+  },
+  {
+    "Title": "Surgeon's Photograph",
+    "Type": "Photograph",
+    "Creator": "Robert Wilson",
+    "Date": "1934",
+    "Freq": "11"
+  },
+  {
+    "Title": "The Falling Soldier",
+    "Type": "Photograph",
+    "Creator": "Robert Capa",
+    "Date": "1936",
+    "Freq": "11"
+  },
+  {
+    "Title": "The Four Apostles",
+    "Type": "Painting",
+    "Creator": "Albrecht D�rer",
+    "Date": "1526",
+    "Freq": "11"
+  },
+  {
+    "Title": "The Greek Slave",
+    "Type": "Sculpture",
+    "Creator": "Hiram Powers",
+    "Date": "1844",
+    "Freq": "11"
+  },
+  {
+    "Title": "Tulip Chair",
+    "Type": "Craft",
+    "Creator": "Eero Saarinen",
+    "Date": "1955",
+    "Freq": "11"
+  },
+  {
+    "Title": "Venus de Milo with Drawers",
+    "Type": "Sculpture",
+    "Creator": "Salvador Dal�",
+    "Date": "1936",
+    "Freq": "11"
+  },
+  {
+    "Title": "Water Tower",
+    "Type": "Building",
+    "Creator": "William W. Boyington",
+    "Date": "1869",
+    "Freq": "11"
+  },
+  {
+    "Title": "White on White",
+    "Type": "Painting",
+    "Creator": "Kazimir Malevich",
+    "Date": "1918",
+    "Freq": "11"
+  },
+  {
+    "Title": "Basilica of St. John Lateran",
+    "Type": "Building",
+    "Creator": "Alessandro Galilei (primary)\nDomenico Fontana, Francesco Borromini, et al. (revisions)",
+    "Date": "324",
+    "Freq.": "10"
+  },
+  {
+    "Title": "Church of the Savior on Spilled Blood",
+    "Type": "Building",
+    "Creator": "Alfred Alexandrovich Parland\nIvan Malyshev",
+    "Date": "1883",
+    "Freq.": "10"
+  },
+  {
+    "Title": "doors of the Florence baptistery",
+    "Type": "Sculpture",
+    "Creator": "Andrea Pisano\nLorenzo Ghiberti",
+    "Date": "1329 onward",
+    "Freq.": "10"
+  },
+  {
+    "Title": "Esagila",
+    "Type": "Building",
+    "Creator": "Nebuchadnezzar II",
+    "Date": "c. 18th century BC",
+    "Freq.": "10"
+  },
+  {
+    "Title": "Etant donnes",
+    "Type": "Sculpture",
+    "Creator": "Marcel Duchamp",
+    "Date": "1946-1966",
+    "Freq.": "10"
+  },
+  {
+    "Title": "Finland Station",
+    "Type": "Building",
+    "Creator": "Some Swedes",
+    "Date": "1870",
+    "Freq.": "10"
+  },
+  {
+    "Title": "Genbaku Dome",
+    "Type": "Building",
+    "Creator": "Jan Letzel (original building)",
+    "Date": "1945",
+    "Freq.": "10"
+  },
+  {
+    "Title": "Gersaint's Shopsign",
+    "Type": "Painting",
+    "Creator": "Jean-Antoine Watteau",
+    "Date": "1720",
+    "Freq.": "10"
+  },
+  {
+    "Title": "Harlequinade",
+    "Type": "Painting",
+    "Creator": "Joan Mir�",
+    "Date": "1924-25",
+    "Freq.": "10"
+  },
+  {
+    "Title": "House of the Hanged Man",
+    "Type": "Painting",
+    "Creator": "Paul C�zanne",
+    "Date": "1873",
+    "Freq.": "10"
+  },
+  {
+    "Title": "Lipstick on Caterpillar Tracks",
+    "Type": "Sculpture",
+    "Creator": "Claes Oldenburg",
+    "Date": "1969-1974",
+    "Freq.": "10"
+  },
+  {
+    "Title": "Look Mickey",
+    "Type": "Painting",
+    "Creator": "Roy Lichtenstein",
+    "Date": "1961",
+    "Freq.": "10"
+  },
+  {
+    "Title": "Manneken Pis",
+    "Type": "Sculpture",
+    "Creator": "J�rome Duquesnoy the Elder",
+    "Date": "c. 1618",
+    "Freq.": "10"
+  },
+  {
+    "Title": "Palace of Diocletian",
+    "Type": "Building",
+    "Creator": "Numerous designers under Diocletian",
+    "Date": "4th century",
+    "Freq.": "10"
+  },
+  {
+    "Title": "Sheldonian Theatre",
+    "Type": "Building",
+    "Creator": "Christopher Wren",
+    "Date": "1664",
+    "Freq.": "10"
+  },
+  {
+    "Title": "The Feast of the Gods",
+    "Type": "Painting",
+    "Creator": "Giovanni Bellini",
+    "Date": "1514",
+    "Freq.": "10"
+  },
+  {
+    "Title": "The Miracle of the Slave",
+    "Type": "Painting",
+    "Creator": "Tintoretto",
+    "Date": "1548",
+    "Freq.": "10"
+  },
+  {
+    "Title": "The Red Studio",
+    "Type": "Painting",
+    "Creator": "Henri Matisse",
+    "Date": "1911",
+    "Freq.": "10"
+  },
+  {
+    "Title": "The Snake Charmer",
+    "Type": "Painting",
+    "Creator": "Henri Rousseau",
+    "Date": "1907",
+    "Freq.": "10"
+  },
+  {
+    "Title": "A Bigger Splash",
+    "Type": "Painting",
+    "Creator": "David Hockney",
+    "Date": "1967",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Arrangement in Gray and Black, No. 2",
+    "Type": "Painting",
+    "Creator": "James McNeill Whistler",
+    "Date": "1873",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Charles IV and His Family",
+    "Type": "Painting",
+    "Creator": "Francisco de Goya",
+    "Date": "1800",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Dog Barking at the Moon",
+    "Type": "Painting",
+    "Creator": "Joan Mir�",
+    "Date": "1926",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Elegy to the Spanish Republic",
+    "Type": "Painting",
+    "Creator": "Robert Motherwell",
+    "Date": "c. 1940-1980",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Finlandia Hall",
+    "Type": "Building",
+    "Creator": "Alvar Aalto",
+    "Date": "1971",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Grand Central Station",
+    "Type": "Building",
+    "Creator": "John B. McDonald\nAugust Belmont Jr.",
+    "Date": "1904",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Keliynch Hall",
+    "Type": "Building",
+    "Creator": "Jane Austen",
+    "Date": "1817",
+    "Freq.": "9"
+  },
+  {
+    "Title": "L'Origine du Monde",
+    "Type": "Painting",
+    "Creator": "Gustave Courbet",
+    "Date": "1866",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Mademoiselle Pogany",
+    "Type": "Sculpture",
+    "Creator": "Constantin Br�ncusi",
+    "Date": "1912, 1920, and 1931",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Madonna of the Magnificat",
+    "Type": "Painting",
+    "Creator": "Sandro Botticelli",
+    "Date": "1481",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Malle Babbe von Haerlem or The Witch of Harlem",
+    "Type": "Painting",
+    "Creator": "Frans Hals",
+    "Date": "1635",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Mystic Nativity",
+    "Type": "Painting",
+    "Creator": "Sandro Botticelli",
+    "Date": "1501",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Prima Ballerina",
+    "Type": "Painting",
+    "Creator": "Edgar Degas",
+    "Date": "1876",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Rothko Chapel",
+    "Type": "Building",
+    "Creator": "Mark Rothko\nJohn and Dominique de Menil",
+    "Date": "1964",
+    "Freq.": "9"
+  },
+  {
+    "Title": "San Pietro in Vincoli",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "5th Century",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Sky and Water",
+    "Type": "Woodcut",
+    "Creator": "M. C. Escher",
+    "Date": "1938",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Star",
+    "Type": "Painting",
+    "Creator": "Jasper Johns",
+    "Date": "1954",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Stata Center",
+    "Type": "Building",
+    "Creator": "Frank Gehry",
+    "Date": "2004",
+    "Freq.": "9"
+  },
+  {
+    "Title": "The Hunt of the Unicorn",
+    "Type": "Tapestry",
+    "Creator": "unknown, owned by the La Rochefauld family",
+    "Date": "at or before 1680",
+    "Freq.": "9"
+  },
+  {
+    "Title": "The Kiss",
+    "Type": "Sculpture",
+    "Creator": "Constantin Br�ncusi",
+    "Date": "1908",
+    "Freq.": "9"
+  },
+  {
+    "Title": "The Midnight Ride of Paul Revere",
+    "Type": "Painting",
+    "Creator": "Grant Wood",
+    "Date": "1931",
+    "Freq.": "9"
+  },
+  {
+    "Title": "The Polish Rider",
+    "Type": "Painting",
+    "Creator": "Rembrandt",
+    "Date": "1655",
+    "Freq.": "9"
+  },
+  {
+    "Title": "Greece Expiring on the Ruins of Missolonghi",
+    "Type": "Painting",
+    "Creator": "Eug�ne Delacroix",
+    "Date": "1827",
+    "Freq.": "7"
+  },
+  {
+    "Title": "H�tel des Mille Collines",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "1973",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Hadleigh Castle",
+    "Type": "Painting",
+    "Creator": "John Constable",
+    "Date": "1829",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Homage to the Square",
+    "Type": "Painting",
+    "Creator": "Josef Albers",
+    "Date": "1949",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Ingalls Rink",
+    "Type": "Building",
+    "Creator": "Eero Saarinen",
+    "Date": "1953",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Jin Mao Tower",
+    "Type": "Building",
+    "Creator": "Adrian Smith",
+    "Date": "1994",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Las Hilanderas",
+    "Type": "Painting",
+    "Creator": "Diego Vel�zquez",
+    "Date": "1657",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Madonna",
+    "Type": "Painting",
+    "Creator": "Edvard Munch",
+    "Date": "1892-95",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Masjid al-Haram",
+    "Type": "Building",
+    "Creator": "various",
+    "Date": "630s",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Merneptah Stele",
+    "Type": "Monument",
+    "Creator": "discovered by Flinders Petrie",
+    "Date": "late 13th century BC",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Mother and Child",
+    "Type": "Painting",
+    "Creator": "Mary Cassatt",
+    "Date": "1888",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Napoleon I on his Imperial Throne",
+    "Type": "Painting",
+    "Creator": "Jean-Auguste-Dominique Ingres",
+    "Date": "1806",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Ognissanti Madonna",
+    "Type": "Painting",
+    "Creator": "Giotto di Bondone",
+    "Date": "c. 1310",
+    "Freq.": "7"
+  },
+  {
+    "Title": "P�re Tanguy",
+    "Type": "Painting",
+    "Creator": "Vincent van Gogh",
+    "Date": "1887-88",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Peace Tower",
+    "Type": "Building",
+    "Creator": "Jean Omer Marchand and John A. Pearson",
+    "Date": "1922",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Pesaro Madonna",
+    "Type": "Painting",
+    "Creator": "Titian",
+    "Date": "1519",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Pruitt-Igoe housing project",
+    "Type": "Building",
+    "Creator": "Minoru Yamasaki",
+    "Date": "1951",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Quirinal Palace",
+    "Type": "Building",
+    "Creator": "Domenico Fontana\nCarlo Maderno",
+    "Date": "1583",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Santa Maria della Vittoria",
+    "Type": "Building",
+    "Creator": "Carlo Maderno",
+    "Date": "1605-1620",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Shanghai Tower",
+    "Type": "Building",
+    "Creator": "Marshall Strabala Jun Xia",
+    "Date": "2008",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Surrounded Islands",
+    "Type": "Sculpture",
+    "Creator": "Christo and Jeanne-Claude",
+    "Date": "1983",
+    "Freq.": "7"
+  },
+  {
+    "Title": "The Awakening Conscience",
+    "Type": "Painting",
+    "Creator": "William Holman Hunt",
+    "Date": "1852",
+    "Freq.": "7"
+  },
+  {
+    "Title": "The Bather",
+    "Type": "Painting",
+    "Creator": "Paul C�zanne",
+    "Date": "1885",
+    "Freq.": "7"
+  },
+  {
+    "Title": "The Garden of Love",
+    "Type": "Painting",
+    "Creator": "Peter Paul Rubens",
+    "Date": "1632",
+    "Freq.": "7"
+  },
+  {
+    "Title": "The Races at Longchamp",
+    "Type": "Painting",
+    "Creator": "Edouard Manet",
+    "Date": "1866",
+    "Freq.": "7"
+  },
+  {
+    "Title": "The Suicide of Dorothy Hale",
+    "Type": "Painting",
+    "Creator": "Frida Kahlo",
+    "Date": "1939",
+    "Freq.": "7"
+  },
+  {
+    "Title": "The Tetons and the Snake River",
+    "Type": "Photograph",
+    "Creator": "Ansel Adams",
+    "Date": "1942",
+    "Freq.": "7"
+  },
+  {
+    "Title": "The Three Philosophers",
+    "Type": "Painting",
+    "Creator": "Giorgione",
+    "Date": "1510",
+    "Freq.": "7"
+  },
+  {
+    "Title": "The Two Fridas",
+    "Type": "Painting",
+    "Creator": "Frida Kahlo",
+    "Date": "1939",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Triumph of Religion",
+    "Type": "Painting",
+    "Creator": "John Singer Sargent",
+    "Date": "1890-1919",
+    "Freq.": "7"
+  },
+  {
+    "Title": "Vendome Column",
+    "Type": "Monument",
+    "Creator": "Pierre-Nolasque Bergeret\nNapoleon I Bonaparte",
+    "Date": "1806",
+    "Freq.": "7"
+  },
+  {
+    "Title": "When Will You Marry?",
+    "Type": "Painting",
+    "Creator": "Paul Gauguin",
+    "Date": "1892",
+    "Freq.": "7"
+  },
+  {
+    "Title": "A Bold Bluff",
+    "Type": "Painting",
+    "Creator": "Cassius Coolidge",
+    "Date": "1903",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Adoration of the Magi",
+    "Type": "Painting",
+    "Creator": "Leonardo da Vinci",
+    "Date": "1481",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Amazon HQ2",
+    "Type": "Building",
+    "Creator": "NBBJ",
+    "Date": "2023",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Angelus Temple",
+    "Type": "Building",
+    "Creator": "Brook Hawkins",
+    "Date": "1923",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Black Iris",
+    "Type": "Painting",
+    "Creator": "Georgia O'Keeffe",
+    "Date": "1926",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Cardboard Cathedral",
+    "Type": "Building",
+    "Creator": "Shigeru Ban",
+    "Date": "2013",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Carpenters' Hall",
+    "Type": "Building",
+    "Creator": "Robert Smith",
+    "Date": "1775",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Castle of Chillon",
+    "Type": "Building",
+    "Creator": "at some point, Jacques du Saint-Georges",
+    "Date": "c. 1000",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Charles V at the Battle of M�hlberg",
+    "Type": "Painting",
+    "Creator": "Titian",
+    "Date": "1548",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Christ Healing the Sick",
+    "Type": "Painting",
+    "Creator": "Benjamin West",
+    "Date": "1811",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Coming Through the Rye",
+    "Type": "Sculpture",
+    "Creator": "Frederic Remington",
+    "Date": "1902",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Crucifixion",
+    "Type": "Painting",
+    "Creator": "Matthias Gr�newald",
+    "Date": "1515",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Dead Christ",
+    "Type": "Painting",
+    "Creator": "Andrea Mantegna",
+    "Date": "1501",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Deposition",
+    "Type": "Painting",
+    "Creator": "Jacopo da Pontormo",
+    "Date": "c. 1525",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Dolby Theatre",
+    "Type": "Building",
+    "Creator": "David Rockwell",
+    "Date": "1997",
+    "Freq.": "6"
+  },
+  {
+    "Title": "Dream of a Sunday Afternoon in the Alameda Central",
+    "Type": "Painting",
+    "Creator": "Diego Rivera",
+    "Date": "1946-7",
+    "Freq": 6
+  },
+  {
+    "Title": "Drepung",
+    "Type": "Building",
+    "Creator": "Jamyang Choge Tashi Palden",
+    "Date": "1416",
+    "Freq": 6
+  },
+  {
+    "Title": "Eight Bells",
+    "Type": "Painting",
+    "Creator": "Winslow Homer",
+    "Date": "1886",
+    "Freq": 6
+  },
+  {
+    "Title": "Exhuming the Mastodon",
+    "Type": "Painting",
+    "Creator": "Charles Willson Peale",
+    "Date": "1806",
+    "Freq": 6
+  },
+  {
+    "Title": "Fearless Girl",
+    "Type": "Sculpture",
+    "Creator": "Kirsten Visbal",
+    "Date": "2017",
+    "Freq": 6
+  },
+  {
+    "Title": "Grand Central Terminal",
+    "Type": "Building",
+    "Creator": "John B. McDonald\nAugust Belmont Jr.",
+    "Date": "1904",
+    "Freq": 6
+  },
+  {
+    "Title": "Improvisations",
+    "Type": "Painting",
+    "Creator": "Wassily Kandinsky",
+    "Date": "1909-1917",
+    "Freq": 6
+  },
+  {
+    "Title": "Lateran Palace",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "1st century",
+    "Freq": 6
+  },
+  {
+    "Title": "Le Violon d'Ingres",
+    "Type": "Painting",
+    "Creator": "Man Ray",
+    "Date": "1924",
+    "Freq": 6
+  },
+  {
+    "Title": "Madonna of the Meadow",
+    "Type": "Painting",
+    "Creator": "Raphael",
+    "Date": "1506",
+    "Freq": 6
+  },
+  {
+    "Title": "Maiastra",
+    "Type": "Sculpture",
+    "Creator": "Constantin Br�ncusi",
+    "Date": "1912",
+    "Freq": 6
+  },
+  {
+    "Title": "Martin Luther King Memorial",
+    "Type": "Monument",
+    "Creator": "Lei Yixin",
+    "Date": "2011",
+    "Freq": 6
+  },
+  {
+    "Title": "Monona Terrace",
+    "Type": "Building",
+    "Creator": "Frank Lloyd Wright",
+    "Date": "1997",
+    "Freq": 6
+  },
+  {
+    "Title": "Mountains and Clouds",
+    "Type": "Sculpture",
+    "Creator": "Alexander Calder",
+    "Date": "1986",
+    "Freq": 6
+  },
+  {
+    "Title": "Mrs. Siddons",
+    "Type": "Painting",
+    "Creator": "Thomas Gainsborough",
+    "Date": "1784",
+    "Freq": 6
+  },
+  {
+    "Title": "Nymphenburg Palace",
+    "Type": "Building",
+    "Creator": "Agostino Barelli\nEnrico Zucalli, Giovanni Antonio Viscardi, Joseph Effner",
+    "Date": "1664",
+    "Freq": 6
+  },
+  {
+    "Title": "Onion Cellar",
+    "Type": "Building",
+    "Creator": "Gunther Grass",
+    "Date": "1959",
+    "Freq": 6
+  },
+  {
+    "Title": "Puppy",
+    "Type": "Sculpture",
+    "Creator": "Jeff Koons",
+    "Date": "1992",
+    "Freq": 6
+  },
+  {
+    "Title": "Reclining Figure",
+    "Type": "Sculpture",
+    "Creator": "Henry Moore",
+    "Date": "1929",
+    "Freq": 6
+  },
+  {
+    "Title": "Sigismund's Column",
+    "Type": "Monument",
+    "Creator": "Constantino Tencalla, Clemente Molli\nDaniel Tym",
+    "Date": "1644",
+    "Freq": 6
+  },
+  {
+    "Title": "St. John the Baptist Preaching",
+    "Type": "Sculpture",
+    "Creator": "Auguste Rodin",
+    "Date": "1878",
+    "Freq": 6
+  },
+  {
+    "Title": "St. Sebastian",
+    "Type": "Painting",
+    "Creator": "Titian",
+    "Date": "1575",
+    "Freq": 6
+  },
+  {
+    "Title": "Temple of Athena Nike",
+    "Type": "Building",
+    "Creator": "Callicrates",
+    "Date": "5th century BC",
+    "Freq": 6
+  },
+  {
+    "Title": "Temple of Dagon",
+    "Type": "Building",
+    "Creator": "Book of Judges",
+    "Date": "c. 8th century BC",
+    "Freq": 6
+  },
+  {
+    "Title": "The Annunciation",
+    "Type": "Painting",
+    "Creator": "Jan van Eyck",
+    "Date": "1434",
+    "Freq": 6
+  },
+  {
+    "Title": "The Bride of the Wind",
+    "Type": "Painting",
+    "Creator": "Oscar Kokoschka",
+    "Date": "1913",
+    "Freq": 6
+  },
+  {
+    "Title": "The Dakota",
+    "Type": "Building",
+    "Creator": "Henry Janeway Hardenbergh",
+    "Date": "1881",
+    "Freq": 6
+  },
+  {
+    "Title": "The Death of Nelson",
+    "Type": "Painting",
+    "Creator": "Benjamin West",
+    "Date": "1806",
+    "Freq": 6
+  },
+  {
+    "Title": "The Hungry Lion Throws Itself on the Antelope",
+    "Type": "Painting",
+    "Creator": "Henri Rousseau",
+    "Date": "1905",
+    "Freq": 6
+  },
+  {
+    "Title": "The Lictors Bring to Brutus the Bodies of His Sons",
+    "Type": "Painting",
+    "Creator": "Jacques-Louis David",
+    "Date": "1789",
+    "Freq": 6
+  },
+  {
+    "Title": "The Nymph of Fontainebleau",
+    "Type": "Sculpture",
+    "Creator": "Benvenuto Cellini",
+    "Date": "c. 1543",
+    "Freq": 6
+  },
+  {
+    "Title": "The Peasant Dance",
+    "Type": "Painting",
+    "Creator": "Pieter Brueghel the Elder",
+    "Date": "c. 1569",
+    "Freq": 6
+  },
+  {
+    "Title": "Universe",
+    "Type": "Sculpture",
+    "Creator": "Alexander Calder",
+    "Date": "1974",
+    "Freq": 6
+  },
+  {
+    "Title": "V-J Day in Times Square",
+    "Type": "Photograph",
+    "Creator": "Alfred Eisenstaedt",
+    "Date": "1945",
+    "Freq": 6
+  },
+  {
+    "Title": "Young Woman with a Water Jug",
+    "Type": "Painting",
+    "Creator": "Jan Vermeer",
+    "Date": "1664-1665",
+    "Freq": 6
+  },
+  {
+    "Title": "Ad Parnassum",
+    "Type": "Painting",
+    "Creator": "Paul Klee",
+    "Date": "1932",
+    "Freq": 5
+  },
+  {
+    "Title": "Apadana",
+    "Type": "Building",
+    "Creator": "Darius I\nXerxes I",
+    "Date": "6th century BC",
+    "Freq": 5
+  },
+  {
+    "Title": "Arch of Constantine",
+    "Type": "Monument",
+    "Creator": "unknown",
+    "Date": "315",
+    "Freq": 5
+  },
+  {
+    "Title": "Banquet of the Officers of the St. George Civic Guard",
+    "Type": "Painting",
+    "Creator": "Frans Hals",
+    "Date": "1627",
+    "Freq": 5
+  },
+  {
+    "Title": "Barge Haulers on the Volga",
+    "Type": "Painting",
+    "Creator": "Ilya Repin",
+    "Date": "1873",
+    "Freq": 5
+  },
+  {
+    "Title": "Basilica of San Vitale",
+    "Type": "Building",
+    "Creator": "Maximian of Ravenna",
+    "Date": "527",
+    "Freq": 5
+  },
+  {
+    "Title": "Blue Mustang",
+    "Type": "Sculpture",
+    "Creator": "Luis Jimenez",
+    "Date": "2008",
+    "Freq": 5
+  },
+  {
+    "Title": "Bunker Hill Monument",
+    "Type": "Monument",
+    "Creator": "Solomon Willard",
+    "Date": "1843",
+    "Freq": 5
+  },
+  {
+    "Title": "Bust of Nefertiti",
+    "Type": "Sculpture",
+    "Creator": "discovered by Ludwig Borchardt",
+    "Date": "1345 BC",
+    "Freq": 5
+  },
+  {
+    "Title": "Cathedral of Light",
+    "Type": "Sculpture",
+    "Creator": "Albert Speer",
+    "Date": "1934",
+    "Freq": 5
+  },
+  {
+    "Title": "Circus",
+    "Type": "Sculpture",
+    "Creator": "Alexander Stirling Calder",
+    "Date": "1926-31",
+    "Freq.": 5
+  },
+  {
+    "Title": "Cow's Skull with Calico Roses",
+    "Type": "Painting",
+    "Creator": "Georgia O'Keeffe",
+    "Date": "1931",
+    "Freq.": 5
+  },
+  {
+    "Title": "Dropping the Pilot",
+    "Type": "Drawing",
+    "Creator": "John Tenniel",
+    "Date": "1890",
+    "Freq.": 5
+  },
+  {
+    "Title": "Dymaxion house",
+    "Type": "Building",
+    "Creator": "R. Buckminster Fuller",
+    "Date": "1929",
+    "Freq.": 5
+  },
+  {
+    "Title": "Grauman's Chinese Theatre",
+    "Type": "Building",
+    "Creator": "Raymond M. Kennedy",
+    "Date": "1926",
+    "Freq.": 5
+  },
+  {
+    "Title": "Great Ormond Street Hospital",
+    "Type": "Building",
+    "Creator": "Dr. Charles West",
+    "Date": "1852",
+    "Freq.": 5
+  },
+  {
+    "Title": "Hadrian's Villa",
+    "Type": "Building",
+    "Creator": "Hadrian",
+    "Date": "c. 120",
+    "Freq.": 5
+  },
+  {
+    "Title": "Hotel de Ville de Paris",
+    "Type": "Building",
+    "Creator": "Domenico da Cortona",
+    "Date": "1533",
+    "Freq.": 5
+  },
+  {
+    "Title": "Ibadat Khana",
+    "Type": "Building",
+    "Creator": "Akbar",
+    "Date": "1575",
+    "Freq.": 5
+  },
+  {
+    "Title": "Isidore Heller House",
+    "Type": "Building",
+    "Creator": "Frank Lloyd Wright",
+    "Date": "1897",
+    "Freq.": 5
+  },
+  {
+    "Title": "Jupiter and Thetis",
+    "Type": "Painting",
+    "Creator": "Jean-Auguste-Dominique Ingres",
+    "Date": "1811",
+    "Freq.": 5
+  },
+  {
+    "Title": "Kluczynski Federal Building",
+    "Type": "Building",
+    "Creator": "Ludwig Mies van der Rohe",
+    "Date": "1974",
+    "Freq.": 5
+  },
+  {
+    "Title": "Leonidas at Thermopylae",
+    "Type": "Painting",
+    "Creator": "Jacques-Louis David",
+    "Date": "1814",
+    "Freq.": 5
+  },
+  {
+    "Title": "Madonna of Bruges",
+    "Type": "Sculpture",
+    "Creator": "Michelangelo",
+    "Date": "1501",
+    "Freq.": 5
+  },
+  {
+    "Title": "Madonna of the Carnation",
+    "Type": "Painting",
+    "Creator": "Leonardo da Vinci",
+    "Date": "c. 1478",
+    "Freq.": 5
+  },
+  {
+    "Title": "Mason Temple",
+    "Type": "Building",
+    "Creator": "Charles H. Mason",
+    "Date": "1940",
+    "Freq.": 5
+  },
+  {
+    "Title": "Mesa Laboratory",
+    "Type": "Building",
+    "Creator": "I. M. Pei",
+    "Date": "1961",
+    "Freq.": 5
+  },
+  {
+    "Title": "Montserrat",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "est. 12th century",
+    "Freq.": 5
+  },
+  {
+    "Title": "Mouseion",
+    "Type": "Building",
+    "Creator": "Either Ptolemy I or Ptolemy II",
+    "Date": "4th-3rd century BC",
+    "Freq.": 5
+  },
+  {
+    "Title": "Mr. and Mrs. Clark and Percy",
+    "Type": "Painting",
+    "Creator": "David Hockney",
+    "Date": "1970",
+    "Freq.": 5
+  },
+  {
+    "Title": "National World War II Memorial",
+    "Type": "Monument",
+    "Creator": "Friedrich St. Florian",
+    "Date": "2004",
+    "Freq.": 5
+  },
+  {
+    "Title": "Niagara Falls",
+    "Type": "Painting",
+    "Creator": "Paul Gauguin",
+    "Date": "1894",
+    "Freq.": 5
+  },
+  {
+    "Title": "Open Hand Monument",
+    "Type": "Monument",
+    "Creator": "Le Corbusier",
+    "Date": "1964",
+    "Freq.": 5
+  },
+  {
+    "Title": "Pillars of Ashoka",
+    "Type": "Sculpture",
+    "Creator": "unknown",
+    "Date": "3rd century BC",
+    "Freq.": 5
+  },
+  {
+    "Title": "Piss Christ",
+    "Type": "Photograph",
+    "Creator": "Andres Serrano",
+    "Date": "1987",
+    "Freq.": 5
+  },
+  {
+    "Title": "Pope Paul III and His Grandsons",
+    "Type": "Painting",
+    "Creator": "Titian",
+    "Date": "1546",
+    "Freq.": 5
+  },
+  {
+    "Title": "Portrait of Gertrude Stein",
+    "Type": "Painting",
+    "Creator": "Pablo Picasso",
+    "Date": "1906",
+    "Freq.": 5
+  },
+  {
+    "Title": "Radiator Building--Night, New York",
+    "Type": "Painting",
+    "Creator": "Georgia O'Keeffe",
+    "Date": "1924",
+    "Freq.": 5
+  },
+  {
+    "Title": "Scenes from the Life of Moses",
+    "Type": "Painting",
+    "Creator": "Sandro Botticelli",
+    "Date": "1481",
+    "Freq.": 5
+  },
+  {
+    "Title": "Skull of a Skeleton with Burning Cigarette",
+    "Type": "Painting",
+    "Creator": "Vincent van Gogh",
+    "Date": "1885",
+    "Freq.": 5
+  },
+  {
+    "Title": "St. John's Church",
+    "Type": "Building",
+    "Creator": "Col. Richard Randolph",
+    "Date": "1741",
+    "Freq.": 5
+  },
+  {
+    "Title": "Temple of Mars Ultor",
+    "Type": "Building",
+    "Creator": "Augustus",
+    "Date": "2 BC",
+    "Freq.": 5
+  },
+  {
+    "Title": "The Blind Man's Meal",
+    "Type": "Painting",
+    "Creator": "Pablo Picasso",
+    "Date": "1903",
+    "Freq.": 5
+  },
+  {
+    "Title": "The Blinding of Samson",
+    "Type": "Painting",
+    "Creator": "Rembrandt",
+    "Date": "1636",
+    "Freq.": 5
+  },
+  {
+    "Title": "The Elephant Celebes",
+    "Type": "Painting",
+    "Creator": "Max Ernst",
+    "Date": "1921",
+    "Freq.": 5
+  },
+  {
+    "Title": "The Falling Man",
+    "Type": "Photograph",
+    "Creator": "Richard Drew",
+    "Date": "2001",
+    "Freq.": 5
+  },
+  {
+    "Title": "The Fiddler",
+    "Type": "Painting",
+    "Creator": "Marc Chagall",
+    "Date": "1912",
+    "Freq.": 5
+  },
+  {
+    "Title": "The Four Continents",
+    "Type": "Painting",
+    "Creator": "Peter Paul Rubens",
+    "Date": "1614",
+    "Freq.": 5
+  },
+  {
+    "Title": "The Horrors of War",
+    "Type": "Painting",
+    "Creator": "Peter Paul Rubens",
+    "Date": "1638-39",
+    "Freq.": 5
+  },
+  {
+    "Title": "The Illinois",
+    "Type": "Building",
+    "Creator": "Frank Lloyd Wright",
+    "Date": "1957",
+    "Freq.": 5
+  },
+  {
+    "Title": "The Port of Saint-Tropez",
+    "Type": "Painting",
+    "Creator": "Paul Signac",
+    "Date": "1901",
+    "Freq.": 5
+  },
+  {
+    "Title": "The Praying Jew",
+    "Type": "Painting",
+    "Creator": "Marc Chagall",
+    "Date": "1914",
+    "Freq.": 5
+  },
+  {
+    "Title": "The Rape of the Sabine Women",
+    "Type": "Sculpture",
+    "Creator": "Giambologna",
+    "Date": "1583",
+    "Freq.": 5
+  },
+  {
+    "Title": "The Sacrifice of Isaac",
+    "Type": "Sculpture",
+    "Creator": "Lorenzo Ghiberti",
+    "Date": "1401",
+    "Freq.": 5
+  },
+  {
+    "Title": "Trellick Tower",
+    "Type": "Building",
+    "Creator": "Erno Goldfinger",
+    "Date": "1972",
+    "Freq.": 5
+  },
+  {
+    "Title": "Young Spartans Exercising",
+    "Type": "Painting",
+    "Creator": "Edgar Degas",
+    "Date": "1860",
+    "Freq.": 5
+  },
+  {
+    "Title": "Alexander Mosaic",
+    "Type": "Mosaic",
+    "Creator": "unknown",
+    "Date": "c. 100 BC",
+    "Freq.": 4
+  },
+  {
+    "Title": "At the Piano",
+    "Type": "Painting",
+    "Creator": "James McNeill Whistler",
+    "Date": "1859",
+    "Freq.": 4
+  },
+  {
+    "Title": "Battle of the Kearsarge and Alabama",
+    "Type": "Painting",
+    "Creator": "Edouard Manet",
+    "Date": "1864",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Bound Slave",
+    "Type": "Sculpture",
+    "Creator": "Michelangelo Buonarotti",
+    "Date": "c. 1520",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Brooklyn Crucifixion",
+    "Type": "Painting",
+    "Creator": "Asher Lev",
+    "Date": "Fictional",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Chalk Cliffs on R�gen",
+    "Type": "Painting",
+    "Creator": "Caspar David Friedrich",
+    "Date": "c. 1818",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Creation of Eve",
+    "Type": "Painting",
+    "Creator": "Hieronymus Bosch",
+    "Date": "c. 1504",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Death and Fire",
+    "Type": "Painting",
+    "Creator": "Paul Klee",
+    "Date": "1940",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Ellen Terry as Lady Macbeth",
+    "Type": "Painting",
+    "Creator": "John Singer Sargent",
+    "Date": "1889",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Equestrian Portrait of Charles I",
+    "Type": "Painting",
+    "Creator": "Anthony van Dyck",
+    "Date": "1637-8",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Equestrian Statue of Bartolomeo Colleoni",
+    "Type": "Sculpture",
+    "Creator": "Andrea del Verrocchio",
+    "Date": "1480-1488",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Freedom",
+    "Type": "Sculpture",
+    "Creator": "Thomas Crawford",
+    "Date": "1863",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Green Coca-Cola Bottles",
+    "Type": "Painting",
+    "Creator": "Andy Warhol",
+    "Date": "1962",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Harvard Graduate Center",
+    "Type": "Building",
+    "Creator": "Walter Gropius",
+    "Date": "1948",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Head of a Woman",
+    "Type": "Sculpture",
+    "Creator": "Pablo Picasso",
+    "Date": "1909",
+    "Freq.": "4"
+  },
+  {
+    "Title": "House of the Silver Wedding",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "built c. 300 BC, excavated 1893",
+    "Freq.": "4"
+  },
+  {
+    "Title": "JPMorgan Chase Tower",
+    "Type": "Building",
+    "Creator": "I. M. Pei",
+    "Date": "1981",
+    "Freq.": "4"
+  },
+  {
+    "Title": "La Toilette",
+    "Type": "Painting",
+    "Creator": "Henri de Tolouse-Lautrec",
+    "Date": "1889",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Lady Agnew of Lochnaw",
+    "Type": "Painting",
+    "Creator": "John Singer Sargent",
+    "Date": "1892",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Leda Atomica",
+    "Type": "Painting",
+    "Creator": "Salvador Dali",
+    "Date": "1949",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Lemnian Athena",
+    "Type": "Sculpture",
+    "Creator": "Phidias",
+    "Date": "445BC",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Little Girl in a Blue Armchair",
+    "Type": "Painting",
+    "Creator": "Mary Cassatt",
+    "Date": "1878",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Madame Charpentier and Her Children",
+    "Type": "Painting",
+    "Creator": "Pierre-Auguste Renoir",
+    "Date": "1878",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Magnificent Eleven",
+    "Type": "Photograph",
+    "Creator": "Robert Capa",
+    "Date": "1944",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Marathon Boy",
+    "Type": "Sculpture",
+    "Creator": "unknown",
+    "Date": "c. 330 BC",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Miho Museum",
+    "Type": "Building",
+    "Creator": "I. M. Pei",
+    "Date": "1997",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Modern Woman",
+    "Type": "Painting",
+    "Creator": "Mary Cassatt",
+    "Date": "1893",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Mosque of Omar",
+    "Type": "Building",
+    "Creator": "various",
+    "Date": "1139",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Mystic Crucifixion",
+    "Type": "Painting",
+    "Creator": "Sandro Botticelli",
+    "Date": "1497",
+    "Freq.": "4"
+  },
+  {
+    "Title": "One Time, One Place",
+    "Type": "Photograph",
+    "Creator": "Eudora Welty",
+    "Date": "1971",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Ovid Among the Scythians",
+    "Type": "Painting",
+    "Creator": "Eugene Delacroix",
+    "Date": "1859",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Paleolithic Man",
+    "Type": "Sculpture",
+    "Creator": "Frederic Remington",
+    "Date": "1906",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Paris Through the Window",
+    "Type": "Painting",
+    "Creator": "Marc Chagall",
+    "Date": "1913",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Porta Nigra",
+    "Type": "Building",
+    "Creator": "unknown Romans",
+    "Date": "c. 170-200",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Proserpine",
+    "Type": "Painting",
+    "Creator": "Dante Gabriel Rossetti",
+    "Date": "1882",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Santa Maria del Carmine",
+    "Type": "Building",
+    "Creator": "Carmelite order of friars",
+    "Date": "1268",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Self Portrait as Mona Lisa",
+    "Type": "Painting",
+    "Creator": "Salvador Dali",
+    "Date": "1954",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Stone City",
+    "Type": "Painting",
+    "Creator": "Grant Wood",
+    "Date": "1930",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Subway",
+    "Type": "Painting",
+    "Creator": "Mark Rothko",
+    "Date": "1938",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Taddei Tondo",
+    "Type": "Sculpture",
+    "Creator": "Michelangelo Buonarotti",
+    "Date": "c. 1504-1505",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Temple of the Warriors",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "c. 900",
+    "Freq.": "4"
+  },
+  {
+    "Title": "Temple of Vesta",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "multiple builds, 1st millennium BC",
+    "Freq.": "4"
+  },
+  {
+    "Title": "The City Rises",
+    "Type": "Painting",
+    "Creator": "Umberto Boccioni",
+    "Date": "1910",
+    "Freq.": "4"
+  },
+  {
+    "Title": "The Dance of Life",
+    "Type": "Painting",
+    "Creator": "Edvard Munch",
+    "Date": "1899",
+    "Freq.": "4"
+  },
+  {
+    "Title": "The Delphic Charioteer",
+    "Type": "Sculpture",
+    "Creator": "anonymous",
+    "Date": "470 BC",
+    "Freq.": "4"
+  },
+  {
+    "Title": "The Large Bathers",
+    "Type": "Painting",
+    "Creator": "Paul C�zanne",
+    "Date": "1906",
+    "Freq.": "4"
+  },
+  {
+    "Title": "The Red Vineyards near Arles",
+    "Type": "Painting",
+    "Creator": "Vincent van Gogh",
+    "Date": "1888",
+    "Freq.": "4"
+  },
+  {
+    "Title": "The Spirit of 76",
+    "Type": "Painting",
+    "Creator": "Archibald Willard",
+    "Date": "1875",
+    "Freq.": "4"
+  },
+  {
+    "Title": "The Theater Box",
+    "Type": "Painting",
+    "Creator": "Pierre Auguste Renoir",
+    "Date": "1874",
+    "Freq.": "4"
+  },
+  {
+    "Title": "The Lacemaker",
+    "Type": "Painting",
+    "Creator": "Jan Vermeer",
+    "Date": "1670",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Lady's Death",
+    "Type": "Painting",
+    "Creator": "William Hogarth",
+    "Date": "1743",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Last Moments of John Brown",
+    "Type": "Painting",
+    "Creator": "Thomas Hovenden",
+    "Date": "1884",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Lion Hunt",
+    "Type": "Painting",
+    "Creator": "Peter Paul Rubens",
+    "Date": "1621",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Listening Room",
+    "Type": "Painting",
+    "Creator": "Ren� Magritte",
+    "Date": "1952",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Marriage of Isaac and Rebekah",
+    "Type": "Painting",
+    "Creator": "Claude Lorrain",
+    "Date": "1648",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Martyrdom of Saint Symphorien",
+    "Type": "Painting",
+    "Creator": "Jean Ingres",
+    "Date": "1834",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Mystery and Melancholy of a Street",
+    "Type": "Painting",
+    "Creator": "Giorgio de Chirico",
+    "Date": "1914",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Pencil of Nature",
+    "Type": "Photograph",
+    "Creator": "William Henry Fox Talbot",
+    "Date": "1844-46",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Progress of Love",
+    "Type": "Painting",
+    "Creator": "Jean-Honore Fragonard",
+    "Date": "1771",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Return from the Conference",
+    "Type": "Painting",
+    "Creator": "Gustave Courbet",
+    "Date": "1863",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Ruins of the Merchants' Exchange",
+    "Type": "Lithograph",
+    "Creator": "Nathaniel Currier",
+    "Date": "1835",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Stampede",
+    "Type": "Painting",
+    "Creator": "Frederic Remington",
+    "Date": "1908",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Tilled Field",
+    "Type": "Painting",
+    "Creator": "Joan Miro",
+    "Date": "1924",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Triumph of Galatea",
+    "Type": "Painting",
+    "Creator": "Raphael",
+    "Date": "1512",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Two Mysteries",
+    "Type": "Painting",
+    "Creator": "Ren� Magritte",
+    "Date": "1966",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Umbrellas",
+    "Type": "Painting",
+    "Creator": "Pierre-Auguste Renoir",
+    "Date": "1886",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Virgin and Child with St. Anne",
+    "Type": "Painting",
+    "Creator": "Leonardo da Vinci",
+    "Date": "c. 1503",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Vow of Louis XIII",
+    "Type": "Painting",
+    "Creator": "Jean-Auguste-Dominique Ingres",
+    "Date": "1824",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Wayfarer",
+    "Type": "Painting",
+    "Creator": "Hieronymus Bosch",
+    "Date": "c. 1500",
+    "Freq.": "3"
+  },
+  {
+    "Title": "The Wyndham Sisters",
+    "Type": "Painting",
+    "Creator": "John Singer Sargent",
+    "Date": "1899",
+    "Freq.": "3"
+  },
+  {
+    "Title": "Two Cheeseburgers with Everything",
+    "Type": "Sculpture",
+    "Creator": "Claes Oldenburg",
+    "Date": "1962",
+    "Freq.": "3"
+  },
+  {
+    "Title": "Vacant Lot",
+    "Type": "Painting",
+    "Creator": "Ben Shahn",
+    "Date": "1936",
+    "Freq.": "3"
+  },
+  {
+    "Title": "Vaughan",
+    "Type": "Painting",
+    "Creator": "Gilbert Charles Stuart",
+    "Date": "1795",
+    "Freq.": "3"
+  },
+  {
+    "Title": "View on the Stour Near Dedham",
+    "Type": "Painting",
+    "Creator": "John Constable",
+    "Date": "1822",
+    "Freq.": "3"
+  },
+  {
+    "Title": "Vision of Saint Jerome",
+    "Type": "Painting",
+    "Creator": "Parmagianino",
+    "Date": "1527",
+    "Freq.": "3"
+  },
+  {
+    "Title": "White Temple",
+    "Type": "Building",
+    "Creator": "unknown",
+    "Date": "2900BC",
+    "Freq.": "3"
+  },
+  {
+    "Title": "Winchester Mystery House",
+    "Type": "Building",
+    "Creator": "Sarah Winchester",
+    "Date": "1884",
+    "Freq.": "3"
+  },
+  {
+    "Title": "Woman with the Hat",
+    "Type": "Painting",
+    "Creator": "Henri Matisse",
+    "Date": "1905",
+    "Freq.": "3"
+  },
+  {
+    "Title": "Yo Mama's Last Supper",
+    "Type": "Photograph",
+    "Creator": "Renee Cox",
+    "Date": "1996",
+    "Freq.": "3"
+  },
+  {
+    "Title": "Young Bacchus",
+    "Type": "Painting",
+    "Creator": "Caravaggio",
+    "Date": "1593",
+    "Freq.": "3"
+  },
+  {
+    "Title": "Young Girl With A Flute",
+    "Type": "Painting",
+    "Creator": "Jan Vermeer",
+    "Date": "1665-1670",
+    "Freq.": "3"
+  }
+]

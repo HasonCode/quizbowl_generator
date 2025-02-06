@@ -1,0 +1,5917 @@
+[
+  {
+    "title": "William Shakespeare",
+    "type": "Dramatist",
+    "creator": "English",
+    "date": "1564-1616",
+    "frequency": "4234"
+  },
+  {
+    "title": "Jesus",
+    "type": "Religious",
+    "creator": "Judean",
+    "date": "4 BC(?) - AD 33(?)",
+    "frequency": "2549"
+  },
+  {
+    "title": "Napoleon Bonaparte",
+    "type": "Military",
+    "creator": "French",
+    "date": "1769-1821",
+    "frequency": "1825"
+  },
+  {
+    "title": "Abraham Lincoln",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1809-1865",
+    "frequency": "1715"
+  },
+  {
+    "title": "Ludwig van Beethoven",
+    "type": "Composer",
+    "creator": "German",
+    "date": "1770-1827",
+    "frequency": "1329"
+  },
+  {
+    "title": "Franklin D. Roosevelt",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1882-1945",
+    "frequency": "1169"
+  },
+  {
+    "title": "Charles Dickens",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1812-1870",
+    "frequency": "1144"
+  },
+  {
+    "title": "Plato",
+    "type": "Philosopher",
+    "creator": "Greek",
+    "date": "427(?)-347(?) BC",
+    "frequency": "1139"
+  },
+  {
+    "title": "Wolfgang Amadeus Mozart",
+    "type": "Composer",
+    "creator": "Austrian",
+    "date": "1756-1791",
+    "frequency": "1123"
+  },
+  {
+    "title": "Barack Obama",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1961-",
+    "frequency": "1116"
+  },
+  {
+    "title": "Richard Nixon",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1913-1994",
+    "frequency": "1108"
+  },
+  {
+    "title": "John F. Kennedy",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1917-1963",
+    "frequency": "1074"
+  },
+  {
+    "title": "George Washington",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1732-1799",
+    "frequency": "1062"
+  },
+  {
+    "title": "Edgar Allan Poe",
+    "type": "Author",
+    "creator": "American",
+    "date": "1809-1840",
+    "frequency": "1003"
+  },
+  {
+    "title": "George W. Bush",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1946-",
+    "frequency": "988"
+  },
+  {
+    "title": "Isaac Newton",
+    "type": "Mathematics",
+    "creator": "English",
+    "date": "1643-1727",
+    "frequency": "983"
+  },
+  {
+    "title": "Ronald Reagan",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1911-2004",
+    "frequency": "977"
+  },
+  {
+    "title": "Ernest Hemingway",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1899-1961",
+    "frequency": "967"
+  },
+  {
+    "title": "Albert Einstein",
+    "type": "Physicist",
+    "creator": "German-born American",
+    "date": "1879-1955",
+    "frequency": "961"
+  },
+  {
+    "title": "Donald Trump",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1946-",
+    "frequency": "948"
+  },
+  {
+    "title": "Theodore Roosevelt",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1858-1919",
+    "frequency": "933"
+  },
+  {
+    "title": "Andrew Jackson",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1767-1845",
+    "frequency": "921"
+  },
+  {
+    "title": "Bill Clinton",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1946-",
+    "frequency": "904"
+  },
+  {
+    "title": "Mark Twain",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1835-1910",
+    "frequency": "885"
+  },
+  {
+    "title": "Adolf Hitler",
+    "type": "Dictator",
+    "creator": "Austrian-born German",
+    "date": "1889-1945",
+    "frequency": "870"
+  },
+  {
+    "title": "Thomas Jefferson",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1743-1826",
+    "frequency": "848"
+  },
+  {
+    "title": "Johann Sebastian Bach",
+    "type": "Composer",
+    "creator": "German",
+    "date": "1685-1750",
+    "frequency": "818"
+  },
+  {
+    "title": "Michelangelo",
+    "type": "Artist",
+    "creator": "Italian",
+    "date": "1475-1564",
+    "frequency": "782"
+  },
+  {
+    "title": "Julius Caesar",
+    "type": "Military",
+    "creator": "Roman",
+    "date": "100-44 BC",
+    "frequency": "771"
+  },
+  {
+    "title": "Henry VIII of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1491-1547",
+    "frequency": 749
+  },
+  {
+    "title": "Aristotle",
+    "type": "Philosopher",
+    "creator": "Greek",
+    "date": "384-322 BC",
+    "frequency": 748
+  },
+  {
+    "title": "Harry Truman",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1884-1972",
+    "frequency": 737
+  },
+  {
+    "title": "Peter Ilich Tchaikovsky",
+    "type": "Composer",
+    "creator": "RussianAmerican-born British",
+    "date": "1840-1893",
+    "frequency": 714
+  },
+  {
+    "title": "T. S. Eliot",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1888-1965",
+    "frequency": 705
+  },
+  {
+    "title": "William Faulkner",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1897-1962",
+    "frequency": 705
+  },
+  {
+    "title": "Virgin Mary",
+    "type": "Religious Figure",
+    "creator": "Judean",
+    "date": "Unknown",
+    "frequency": 688
+  },
+  {
+    "title": "Alexander the Great",
+    "type": "Military",
+    "creator": "Macedonian",
+    "date": "356-323 BC",
+    "frequency": 686
+  },
+  {
+    "title": "Richard Wagner",
+    "type": "Composer",
+    "creator": "German",
+    "date": "1813-1883",
+    "frequency": 679
+  },
+  {
+    "title": "Nathaniel Hawthorne",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1804-1864",
+    "frequency": 678
+  },
+  {
+    "title": "Elizabeth I of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1533-1603",
+    "frequency": 674
+  },
+  {
+    "title": "Ulysses S. Grant",
+    "type": "Military",
+    "creator": "American",
+    "date": "1822-1885",
+    "frequency": 663
+  },
+  {
+    "title": "Woodrow Wilson",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1856-1924",
+    "frequency": 663
+  },
+  {
+    "title": "Muhammad",
+    "type": "Religious",
+    "creator": "Arab",
+    "date": "570-632",
+    "frequency": 653
+  },
+  {
+    "title": "John Keats",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1795-1821",
+    "frequency": 646
+  },
+  {
+    "title": "John Steinbeck",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1902-1968",
+    "frequency": 642
+  },
+  {
+    "title": "Dante",
+    "type": "Poet",
+    "creator": "Italian",
+    "date": "1265-1321",
+    "frequency": 637
+  },
+  {
+    "title": "Jane Austen",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1775-1817",
+    "frequency": 637
+  },
+  {
+    "title": "Giuseppe Verdi",
+    "type": "Composer",
+    "creator": "Italian",
+    "date": "1813-1901",
+    "frequency": 631
+  },
+  {
+    "title": "Joseph Stalin",
+    "type": "Dictator",
+    "creator": "Soviet",
+    "date": "1878-1953",
+    "frequency": 624
+  },
+  {
+    "title": "Pablo Picasso",
+    "type": "Painter",
+    "creator": "Spanish",
+    "date": "1881-1973",
+    "frequency": 623
+  },
+  {
+    "title": "Homer",
+    "type": "Poet",
+    "creator": "Greek",
+    "date": "8th century BC",
+    "frequency": 605
+  },
+  {
+    "title": "George Orwell",
+    "type": "Author",
+    "creator": "British",
+    "date": "1903-1950",
+    "frequency": 603
+  },
+  {
+    "title": "John Milton",
+    "type": "Poet",
+    "creator": "English",
+    "date": "1608-1674",
+    "frequency": 595
+  },
+  {
+    "title": "F. Scott Fitzgerald",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1896-1940",
+    "frequency": 588
+  },
+  {
+    "title": "Galileo",
+    "type": "Astronomer",
+    "creator": "Italian",
+    "date": "1564-1642",
+    "frequency": 586
+  },
+  {
+    "title": "Leonardo da Vinci",
+    "type": "Artist",
+    "creator": "Italian",
+    "date": "1452-1519",
+    "frequency": 585
+  },
+  {
+    "title": "Moses",
+    "type": "Religious",
+    "creator": "Hebrew",
+    "date": "Unknown",
+    "frequency": 578
+  },
+  {
+    "title": "Queen Victoria",
+    "type": "Ruler",
+    "creator": "British",
+    "date": "1819-1901",
+    "frequency": 573
+  },
+  {
+    "title": "Dwight D. Eisenhower",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1890-1969",
+    "frequency": 568
+  },
+  {
+    "title": "Oscar Wilde",
+    "type": "Author",
+    "creator": "Irish-born British",
+    "date": "1854-1900",
+    "frequency": 563
+  },
+  {
+    "title": "Augustus Caesar",
+    "type": "Ruler",
+    "creator": "Roman",
+    "date": "63 BC - 14 AD",
+    "frequency": 560
+  },
+  {
+    "title": "Samuel Taylor Coleridge",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1772-1834",
+    "frequency": 551
+  },
+  {
+    "title": "Charles Darwin",
+    "type": "Biologist",
+    "creator": "British",
+    "date": "1809-1882",
+    "frequency": 546
+  },
+  {
+    "title": "Henry VIII of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1491-1547",
+    "frequency": 749
+  },
+  {
+    "title": "Aristotle",
+    "type": "Philosopher",
+    "creator": "Greek",
+    "date": "384-322 BC",
+    "frequency": 748
+  },
+  {
+    "title": "Harry Truman",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1884-1972",
+    "frequency": 737
+  },
+  {
+    "title": "Peter Ilich Tchaikovsky",
+    "type": "Composer",
+    "creator": "Russian-American-born British",
+    "date": "1840-1893",
+    "frequency": 714
+  },
+  {
+    "title": "T. S. Eliot",
+    "type": "Poet",
+    "creator": "American-born British",
+    "date": "1888-1965",
+    "frequency": 705
+  },
+  {
+    "title": "William Faulkner",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1897-1962",
+    "frequency": 705
+  },
+  {
+    "title": "Virgin Mary",
+    "type": "Religious Figure",
+    "creator": "Judean",
+    "date": "Unknown",
+    "frequency": 688
+  },
+  {
+    "title": "Alexander the Great",
+    "type": "Military",
+    "creator": "Macedonian",
+    "date": "356-323 BC",
+    "frequency": 686
+  },
+  {
+    "title": "Richard Wagner",
+    "type": "Composer",
+    "creator": "German",
+    "date": "1813-1883",
+    "frequency": 679
+  },
+  {
+    "title": "Nathaniel Hawthorne",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1804-1864",
+    "frequency": 678
+  },
+  {
+    "title": "Elizabeth I of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1533-1603",
+    "frequency": 674
+  },
+  {
+    "title": "Ulysses S. Grant",
+    "type": "Military",
+    "creator": "American",
+    "date": "1822-1885",
+    "frequency": 663
+  },
+  {
+    "title": "Woodrow Wilson",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1856-1924",
+    "frequency": 663
+  },
+  {
+    "title": "Muhammad",
+    "type": "Religious",
+    "creator": "Arab",
+    "date": "570-632",
+    "frequency": 653
+  },
+  {
+    "title": "John Keats",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1795-1821",
+    "frequency": 646
+  },
+  {
+    "title": "John Steinbeck",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1902-1968",
+    "frequency": 642
+  },
+  {
+    "title": "Dante",
+    "type": "Poet",
+    "creator": "Italian",
+    "date": "1265-1321",
+    "frequency": 637
+  },
+  {
+    "title": "Jane Austen",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1775-1817",
+    "frequency": 637
+  },
+  {
+    "title": "Giuseppe Verdi",
+    "type": "Composer",
+    "creator": "Italian",
+    "date": "1813-1901",
+    "frequency": 631
+  },
+  {
+    "title": "Joseph Stalin",
+    "type": "Dictator",
+    "creator": "Soviet",
+    "date": "1878-1953",
+    "frequency": 624
+  },
+  {
+    "title": "Pablo Picasso",
+    "type": "Painter",
+    "creator": "Spanish",
+    "date": "1881-1973",
+    "frequency": 623
+  },
+  {
+    "title": "Homer",
+    "type": "Poet",
+    "creator": "Greek",
+    "date": "8th century BC",
+    "frequency": 605
+  },
+  {
+    "title": "George Orwell",
+    "type": "Author",
+    "creator": "British",
+    "date": "1903-1950",
+    "frequency": 603
+  },
+  {
+    "title": "John Milton",
+    "type": "Poet",
+    "creator": "English",
+    "date": "1608-1674",
+    "frequency": 595
+  },
+  {
+    "title": "F. Scott Fitzgerald",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1896-1940",
+    "frequency": 588
+  },
+  {
+    "title": "Galileo",
+    "type": "Astronomer",
+    "creator": "Italian",
+    "date": "1564-1642",
+    "frequency": 586
+  },
+  {
+    "title": "Leonardo da Vinci",
+    "type": "Artist",
+    "creator": "Italian",
+    "date": "1452-1519",
+    "frequency": 585
+  },
+  {
+    "title": "Moses",
+    "type": "Religious",
+    "creator": "Hebrew",
+    "date": "Unknown",
+    "frequency": 578
+  },
+  {
+    "title": "Queen Victoria",
+    "type": "Ruler",
+    "creator": "British",
+    "date": "1819-1901",
+    "frequency": 573
+  },
+  {
+    "title": "Dwight D. Eisenhower",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1890-1969",
+    "frequency": 568
+  },
+  {
+    "title": "Oscar Wilde",
+    "type": "Author",
+    "creator": "Irish-born British",
+    "date": "1854-1900",
+    "frequency": 563
+  },
+  {
+    "title": "Augustus Caesar",
+    "type": "Ruler",
+    "creator": "Roman",
+    "date": "63 BC - 14 AD",
+    "frequency": 560
+  },
+  {
+    "title": "Samuel Taylor Coleridge",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1772-1834",
+    "frequency": 551
+  },
+  {
+    "title": "Charles Darwin",
+    "type": "Biologist",
+    "creator": "British",
+    "date": "1809-1882",
+    "frequency": 546
+  },
+  {
+    "title": "Walt Whitman",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1819-1892",
+    "frequency": 546
+  },
+  {
+    "title": "James Joyce",
+    "type": "Novelist",
+    "creator": "Irish",
+    "date": "1882-1941",
+    "frequency": 543
+  },
+  {
+    "title": "Charlemagne",
+    "type": "Ruler",
+    "creator": "Frankish",
+    "date": "742(?)-814",
+    "frequency": 542
+  },
+  {
+    "title": "Martin Luther",
+    "type": "Religious",
+    "creator": "German",
+    "date": "1483-1546",
+    "frequency": 541
+  },
+  {
+    "title": "Tennessee Williams",
+    "type": "Dramatist",
+    "creator": "American",
+    "date": "1911-1983",
+    "frequency": 538
+  },
+  {
+    "title": "Leo Tolstoy",
+    "type": "Novelist",
+    "creator": "Russian",
+    "date": "1828-1910",
+    "frequency": 536
+  },
+  {
+    "title": "Alfred, Lord Tennyson",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1809-1892",
+    "frequency": 534
+  },
+  {
+    "title": "Louis XIV of France",
+    "type": "Ruler",
+    "creator": "French",
+    "date": "1638-1715",
+    "frequency": 531
+  },
+  {
+    "title": "Henrik Ibsen",
+    "type": "Dramatist",
+    "creator": "Norwegian",
+    "date": "1828-1906",
+    "frequency": 528
+  },
+  {
+    "title": "Robert Frost",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1874-1963",
+    "frequency": 528
+  },
+  {
+    "title": "Johann Wolfgang von Goethe",
+    "type": "Author",
+    "creator": "German",
+    "date": "1749-1832",
+    "frequency": 527
+  },
+  {
+    "title": "Jimmy Carter",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1924-",
+    "frequency": 516
+  },
+  {
+    "title": "Winston Churchill",
+    "type": "Politician",
+    "creator": "British",
+    "date": "1874-1965",
+    "frequency": 516
+  },
+  {
+    "title": "Fyodor Dostoyevsky",
+    "type": "Novelist",
+    "creator": "Russian",
+    "date": "1821-1881",
+    "frequency": 515
+  },
+  {
+    "title": "Christopher Columbus",
+    "type": "Explorer",
+    "creator": "Italian",
+    "date": "1451(?)-1506",
+    "frequency": 514
+  },
+  {
+    "title": "Socrates",
+    "type": "Philosopher",
+    "creator": "Athenian",
+    "date": "470-399 BC",
+    "frequency": 514
+  },
+  {
+    "title": "Herman Melville",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1819-1891",
+    "frequency": 512
+  },
+  {
+    "title": "John Adams",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1735-1826",
+    "frequency": 512
+  },
+  {
+    "title": "Giacomo Puccini",
+    "type": "Composer",
+    "creator": "Italian",
+    "date": "1858-1924",
+    "frequency": 505
+  },
+  {
+    "title": "Martin Luther King",
+    "type": "Religious",
+    "creator": "American",
+    "date": "1929-1968",
+    "frequency": 505
+  },
+  {
+    "title": "Lyndon B. Johnson",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1908-1973",
+    "frequency": 504
+  },
+  {
+    "title": "Victor Hugo",
+    "type": "Novelist",
+    "creator": "French",
+    "date": "1802-1885",
+    "frequency": 504
+  },
+  {
+    "title": "George Bernard Shaw",
+    "type": "Dramatist",
+    "creator": "Anglo-Irish",
+    "date": "1856-1950",
+    "frequency": 502
+  },
+  {
+    "title": "King David",
+    "type": "Ruler",
+    "creator": "Hebrew",
+    "date": "1005-965 BC",
+    "frequency": 497
+  },
+  {
+    "title": "John Quincy Adams",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1767-1848",
+    "frequency": 483
+  },
+  {
+    "title": "Virgil",
+    "type": "Poet",
+    "creator": "Roman",
+    "date": "70-19 BC",
+    "frequency": 483
+  },
+  {
+    "title": "Alexander Hamilton",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1755(7)-1804",
+    "frequency": 482
+  },
+  {
+    "title": "Gerald Ford",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1913-2006",
+    "frequency": 482
+  },
+  {
+    "title": "George Gordon, Lord Byron",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1788-1824",
+    "frequency": 481
+  },
+  {
+    "title": "Thomas Hardy",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1840-1928",
+    "frequency": 475
+  },
+  {
+    "title": "Eugene O'Neill",
+    "type": "Dramatist",
+    "creator": "American",
+    "date": "1888-1953",
+    "frequency": 471
+  },
+  {
+    "title": "Franz Joseph Haydn",
+    "type": "Composer",
+    "creator": "Austrian",
+    "date": "1732-1809",
+    "frequency": 470
+  },
+  {
+    "title": "Percy Bysshe Shelley",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1792-1822",
+    "frequency": 468
+  },
+  {
+    "title": "Rudyard Kipling",
+    "type": "Author",
+    "creator": "British",
+    "date": "1865-1936",
+    "frequency": 463
+  },
+  {
+    "title": "Vincent van Gogh",
+    "type": "Painter",
+    "creator": "Dutch",
+    "date": "1853-1890",
+    "frequency": 462
+  },
+  {
+    "title": "Igor Stravinsky",
+    "type": "Composer",
+    "creator": "Russian",
+    "date": "1882-1971",
+    "frequency": 460
+  },
+  {
+    "title": "Karl Marx",
+    "type": "Philosopher",
+    "creator": "German",
+    "date": "1818-1883",
+    "frequency": 458
+  },
+  {
+    "title": "Mark Antony",
+    "type": "Ruler",
+    "creator": "Roman",
+    "date": "83(7)-30 BC",
+    "frequency": 457
+  },
+  {
+    "title": "Leonhard Euler",
+    "type": "Mathematics",
+    "creator": "Swiss",
+    "date": "1707-1783",
+    "frequency": 454
+  },
+  {
+    "title": "Peter the Great",
+    "type": "Ruler",
+    "creator": "Russian",
+    "date": "1672-1725",
+    "frequency": 454
+  },
+  {
+    "title": "William Wordsworth",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1770-1850",
+    "frequency": 453
+  },
+  {
+    "title": "Arthur Miller",
+    "type": "Dramatist",
+    "creator": "American",
+    "date": "1915-2005",
+    "frequency": 451
+  },
+  {
+    "title": "Robert E. Lee",
+    "type": "Military",
+    "creator": "American",
+    "date": "1807-1870",
+    "frequency": 451
+  },
+  {
+    "title": "Ren� Descartes",
+    "type": "Philosopher",
+    "creator": "French",
+    "date": "1596-1650",
+    "frequency": 448
+  },
+  {
+    "title": "Nero",
+    "type": "Ruler",
+    "creator": "Roman",
+    "date": "37-68",
+    "frequency": 395
+  },
+  {
+    "title": "William Blake",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1757-1827",
+    "frequency": 395
+  },
+  {
+    "title": "Emily Dickinson",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1830-1886",
+    "frequency": 394
+  },
+  {
+    "title": "Immanuel Kant",
+    "type": "Philosopher",
+    "creator": "German",
+    "date": "1724-1804",
+    "frequency": 394
+  },
+  {
+    "title": "Washington Irving",
+    "type": "Author",
+    "creator": "American",
+    "date": "1783-1859",
+    "frequency": 391
+  },
+  {
+    "title": "Hillary Rodham Clinton",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1947-",
+    "frequency": 390
+  },
+  {
+    "title": "Johannes Kepler",
+    "type": "Astronomer",
+    "creator": "German",
+    "date": "1571-1630",
+    "frequency": 390
+  },
+  {
+    "title": "Thomas Mann",
+    "type": "Novelist",
+    "creator": "German",
+    "date": "1875-1955",
+    "frequency": 389
+  },
+  {
+    "title": "Jean-Paul Sartre",
+    "type": "Author",
+    "creator": "French",
+    "date": "1905-1980",
+    "frequency": 388
+  },
+  {
+    "title": "George Eliot",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1819-1880",
+    "frequency": 387
+  },
+  {
+    "title": "Gustav Mahler",
+    "type": "Composer",
+    "creator": "Bohemian-born Austrian",
+    "date": "1860-1911",
+    "frequency": 387
+  },
+  {
+    "title": "Anton Chekhov",
+    "type": "Dramatist",
+    "creator": "Russian",
+    "date": "1860-1904",
+    "frequency": 385
+  },
+  {
+    "title": "Johannes Brahms",
+    "type": "Composer",
+    "creator": "German",
+    "date": "1833-1897",
+    "frequency": 385
+  },
+  {
+    "title": "George H. W. Bush",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1924-2018",
+    "frequency": 384
+  },
+  {
+    "title": "Robert Louis Stevenson",
+    "type": "Novelist",
+    "creator": "Scottish",
+    "date": "1850-1894",
+    "frequency": 383
+  },
+  {
+    "title": "Sophocles",
+    "type": "Dramatist",
+    "creator": "Greek",
+    "date": "496(?)-406 BC",
+    "frequency": 380
+  },
+  {
+    "title": "Jules Verne",
+    "type": "Novelist",
+    "creator": "French",
+    "date": "1828-1905",
+    "frequency": 379
+  },
+  {
+    "title": "Gioachino Rossini",
+    "type": "Composer",
+    "creator": "Italian",
+    "date": "1792-1868",
+    "frequency": 377
+  },
+  {
+    "title": "Otto von Bismarck",
+    "type": "Politician",
+    "creator": "Prussian",
+    "date": "1815-1898",
+    "frequency": 377
+  },
+  {
+    "title": "Sir Walter Scott",
+    "type": "Novelist",
+    "creator": "Scottish",
+    "date": "1771-1832",
+    "frequency": 377
+  },
+  {
+    "title": "Jonathan Swift",
+    "type": "Author",
+    "creator": "Irish",
+    "date": "1667-1745",
+    "frequency": 375
+  },
+  {
+    "title": "Richard I of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1157-1199",
+    "frequency": 375
+  },
+  {
+    "title": "Franz Schubert",
+    "type": "Composer",
+    "creator": "Austrian",
+    "date": "1797-1828",
+    "frequency": 374
+  },
+  {
+    "title": "Claude Monet",
+    "type": "Painter",
+    "creator": "French",
+    "date": "1840-1926",
+    "frequency": 373
+  },
+  {
+    "title": "William Jennings Bryan",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1860-1925",
+    "frequency": 371
+  },
+  {
+    "title": "Albert Camus",
+    "type": "Novelist",
+    "creator": "French",
+    "date": "1913-1960",
+    "frequency": 368
+  },
+  {
+    "title": "Aeschylus",
+    "type": "Dramatist",
+    "creator": "Greek",
+    "date": "525-456 BC",
+    "frequency": 366
+  },
+  {
+    "title": "James I of England",
+    "type": "Ruler",
+    "creator": "Scottish-born English",
+    "date": "1566-1625",
+    "frequency": 366
+  },
+  {
+    "title": "Herbert Hoover",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1874-1964",
+    "frequency": 365
+  },
+  {
+    "title": "Martin Van Buren",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1782-1862",
+    "frequency": 364
+  },
+  {
+    "title": "Virginia Woolf",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1882-1941",
+    "frequency": 364
+  },
+  {
+    "title": "John McCain",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1936-2018",
+    "frequency": 363
+  },
+  {
+    "title": "James A. Garfield",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1831-1881",
+    "frequency": 362
+  },
+  {
+    "title": "Hector Berlioz",
+    "type": "Composer",
+    "creator": "French",
+    "date": "1803-1869",
+    "frequency": 359
+  },
+  {
+    "title": "Jacques-Louis David",
+    "type": "Painter",
+    "creator": "French",
+    "date": "1748-1825",
+    "frequency": "359"
+  },
+  {
+    "title": "Warren G. Harding",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1865-1923",
+    "frequency": "359"
+  },
+  {
+    "title": "James Monroe",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1758-1831",
+    "frequency": "357"
+  },
+  {
+    "title": "Franz Liszt",
+    "type": "Composer",
+    "creator": "Hungarian",
+    "date": "1811-1886",
+    "frequency": "356"
+  },
+  {
+    "title": "Medici family",
+    "type": "Family",
+    "creator": "Italian",
+    "date": null,
+    "frequency": "356"
+  },
+  {
+    "title": "Claude Debussy",
+    "type": "Composer",
+    "creator": "French",
+    "date": "1862-1918",
+    "frequency": "355"
+  },
+  {
+    "title": "Kurt Vonnegut",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1922-2007",
+    "frequency": "352"
+  },
+  {
+    "title": "Jack London",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1876-1916",
+    "frequency": "351"
+  },
+  {
+    "title": "J. D. Salinger",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1919-2010",
+    "frequency": "348"
+  },
+  {
+    "title": "Willa Cather",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1873-1947",
+    "frequency": "348"
+  },
+  {
+    "title": "Langston Hughes",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1902-1967",
+    "frequency": "346"
+  },
+  {
+    "title": "Niels Bohr",
+    "type": "Physicist",
+    "creator": "Danish",
+    "date": "1885-1962",
+    "frequency": "346"
+  },
+  {
+    "title": "Thornton Wilder",
+    "type": "Dramatist",
+    "creator": "American",
+    "date": "1897-1975",
+    "frequency": "344"
+  },
+  {
+    "title": "Charles II of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1630-1685",
+    "frequency": "343"
+  },
+  {
+    "title": "Edith Wharton",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1862-1937",
+    "frequency": "339"
+  },
+  {
+    "title": "Mohandas K. Gandhi",
+    "type": "Politician",
+    "creator": "Indian",
+    "date": "1869-1948",
+    "frequency": "339"
+  },
+  {
+    "title": "Charles de Gaulle",
+    "type": "Politician",
+    "creator": "French",
+    "date": "1890-1970",
+    "frequency": "338"
+  },
+  {
+    "title": "Aaron Copland",
+    "type": "Composer",
+    "creator": "American",
+    "date": "1900-1990",
+    "frequency": "336"
+  },
+  {
+    "title": "Cleopatra",
+    "type": "Ruler",
+    "creator": "Egyptian",
+    "date": "69-30 BC",
+    "frequency": "336"
+  },
+  {
+    "title": "Douglas MacArthur",
+    "type": "Military",
+    "creator": "American",
+    "date": "1880-1964",
+    "frequency": "336"
+  },
+  {
+    "title": "Aristophanes",
+    "type": "Dramatist",
+    "creator": "Greek",
+    "date": "448(?)-385(?) BC",
+    "frequency": "335"
+  },
+  {
+    "title": "Zachary Taylor",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1784-1850",
+    "frequency": "335"
+  },
+  {
+    "title": "Elizabeth II of the United Kingdom",
+    "type": "Ruler",
+    "creator": "British",
+    "date": "1926-",
+    "frequency": "334"
+  },
+  {
+    "title": "Napoleon III",
+    "type": "Ruler",
+    "creator": "French",
+    "date": "1808-1873",
+    "frequency": "334"
+  },
+  {
+    "title": "Oliver Cromwell",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1599-1658",
+    "frequency": "334"
+  },
+  {
+    "title": "Constantine the Great",
+    "type": "Ruler",
+    "creator": "Roman",
+    "date": "272-337",
+    "frequency": "333"
+  },
+  {
+    "title": "Hern�n Cort�s",
+    "type": "Military",
+    "creator": "Spanish",
+    "date": "1485-1547",
+    "frequency": "333"
+  },
+  {
+    "title": "Miguel de Cervantes",
+    "type": "Novelist",
+    "creator": "Spanish",
+    "date": "1547-1616",
+    "frequency": "333"
+  },
+  {
+    "title": "Toni Morrison",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1931-2019",
+    "frequency": "332"
+  },
+  {
+    "title": "Euripides",
+    "type": "Dramatist",
+    "creator": "Greek",
+    "date": "480(?)-406 BC",
+    "frequency": "331"
+  },
+  {
+    "title": "John of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1167-1216",
+    "frequency": "331"
+  },
+  {
+    "title": "Louis XVI of France",
+    "type": "Ruler",
+    "creator": "French",
+    "date": "1754-1793",
+    "frequency": "331"
+  },
+  {
+    "title": "Felix Mendelssohn",
+    "type": "Composer",
+    "creator": "German",
+    "date": "1809-1847",
+    "frequency": "330"
+  },
+  {
+    "title": "H. G. Wells",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1866-1946",
+    "frequency": "329"
+  },
+  {
+    "title": "Lewis Carroll",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1832-1898",
+    "frequency": "327"
+  },
+  {
+    "title": "John Locke",
+    "type": "Philosopher",
+    "creator": "English",
+    "date": "1632-1704",
+    "frequency": "325"
+  },
+  {
+    "title": "Calvin Coolidge",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1872-1933",
+    "frequency": "321"
+  },
+  {
+    "title": "Catherine the Great",
+    "type": "Ruler",
+    "creator": "Russian",
+    "date": "1729-1796",
+    "frequency": "321"
+  },
+  {
+    "title": "Holy Roman Emperor Charles V",
+    "type": "Ruler",
+    "creator": "Flemish-born Spanish",
+    "date": "1500-1558",
+    "frequency": "321"
+  },
+  {
+    "title": "Saddam Hussein",
+    "type": "Politician",
+    "creator": "Iraqi",
+    "date": "1937-2006",
+    "frequency": "321"
+  },
+  {
+    "title": "Andrew Johnson",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1808-1875",
+    "frequency": "320"
+  },
+  {
+    "title": "James K. Polk",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1795-1849",
+    "frequency": "318"
+  },
+  {
+    "title": "Benjamin Britten",
+    "type": "Composer",
+    "creator": "British",
+    "date": "1913-1976",
+    "frequency": "317"
+  },
+  {
+    "title": "Sergei Prokofiev",
+    "type": "Composer",
+    "creator": "Ukrainian-born Russian",
+    "date": "1891-1953",
+    "frequency": "317"
+  },
+  {
+    "title": "Nelson Mandela",
+    "type": "Politician",
+    "creator": "South African",
+    "date": "1918-2013",
+    "frequency": "316"
+  },
+  {
+    "title": "Samuel Beckett",
+    "type": "Dramatist",
+    "creator": "Irish",
+    "date": "1906-1989",
+    "frequency": "316"
+  },
+  {
+    "title": "Fr�d�ric Chopin",
+    "type": "Composer",
+    "creator": "Polish",
+    "date": "1810-1849",
+    "frequency": "314"
+  },
+  {
+    "title": "Antonio L�pez de Santa Anna",
+    "type": "Military",
+    "creator": "Mexican",
+    "date": "1794-1876",
+    "frequency": "313"
+  },
+  {
+    "title": "Christopher Marlowe",
+    "type": "Dramatist",
+    "creator": "English",
+    "date": "1564-1593",
+    "frequency": "313"
+  },
+  {
+    "title": "Donatello",
+    "type": "Sculptor",
+    "creator": "Florentine",
+    "date": "1386-1466",
+    "frequency": "312"
+  },
+  {
+    "title": "Hannibal",
+    "type": "Military",
+    "creator": "Carthaginian",
+    "date": "247-183(?), BC",
+    "frequency": "310"
+  },
+  {
+    "title": "Maurice Ravel",
+    "type": "Composer",
+    "creator": "French",
+    "date": "1875-1937",
+    "frequency": "308"
+  },
+  {
+    "title": "William Howard Taft",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1857-1930",
+    "frequency": "308"
+  },
+  {
+    "title": "Gustave Flaubert",
+    "type": "Novelist",
+    "creator": "French",
+    "date": "1821-1880",
+    "frequency": "307"
+  },
+  {
+    "title": "James Cook",
+    "type": "Explorer",
+    "creator": "British",
+    "date": "1728-1779",
+    "frequency": "307"
+  },
+  {
+    "title": "Ralph Waldo Emerson",
+    "type": "Philosopher",
+    "creator": "American",
+    "date": "1803-1882",
+    "frequency": "306"
+  },
+  {
+    "title": "Aaron Burr",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1756-1836",
+    "frequency": "305"
+  },
+  {
+    "title": "Simon Bolivar",
+    "type": "Military",
+    "creator": "Venezuelan",
+    "date": "1783-1830",
+    "frequency": "304"
+  },
+  {
+    "title": "Henry II of England",
+    "type": "Ruler",
+    "creator": "French-born English",
+    "date": "1133-1189",
+    "frequency": "302"
+  },
+  {
+    "title": "Andy Warhol",
+    "type": "Painter",
+    "creator": "American",
+    "date": "1928-1987",
+    "frequency": "301"
+  },
+  {
+    "title": "Nikita Khrushchev",
+    "type": "Politician",
+    "creator": "Soviet",
+    "date": "1894-1971",
+    "frequency": "301"
+  },
+  {
+    "title": "Robert Browning",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1812-1889",
+    "frequency": "300"
+  },
+  {
+    "title": "Isabella of Castile",
+    "type": "Ruler",
+    "creator": "Spanish",
+    "date": "1451-1504",
+    "frequency": "299"
+  },
+  {
+    "title": "Aldous Huxley",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1894-1963",
+    "frequency": "297"
+  },
+  {
+    "title": "Daniel Defoe",
+    "type": "Novelist",
+    "creator": "English French-born",
+    "date": "1660(?)-1731",
+    "frequency": 296
+  },
+  {
+    "title": "Marcel Duchamp",
+    "type": "Artist",
+    "creator": "American",
+    "date": "1887-1968",
+    "frequency": 296
+  },
+  {
+    "title": "O. Henry",
+    "type": "Author",
+    "creator": "American",
+    "date": "1862-1910",
+    "frequency": 296
+  },
+  {
+    "title": "Al Gore",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1948-",
+    "frequency": 295
+  },
+  {
+    "title": "Charlotte Bront�",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1816-1855",
+    "frequency": 295
+  },
+  {
+    "title": "Daniel Webster",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1782-1852",
+    "frequency": 295
+  },
+  {
+    "title": "Richard Strauss",
+    "type": "Composer",
+    "creator": "German",
+    "date": "1864-1949",
+    "frequency": 295
+  },
+  {
+    "title": "Gianlorenzo Bernini",
+    "type": "Sculptor",
+    "creator": "Italian",
+    "date": "1598-1680",
+    "frequency": 294
+  },
+  {
+    "title": "Archimedes",
+    "type": "Mathematics",
+    "creator": "Greek",
+    "date": "287(?)-212 BC",
+    "frequency": 293
+  },
+  {
+    "title": "E. M. Forster",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1879-1970",
+    "frequency": 293
+  },
+  {
+    "title": "Henry David Thoreau",
+    "type": "Philosopher",
+    "creator": "American",
+    "date": "1817-1862",
+    "frequency": 293
+  },
+  {
+    "title": "James Buchanan",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1791-1868",
+    "frequency": 293
+  },
+  {
+    "title": "John Donne",
+    "type": "Poet",
+    "creator": "English",
+    "date": "1572-1631",
+    "frequency": 291
+  },
+  {
+    "title": "Arthur Conan Doyle",
+    "type": "Author",
+    "creator": "Scottish",
+    "date": "1859-1930",
+    "frequency": 290
+  },
+  {
+    "title": "Linus Pauling",
+    "type": "Chemist",
+    "creator": "American",
+    "date": "1901-1994",
+    "frequency": 288
+  },
+  {
+    "title": "Ivan the Terrible",
+    "type": "Ruler",
+    "creator": "Russian",
+    "date": "1530-1584",
+    "frequency": 287
+  },
+  {
+    "title": "Kublai Khan",
+    "type": "Ruler",
+    "creator": "Mongol",
+    "date": "1215-1294",
+    "frequency": 287
+  },
+  {
+    "title": "Ovid",
+    "type": "Poet",
+    "creator": "Roman",
+    "date": "43 BC - 17 AD",
+    "frequency": 285
+  },
+  {
+    "title": "Pope John Paul II",
+    "type": "Religious",
+    "creator": "Polish",
+    "date": "1920-2005",
+    "frequency": 285
+  },
+  {
+    "title": "Richard III of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1452-1485",
+    "frequency": 285
+  },
+  {
+    "title": "Modest Mussorgsky",
+    "type": "Composer",
+    "creator": "Russian",
+    "date": "1839-1881",
+    "frequency": 284
+  },
+  {
+    "title": "St. Augustine of Hippo",
+    "type": "Religious",
+    "creator": "Berber",
+    "date": "354-430",
+    "frequency": 284
+  },
+  {
+    "title": "�douard Manet",
+    "type": "Painter",
+    "creator": "French",
+    "date": "1832-1883",
+    "frequency": 283
+  },
+  {
+    "title": "Henry VII of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1457-1509",
+    "frequency": 283
+  },
+  {
+    "title": "Margaret Thatcher",
+    "type": "Politician",
+    "creator": "British",
+    "date": "1925-2013",
+    "frequency": 283
+  },
+  {
+    "title": "Sandro Botticelli",
+    "type": "Painter",
+    "creator": "Italian",
+    "date": "1445-1510",
+    "frequency": 283
+  },
+  {
+    "title": "John Brown",
+    "type": "Activist",
+    "creator": "American",
+    "date": "1800-1859",
+    "frequency": 282
+  },
+  {
+    "title": "Vladimir Nabokov",
+    "type": "Novelist",
+    "creator": "Russian-born American",
+    "date": "1899-1977",
+    "frequency": 282
+  },
+  {
+    "title": "Antonio Vivaldi",
+    "type": "Composer",
+    "creator": "Italian",
+    "date": "1678-1741",
+    "frequency": 281
+  },
+  {
+    "title": "Chinua Achebe",
+    "type": "Novelist",
+    "creator": "Nigerian",
+    "date": "1930-2013",
+    "frequency": 280
+  },
+  {
+    "title": "Nikolai Gogol",
+    "type": "Novelist",
+    "creator": "Russian",
+    "date": "1809-1852",
+    "frequency": 280
+  },
+  {
+    "title": "Leonard Bernstein",
+    "type": "Composer",
+    "creator": "American",
+    "date": "1918-1990",
+    "frequency": 278
+  },
+  {
+    "title": "Friedrich von Schiller",
+    "type": "Poet",
+    "creator": "German",
+    "date": "1759-1805",
+    "frequency": 277
+  },
+  {
+    "title": "J. R. R. Tolkien",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1892-1973",
+    "frequency": 277
+  },
+  {
+    "title": "Jefferson Davis",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1808-1889",
+    "frequency": 277
+  },
+  {
+    "title": "Carl Sandburg",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1878-1967",
+    "frequency": 276
+  },
+  {
+    "title": "Upton Sinclair",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1878-1968",
+    "frequency": 276
+  },
+  {
+    "title": "James Fenimore Cooper",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1789-1851",
+    "frequency": 276
+  },
+  {
+    "title": "Francisco Goya",
+    "type": "Painter",
+    "creator": "Spanish",
+    "date": "1746-1828",
+    "frequency": 275
+  },
+  {
+    "title": "Georges Bizet",
+    "type": "Composer",
+    "creator": "French",
+    "date": "1838-1875",
+    "frequency": 275
+  },
+  {
+    "title": "Stonewall Jackson",
+    "type": "Military",
+    "creator": "American",
+    "date": "1824-1863",
+    "frequency": 275
+  },
+  {
+    "title": "Alexander Pope",
+    "type": "Poet",
+    "creator": "English",
+    "date": "1688-1744",
+    "frequency": 273
+  },
+  {
+    "title": "Herodotus",
+    "type": "Historian",
+    "creator": "Ionian",
+    "date": "484-425(?) BC",
+    "frequency": 273
+  },
+  {
+    "title": "Henry IV of France",
+    "type": "Ruler",
+    "creator": "French",
+    "date": "1553-1610",
+    "frequency": 272
+  },
+  {
+    "title": "Mary Wollstonecraft Shelley",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1797-1851",
+    "frequency": 272
+  },
+  {
+    "title": "Michael Faraday",
+    "type": "Physicist",
+    "creator": "British",
+    "date": "1791-1867",
+    "frequency": 272
+  },
+  {
+    "title": "Titian",
+    "type": "Painter",
+    "creator": "Italian, Jewish, likely born in Mediterranean Asia",
+    "date": "1488(?)-1576",
+    "frequency": 267
+  },
+  {
+    "title": "John the Baptist",
+    "type": "Religious Figure",
+    "creator": "Mediterranean Asia",
+    "date": "1st century AD",
+    "frequency": 266
+  },
+  {
+    "title": "Marcus Aurelius",
+    "type": "Ruler",
+    "creator": "Roman",
+    "date": "121-180",
+    "frequency": 266
+  },
+  {
+    "title": "Raphael",
+    "type": "Painter",
+    "creator": "Italian",
+    "date": "1483-1520",
+    "frequency": 266
+  },
+  {
+    "title": "Aleksandr Pushkin",
+    "type": "Poet",
+    "creator": "Russian",
+    "date": "1799-1837",
+    "frequency": 265
+  },
+  {
+    "title": "Francisco Pizarro",
+    "type": "Explorer",
+    "creator": "Spanish",
+    "date": "1475(?)-1541",
+    "frequency": 265
+  },
+  {
+    "title": "Franklin Pierce",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1804-1869",
+    "frequency": 265
+  },
+  {
+    "title": "Frederick the Great",
+    "type": "Ruler",
+    "creator": "Prussian",
+    "date": "1712-1786",
+    "frequency": 265
+  },
+  {
+    "title": "Mikhail Gorbachev",
+    "type": "Politician",
+    "creator": "Soviet",
+    "date": "1931-",
+    "frequency": 264
+  },
+  {
+    "title": "Noah",
+    "type": "Religious Figure",
+    "creator": "unknown",
+    "date": "unknown",
+    "frequency": 263
+  },
+  {
+    "title": "Camille Saint-Sa�ns",
+    "type": "Composer",
+    "creator": "French",
+    "date": "1835-1921",
+    "frequency": 262
+  },
+  {
+    "title": "James II of England",
+    "type": "Ruler",
+    "creator": "Scottish-born English",
+    "date": "1633-1701",
+    "frequency": 262
+  },
+  {
+    "title": "Sergei Rachmaninoff",
+    "type": "Composer",
+    "creator": "Russian",
+    "date": "1873-1943",
+    "frequency": 262
+  },
+  {
+    "title": "Pompey the Great",
+    "type": "Politician",
+    "creator": "Roman",
+    "date": "106-48 BC",
+    "frequency": 261
+  },
+  {
+    "title": "Horatio Nelson",
+    "type": "Military",
+    "creator": "British",
+    "date": "1758-1805",
+    "frequency": 260
+  },
+  {
+    "title": "Sylvia Plath",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1932-1963",
+    "frequency": 260
+  },
+  {
+    "title": "Edward Hopper",
+    "type": "Painter",
+    "creator": "American",
+    "date": "1882-1967",
+    "frequency": 259
+  },
+  {
+    "title": "Gottfried Leibniz",
+    "type": "Mathematics",
+    "creator": "German",
+    "date": "1646-1716",
+    "frequency": 259
+  },
+  {
+    "title": "Pericles",
+    "type": "Ruler",
+    "creator": "Athenian",
+    "date": "495 BC-429 BC",
+    "frequency": 259
+  },
+  {
+    "title": "Allen Ginsberg",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1926-1997",
+    "frequency": 258
+  },
+  {
+    "title": "Emile Zola",
+    "type": "Novelist",
+    "creator": "French",
+    "date": "1840-1902",
+    "frequency": 258
+  },
+  {
+    "title": "Ezra Pound",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1885-1972",
+    "frequency": "258"
+  },
+  {
+    "title": "Hugo Ch�vez",
+    "type": "Politician",
+    "creator": "Venezuelan",
+    "date": "1954-2013",
+    "frequency": "258"
+  },
+  {
+    "title": "John Marshall",
+    "type": "Jurist",
+    "creator": "American",
+    "date": "1755-1835",
+    "frequency": "257"
+  },
+  {
+    "title": "Nikolai Rimsky-Korsakov",
+    "type": "Composer",
+    "creator": "Russian",
+    "date": "1844-1908",
+    "frequency": "257"
+  },
+  {
+    "title": "Thomas More",
+    "type": "Figure",
+    "creator": "English",
+    "date": "1478-1535",
+    "frequency": "257"
+  },
+  {
+    "title": "Winfield Scott",
+    "type": "Military",
+    "creator": "American",
+    "date": "1786-1866",
+    "frequency": "257"
+  },
+  {
+    "title": "Roald Amundsen",
+    "type": "Explorer",
+    "creator": "Norwegian",
+    "date": "1872-1928",
+    "frequency": "256"
+  },
+  {
+    "title": "William Tecumseh Sherman",
+    "type": "Military",
+    "creator": "American",
+    "date": "1820-1891",
+    "frequency": "256"
+  },
+  {
+    "title": "Agatha Christie",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1890-1976",
+    "frequency": "255"
+  },
+  {
+    "title": "Cardinal Richelieu",
+    "type": "Political Figure",
+    "creator": "French",
+    "date": "1585-1642",
+    "frequency": "255"
+  },
+  {
+    "title": "Harriet Beecher Stowe",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1811-1896",
+    "frequency": "255"
+  },
+  {
+    "title": "Benedict Arnold",
+    "type": "Military",
+    "creator": "American, Chinese-born",
+    "date": "1741-1801",
+    "frequency": "254"
+  },
+  {
+    "title": "I. M. Pei",
+    "type": "Architect",
+    "creator": "American",
+    "date": "1917-2019",
+    "frequency": "254"
+  },
+  {
+    "title": "Vladimir Putin",
+    "type": "Politician",
+    "creator": "Russian",
+    "date": "1952-",
+    "frequency": "254"
+  },
+  {
+    "title": "Alexander II of Russia",
+    "type": "Ruler",
+    "creator": "Russian",
+    "date": "1818-1881",
+    "frequency": "253"
+  },
+  {
+    "title": "Eugene Delacroix",
+    "type": "Painter",
+    "creator": "French",
+    "date": "1798-1863",
+    "frequency": "253"
+  },
+  {
+    "title": "Harold Godwinson",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1022(?)-1066",
+    "frequency": "253"
+  },
+  {
+    "title": "Pierre de Fermat",
+    "type": "Mathematics",
+    "creator": "French",
+    "date": "1601-1665",
+    "frequency": "253"
+  },
+  {
+    "title": "Xerxes I of Persia",
+    "type": "Ruler",
+    "creator": "Persian",
+    "date": "(?-465 BC",
+    "frequency": "253"
+  },
+  {
+    "title": "C. S. Lewis",
+    "type": "Author",
+    "creator": "Irish, Swiss-born",
+    "date": "1898-1963",
+    "frequency": "252"
+  },
+  {
+    "title": "Jean-Jacques Rousseau",
+    "type": "Philosopher",
+    "creator": "French",
+    "date": "1712-1778",
+    "frequency": "252"
+  },
+  {
+    "title": "Grant Wood",
+    "type": "Painter",
+    "creator": "American",
+    "date": "1891-1942",
+    "frequency": "251"
+  },
+  {
+    "title": "Harper Lee",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1926-2016",
+    "frequency": "251"
+  },
+  {
+    "title": "Joan of Arc",
+    "type": "Military",
+    "creator": "French",
+    "date": "1412-1431",
+    "frequency": "251"
+  },
+  {
+    "title": "Robert Schumann",
+    "type": "Composer",
+    "creator": "German",
+    "date": "1810-1856",
+    "frequency": "251"
+  },
+  {
+    "title": "Ferdinand Magellan",
+    "type": "Explorer",
+    "creator": "Portuguese",
+    "date": "1480-1521",
+    "frequency": "250"
+  },
+  {
+    "title": "Max Planck",
+    "type": "Physicist",
+    "creator": "German",
+    "date": "1858-1947",
+    "frequency": "249"
+  },
+  {
+    "title": "Millard Fillmore",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1800-1874",
+    "frequency": "249"
+  },
+  {
+    "title": "Louisa May Alcott",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1832-1888",
+    "frequency": "248"
+  },
+  {
+    "title": "Thomas Hobbes",
+    "type": "Philosopher",
+    "creator": "English",
+    "date": "1588-1678",
+    "frequency": "248"
+  },
+  {
+    "title": "Moli�re",
+    "type": "Dramatist",
+    "creator": "French",
+    "date": "1622-1673",
+    "frequency": "247"
+  },
+  {
+    "title": "Philip II of Macedon",
+    "type": "Ruler",
+    "creator": "Macedonian",
+    "date": "382-336 BC",
+    "frequency": "247"
+  },
+  {
+    "title": "Rene Magritte",
+    "type": "Painter",
+    "creator": "Belgian",
+    "date": "1898-1967",
+    "frequency": "247"
+  },
+  {
+    "title": "Tony Blair",
+    "type": "Politician",
+    "creator": "British",
+    "date": "1953-",
+    "frequency": "247"
+  },
+  {
+    "title": "Ernest Rutherford",
+    "type": "Physicist",
+    "creator": "New Zealander",
+    "date": "1871-1937",
+    "frequency": "246"
+  },
+  {
+    "title": "Antonin Dvor�k",
+    "type": "Composer",
+    "creator": "Czech",
+    "date": "1841-1904",
+    "frequency": "245"
+  },
+  {
+    "title": "Genghis Khan",
+    "type": "Military",
+    "creator": "Mongol",
+    "date": "1162(?)-1227",
+    "frequency": "245"
+  },
+  {
+    "title": "John J. Pershing",
+    "type": "Military",
+    "creator": "American",
+    "date": "1860-1948",
+    "frequency": 244
+  },
+  {
+    "title": "Jorge Luis Borges",
+    "type": "Author",
+    "creator": "Argentine",
+    "date": "1899-1986",
+    "frequency": 244
+  },
+  {
+    "title": "Pancho Villa",
+    "type": "Military",
+    "creator": "Mexican",
+    "date": "1878-1923",
+    "frequency": 244
+  },
+  {
+    "title": "�mile Durkheim",
+    "type": "Sociologist",
+    "creator": "French",
+    "date": "1858-1917",
+    "frequency": 243
+  },
+  {
+    "title": "Hans Christian Andersen",
+    "type": "Author",
+    "creator": "Danish",
+    "date": "1805-1875",
+    "frequency": 243
+  },
+  {
+    "title": "John C. Calhoun",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1782-1850",
+    "frequency": 243
+  },
+  {
+    "title": "Shah Jahan",
+    "type": "Ruler",
+    "creator": "Mughal",
+    "date": "1592-1666",
+    "frequency": 243
+  },
+  {
+    "title": "Edward Elgar",
+    "type": "Composer",
+    "creator": "British",
+    "date": "1857-1934",
+    "frequency": 242
+  },
+  {
+    "title": "Chiang Kai-shek",
+    "type": "Politician",
+    "creator": "Chinese",
+    "date": "1887-1975",
+    "frequency": 241
+  },
+  {
+    "title": "Giuseppe Garibaldi",
+    "type": "Military",
+    "creator": "Italian",
+    "date": "1807-1882",
+    "frequency": 241
+  },
+  {
+    "title": "Salman Rushdie",
+    "type": "Novelist",
+    "creator": "Indian-born British",
+    "date": "1947-",
+    "frequency": 241
+  },
+  {
+    "title": "Anne Boleyn",
+    "type": "Royalty",
+    "creator": "English",
+    "date": "1501(?)-1536",
+    "frequency": 240
+  },
+  {
+    "title": "Niccol� Machiavelli",
+    "type": "Philosopher",
+    "creator": "Italian",
+    "date": "1469-1527",
+    "frequency": 240
+  },
+  {
+    "title": "Augusto Pinochet",
+    "type": "Dictator",
+    "creator": "Chilean",
+    "date": "1915-2006",
+    "frequency": 239
+  },
+  {
+    "title": "Hirohito",
+    "type": "Ruler",
+    "creator": "Japanese",
+    "date": "1901-1989",
+    "frequency": 239
+  },
+  {
+    "title": "John Tyler",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1790-1862",
+    "frequency": 239
+  },
+  {
+    "title": "Leonardo Fibonacci",
+    "type": "Mathematics",
+    "creator": "Italian",
+    "date": "1170(?)-1250",
+    "frequency": 239
+  },
+  {
+    "title": "William James",
+    "type": "Philosopher",
+    "creator": "American",
+    "date": "1842-1910",
+    "frequency": 239
+  },
+  {
+    "title": "Benjamin Disraeli",
+    "type": "Politician",
+    "creator": "British",
+    "date": "1804-1881",
+    "frequency": 238
+  },
+  {
+    "title": "Joseph Heller",
+    "type": "Author",
+    "creator": "American",
+    "date": "1923-1999.",
+    "frequency": 238
+  },
+  {
+    "title": "Angela Merkel",
+    "type": "Politician",
+    "creator": "German",
+    "date": "1954-",
+    "frequency": 237
+  },
+  {
+    "title": "Jawaharlal Nehru",
+    "type": "Politician",
+    "creator": "Indian",
+    "date": "1889-1964",
+    "frequency": 237
+  },
+  {
+    "title": "Ray Bradbury",
+    "type": "Author",
+    "creator": "American",
+    "date": "1920-2012",
+    "frequency": 237
+  },
+  {
+    "title": "James Clerk Maxwell",
+    "type": "Physicist",
+    "creator": "British",
+    "date": "1831-1879",
+    "frequency": 236
+  },
+  {
+    "title": "Maximilian I of Mexico",
+    "type": "Ruler",
+    "creator": "Austrian-born Mexican",
+    "date": "1832-1867",
+    "frequency": 236
+  },
+  {
+    "title": "Catherine of Aragon",
+    "type": "Royalty",
+    "creator": "Spanish",
+    "date": "1485-1536",
+    "frequency": 235
+  },
+  {
+    "title": "Darius the Great",
+    "type": "Ruler",
+    "creator": "Persian",
+    "date": "549-486(?) BC",
+    "frequency": 235
+  },
+  {
+    "title": "Diego Vel�zquez",
+    "type": "Painter",
+    "creator": "Spanish",
+    "date": "1599-1660",
+    "frequency": 235
+  },
+  {
+    "title": "John Maynard Keynes",
+    "type": "Economist",
+    "creator": "British",
+    "date": "1883-1946",
+    "frequency": 235
+  },
+  {
+    "title": "William Golding",
+    "type": "Author",
+    "creator": "British",
+    "date": "1911-1993",
+    "frequency": 235
+  },
+  {
+    "title": "Duke of Wellington",
+    "type": "Military",
+    "creator": "British",
+    "date": "1769-1852",
+    "frequency": 234
+  },
+  {
+    "title": "Indira Gandhi",
+    "type": "Politician",
+    "creator": "Indian",
+    "date": "1917-1984",
+    "frequency": 234
+  },
+  {
+    "title": "Joseph Smith",
+    "type": "Religious",
+    "creator": "American",
+    "date": "1805-1844",
+    "frequency": 234
+  },
+  {
+    "title": "Rutherford B. Hayes",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1822-1893",
+    "frequency": 234
+  },
+  {
+    "title": "Samuel Johnson",
+    "type": "Author",
+    "creator": "British",
+    "date": "1709-1784",
+    "frequency": 233
+  },
+  {
+    "title": "Theodore Dreiser",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1871-1945",
+    "frequency": 233
+  },
+  {
+    "title": "Truman Capote",
+    "type": "Author",
+    "creator": "American",
+    "date": "1924-1984",
+    "frequency": "233"
+  },
+  {
+    "title": "Jan Vermeer",
+    "type": "Painter",
+    "creator": "Dutch",
+    "date": "1632-1675",
+    "frequency": "232"
+  },
+  {
+    "title": "Ramses II",
+    "type": "Ruler",
+    "creator": "Egyptian",
+    "date": "1302(?)-1213 BC",
+    "frequency": "232"
+  },
+  {
+    "title": "Claudius I",
+    "type": "Ruler",
+    "creator": "Roman",
+    "date": "10 BC - 54 AD",
+    "frequency": "231"
+  },
+  {
+    "title": "Elizabeth Barrett Browning",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1806-1861",
+    "frequency": "231"
+  },
+  {
+    "title": "Enrico Fermi",
+    "type": "Physicist",
+    "creator": "Italian",
+    "date": "1901-1954",
+    "frequency": "231"
+  },
+  {
+    "title": "Paul Gauguin",
+    "type": "Painter",
+    "creator": "French",
+    "date": "1848-1903",
+    "frequency": "231"
+  },
+  {
+    "title": "Richard Wright",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1908-1960",
+    "frequency": "231"
+  },
+  {
+    "title": "John Stuart Mill",
+    "type": "Philosopher",
+    "creator": "British",
+    "date": "1806-1873",
+    "frequency": "230"
+  },
+  {
+    "title": "Tutankhamun",
+    "type": "Ruler",
+    "creator": "Egyptian",
+    "date": "(?)-1324 BC",
+    "frequency": "230"
+  },
+  {
+    "title": "William Carlos Williams",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1883-1963",
+    "frequency": "230"
+  },
+  {
+    "title": "Charles Cornwallis",
+    "type": "Military",
+    "creator": "British",
+    "date": "1738-1805",
+    "frequency": "229"
+  },
+  {
+    "title": "Gustav Holst",
+    "type": "Composer",
+    "creator": "British",
+    "date": "1874-1934",
+    "frequency": "229"
+  },
+  {
+    "title": "Stephen Douglas",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1813-1861",
+    "frequency": "229"
+  },
+  {
+    "title": "Earl Warren",
+    "type": "Jurist",
+    "creator": "American",
+    "date": "1891-1974",
+    "frequency": "228"
+  },
+  {
+    "title": "Margaret Mead",
+    "type": "Anthropology",
+    "creator": "American",
+    "date": "1901-1978",
+    "frequency": "228"
+  },
+  {
+    "title": "John Jay",
+    "type": "Jurist",
+    "creator": "American",
+    "date": "1745-1829",
+    "frequency": "227"
+  },
+  {
+    "title": "Franz Boas",
+    "type": "Anthropology",
+    "creator": "German-born American",
+    "date": "1858-1942",
+    "frequency": "226"
+  },
+  {
+    "title": "Hadrian",
+    "type": "Ruler",
+    "creator": "Roman",
+    "date": "76-138",
+    "frequency": "226"
+  },
+  {
+    "title": "Sir Francis Drake",
+    "type": "Explorer",
+    "creator": "English",
+    "date": "1540-1596",
+    "frequency": "225"
+  },
+  {
+    "title": "Wolfgang Pauli",
+    "type": "Physicist",
+    "creator": "Austrian",
+    "date": "1900-1958",
+    "frequency": "225"
+  },
+  {
+    "title": "Alfred Hitchcock",
+    "type": "Director",
+    "creator": "British, German-born",
+    "date": "1899-1980",
+    "frequency": "224"
+  },
+  {
+    "title": "Hermann Hesse",
+    "type": "Novelist",
+    "creator": "Swiss",
+    "date": "1877-1962",
+    "frequency": "224"
+  },
+  {
+    "title": "Muammar Qaddafi",
+    "type": "Dictator",
+    "creator": "Libyan",
+    "date": "1942-2011",
+    "frequency": "224"
+  },
+  {
+    "title": "Robert Burns",
+    "type": "Poet",
+    "creator": "Scottish",
+    "date": "1759-1796",
+    "frequency": "224"
+  },
+  {
+    "title": "Robert Mugabe",
+    "type": "Politician",
+    "creator": "Zimbabwean",
+    "date": "1924-2019",
+    "frequency": "223"
+  },
+  {
+    "title": "St. Luke the Evangelist",
+    "type": "Religious Figure",
+    "creator": "Syrian",
+    "date": "1st century AD",
+    "frequency": "222"
+  },
+  {
+    "title": "William Seward",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1801-1872",
+    "frequency": "222"
+  },
+  {
+    "title": "David Hume",
+    "type": "Philosopher",
+    "creator": "Scottish",
+    "date": "1711-1776",
+    "frequency": "221"
+  },
+  {
+    "title": "Jack Kerouac",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1922-1969",
+    "frequency": "221"
+  },
+  {
+    "title": "St. Peter",
+    "type": "Religious",
+    "creator": "Hebrew",
+    "date": "100s BC-AD 64(7)",
+    "frequency": "221"
+  },
+  {
+    "title": "Ambrose Bierce",
+    "type": "Author",
+    "creator": "American",
+    "date": "1842-1914(?)",
+    "frequency": "220"
+  },
+  {
+    "title": "Michael Jordan",
+    "type": "Basketball Player",
+    "creator": "American",
+    "date": "1963-",
+    "frequency": "220"
+  },
+  {
+    "title": "Mitt Romney",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1947-",
+    "frequency": "220"
+  },
+  {
+    "title": "Pope Julius II",
+    "type": "Religious",
+    "creator": "Italian",
+    "date": "1443-1513",
+    "frequency": "220"
+  },
+  {
+    "title": "Thomas Edison",
+    "type": "Inventor",
+    "creator": "American",
+    "date": "1847-1931",
+    "frequency": "220"
+  },
+  {
+    "title": "W. E. B. Du Bois",
+    "type": "Activist",
+    "creator": "American",
+    "date": "1868-1963",
+    "frequency": 219
+  },
+  {
+    "title": "Fulgencio Batista",
+    "type": "Dictator",
+    "creator": "Cuban",
+    "date": "1901-1973",
+    "frequency": 218
+  },
+  {
+    "title": "G. W. F. Hegel",
+    "type": "Philosopher",
+    "creator": "German",
+    "date": "1770-1831",
+    "frequency": 218
+  },
+  {
+    "title": "Jackson Pollock",
+    "type": "Painter",
+    "creator": "American",
+    "date": "1912-1956",
+    "frequency": 218
+  },
+  {
+    "title": "Christopher Wren",
+    "type": "Architect",
+    "creator": "English",
+    "date": "1632-1723",
+    "frequency": 217
+  },
+  {
+    "title": "James Whistler",
+    "type": "Painter",
+    "creator": "American-born British",
+    "date": "1834-1903",
+    "frequency": 217
+  },
+  {
+    "title": "Thomas E. Dewey",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1902-1971",
+    "frequency": 216
+  },
+  {
+    "title": "Adam Smith",
+    "type": "Economist",
+    "creator": "Scottish",
+    "date": "1723-1790",
+    "frequency": 215
+  },
+  {
+    "title": "D. H. Lawrence",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1885-1930",
+    "frequency": 215
+  },
+  {
+    "title": "Emily Bront�",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1818-1848",
+    "frequency": 215
+  },
+  {
+    "title": "John Kerry",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1943-",
+    "frequency": 215
+  },
+  {
+    "title": "Leon Trotsky",
+    "type": "Military",
+    "creator": "Soviet",
+    "date": "1879-1940",
+    "frequency": 215
+  },
+  {
+    "title": "Mary I of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1516-1558",
+    "frequency": 215
+  },
+  {
+    "title": "Nebuchadnezzar II of Babylon",
+    "type": "Ruler",
+    "creator": "Babylonian",
+    "date": "630-562 BC",
+    "frequency": 215
+  },
+  {
+    "title": "Zora Neale Hurston",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1891-1960",
+    "frequency": 215
+  },
+  {
+    "title": "Maximilien Robespierre",
+    "type": "Figure",
+    "creator": "French",
+    "date": "1758-1794",
+    "frequency": 214
+  },
+  {
+    "title": "Pierre Trudeau",
+    "type": "Politician",
+    "creator": "French-Canadian",
+    "date": "1919-2000",
+    "frequency": 214
+  },
+  {
+    "title": "Saladin",
+    "type": "Military",
+    "creator": "Kurdish",
+    "date": "1137(7)-1193",
+    "frequency": 214
+  },
+  {
+    "title": "Vasco da Gama",
+    "type": "Explorer",
+    "creator": "Portuguese",
+    "date": "1469-1524",
+    "frequency": 214
+  },
+  {
+    "title": "Andrew Marvell",
+    "type": "Poet",
+    "creator": "English",
+    "date": "1621-1678",
+    "frequency": 213
+  },
+  {
+    "title": "George McClellan",
+    "type": "Military",
+    "creator": "American",
+    "date": "1826-1885",
+    "frequency": 213
+  },
+  {
+    "title": "Marco Polo",
+    "type": "Explorer",
+    "creator": "Italian-Polish-born",
+    "date": "1254-1324",
+    "frequency": 213
+  },
+  {
+    "title": "Marie Curie",
+    "type": "Chemist",
+    "creator": "French",
+    "date": "1867-1934",
+    "frequency": 213
+  },
+  {
+    "title": "Wilhelm II of Germany",
+    "type": "Ruler",
+    "creator": "German",
+    "date": "1859-1941",
+    "frequency": 213
+  },
+  {
+    "title": "David Livingstone",
+    "type": "Explorer",
+    "creator": "Scottish",
+    "date": "1813-1873",
+    "frequency": 212
+  },
+  {
+    "title": "Henry IV of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1367-1413",
+    "frequency": 212
+  },
+  {
+    "title": "Philip II of Spain",
+    "type": "Ruler",
+    "creator": "Spanish",
+    "date": "1527-1598",
+    "frequency": 212
+  },
+  {
+    "title": "Blaise Pascal",
+    "type": "Philosopher",
+    "creator": "French",
+    "date": "1623-1662",
+    "frequency": 211
+  },
+  {
+    "title": "Dmitri Shostakovich",
+    "type": "Composer",
+    "creator": "Soviet",
+    "date": "1906-1975",
+    "frequency": 211
+  },
+  {
+    "title": "Ralph Ellison",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1913-1994",
+    "frequency": 211
+  },
+  {
+    "title": "Cyrus the Great",
+    "type": "Ruler",
+    "creator": "Persian",
+    "date": "590(?)-529 BC",
+    "frequency": 210
+  },
+  {
+    "title": "Giovanni Boccaccio",
+    "type": "Author",
+    "creator": "Italian",
+    "date": "1313-1375",
+    "frequency": 210
+  },
+  {
+    "title": "Maria Theresa",
+    "type": "Ruler",
+    "creator": "Austrian",
+    "date": "1717-1780",
+    "frequency": 210
+  },
+  {
+    "title": "Matthew Arnold",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1822-1888",
+    "frequency": 210
+  },
+  {
+    "title": "Pablo Neruda",
+    "type": "Poet",
+    "creator": "Chilean",
+    "date": "1904-1973",
+    "frequency": 210
+  },
+  {
+    "title": "St. Thomas � Becket",
+    "type": "Religious",
+    "creator": "English",
+    "date": "1118-1170",
+    "frequency": 210
+  },
+  {
+    "title": "Alan Paton",
+    "type": "Novelist",
+    "creator": "South African",
+    "date": "1903-1988",
+    "frequency": 209
+  },
+  {
+    "title": "Joe McCarthy",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1908-1957",
+    "frequency": 209
+  },
+  {
+    "title": "Margaret Atwood",
+    "type": "Novelist",
+    "creator": "Canadian",
+    "date": "1939-",
+    "frequency": 208
+  },
+  {
+    "title": "Frank Gehry",
+    "type": "Architect",
+    "creator": "Canadian-born American",
+    "date": "1929-",
+    "frequency": 207
+  },
+  {
+    "title": "Max Weber",
+    "type": "Sociologist",
+    "creator": "German",
+    "date": "1864-1920",
+    "frequency": 207
+  },
+  {
+    "title": "Ben Jonson",
+    "type": "Dramatist",
+    "creator": "English",
+    "date": "1572-1637",
+    "frequency": 206
+  },
+  {
+    "title": "Edward Albee",
+    "type": "Dramatist",
+    "creator": "American",
+    "date": "1928-2016",
+    "frequency": 206
+  },
+  {
+    "title": "Edward VI of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1537-1553",
+    "frequency": 206
+  },
+  {
+    "title": "Frederick Douglass",
+    "type": "Activist",
+    "creator": "American",
+    "date": "1818-1895",
+    "frequency": 206
+  },
+  {
+    "title": "Haile Selassie",
+    "type": "Politician",
+    "creator": "Ethiopian",
+    "date": "1892-1975",
+    "frequency": 206
+  },
+  {
+    "title": "Neville Chamberlain",
+    "type": "Politician",
+    "creator": "British",
+    "date": "1869-1940",
+    "frequency": 206
+  },
+  {
+    "title": "Strom Thurmond",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1902-2003",
+    "frequency": 206
+  },
+  {
+    "title": "Tiger Woods",
+    "type": "Golfer",
+    "creator": "American",
+    "date": "1975-",
+    "frequency": 206
+  },
+  {
+    "title": "William S. Gilbert",
+    "type": "Composer",
+    "creator": "British",
+    "date": "1836-1911",
+    "frequency": 206
+  },
+  {
+    "title": "Akhenaton",
+    "type": "Ruler",
+    "creator": "Egyptian",
+    "date": "14th century BC",
+    "frequency": 205
+  },
+  {
+    "title": "John C. Fr�mont",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1813-1890",
+    "frequency": 205
+  },
+  {
+    "title": "G�nter Grass",
+    "type": "Novelist",
+    "creator": "German",
+    "date": "1927-2015",
+    "frequency": 204
+  },
+  {
+    "title": "John Updike",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1932-2009",
+    "frequency": 204
+  },
+  {
+    "title": "Philippe Petain",
+    "type": "Military",
+    "creator": "French",
+    "date": "1856-1951",
+    "frequency": 204
+  },
+  {
+    "title": "Ruth Benedict",
+    "type": "Anthropology",
+    "creator": "American",
+    "date": "1887-1948",
+    "frequency": 204
+  },
+  {
+    "title": "Alan Turing",
+    "type": "Computer Scientist",
+    "creator": "British",
+    "date": "1912-1954",
+    "frequency": 203
+  },
+  {
+    "title": "Dalai Lama",
+    "type": "Religious",
+    "creator": "Tibetan",
+    "date": "1935-",
+    "frequency": 203
+  },
+  {
+    "title": "Frederick Barbarossa",
+    "type": "Ruler",
+    "creator": "German",
+    "date": "1122-1190",
+    "frequency": 203
+  },
+  {
+    "title": "James G. Blaine",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1830-1893",
+    "frequency": 203
+  },
+  {
+    "title": "Arthur Sullivan",
+    "type": "Composer",
+    "creator": "British",
+    "date": "1842-1900",
+    "frequency": 202
+  },
+  {
+    "title": "Juan Per�n",
+    "type": "Politician",
+    "creator": "Argentine",
+    "date": "1895-1974",
+    "frequency": 202
+  },
+  {
+    "title": "Stephen King",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1947-",
+    "frequency": 202
+  },
+  {
+    "title": "Bertrand Russell",
+    "type": "Philosopher",
+    "creator": "British",
+    "date": "1872-1970",
+    "frequency": 201
+  },
+  {
+    "title": "Robert F. Kennedy",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1924-1968",
+    "frequency": 201
+  },
+  {
+    "title": "S�ren Kierkegaard",
+    "type": "Philosopher",
+    "creator": "Danish",
+    "date": "1813-1855",
+    "frequency": 200
+  },
+  {
+    "title": "Friedrich Engels",
+    "type": "Philosopher",
+    "creator": "German",
+    "date": "1820-1895",
+    "frequency": 199
+  },
+  {
+    "title": "Joe Biden",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1942-",
+    "frequency": 199
+  },
+  {
+    "title": "Johann Strauss II",
+    "type": "Composer",
+    "creator": "Austrian",
+    "date": "1825-1899",
+    "frequency": 198
+  },
+  {
+    "title": "Aleksandr Solzhenitsyn",
+    "type": "Novelist",
+    "creator": "Russian",
+    "date": "1918-2008",
+    "frequency": 197
+  },
+  {
+    "title": "Francisco Franco",
+    "type": "Dictator",
+    "creator": "Spanish",
+    "date": "1892-1975",
+    "frequency": 197
+  },
+  {
+    "title": "Crassus",
+    "type": "Military",
+    "creator": "Roman",
+    "date": "115(?)-53 BC",
+    "frequency": 196
+  },
+  {
+    "title": "Edmund Spenser",
+    "type": "Poet",
+    "creator": "English",
+    "date": "1552(?)-1599",
+    "frequency": 196
+  },
+  {
+    "title": "Marie Antoinette",
+    "type": "Royalty",
+    "creator": "Austrian-born French",
+    "date": "1755-1793",
+    "frequency": 196
+  },
+  {
+    "title": "Gutzon Borglum",
+    "type": "Sculptor",
+    "creator": "American",
+    "date": "1867-1941",
+    "frequency": 195
+  },
+  {
+    "title": "Werner Heisenberg",
+    "type": "Physicist",
+    "creator": "German",
+    "date": "1901-1976",
+    "frequency": 195
+  },
+  {
+    "title": "Wilfred Owen",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1893-1918",
+    "frequency": 195
+  },
+  {
+    "title": "Alexander Calder",
+    "type": "Artist",
+    "creator": "American",
+    "date": "1898-1976",
+    "frequency": 194
+  },
+  {
+    "title": "Carl Jung",
+    "type": "Psychologist",
+    "creator": "Swiss",
+    "date": "1875-1961",
+    "frequency": 194
+  },
+  {
+    "title": "J. J. Thomson",
+    "type": "Physicist",
+    "creator": "British",
+    "date": "1856-1940",
+    "frequency": 194
+  },
+  {
+    "title": "Thomas Pynchon",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1937-",
+    "frequency": 194
+  },
+  {
+    "title": "William Gladstone",
+    "type": "Politician",
+    "creator": "British",
+    "date": "1809-1898",
+    "frequency": 194
+  },
+  {
+    "title": "Alexander I of Russia",
+    "type": "Ruler",
+    "creator": "Russian",
+    "date": "1777-1825",
+    "frequency": 193
+  },
+  {
+    "title": "Charles Lindbergh",
+    "type": "Explorer",
+    "creator": "American",
+    "date": "1902-1974",
+    "frequency": 193
+  },
+  {
+    "title": "Edvard Grieg",
+    "type": "Composer",
+    "creator": "Norwegian",
+    "date": "1843-1907",
+    "frequency": 193
+  },
+  {
+    "title": "Henry Hudson",
+    "type": "Explorer",
+    "creator": "English",
+    "date": "1570(?)-1611",
+    "frequency": 193
+  },
+  {
+    "title": "Walter Mondale",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1928-2021",
+    "frequency": 193
+  },
+  {
+    "title": "Richard Feynman",
+    "type": "Physicist",
+    "creator": "American",
+    "date": "1918-1988",
+    "frequency": 192
+  },
+  {
+    "title": "Elizabeth Cady Stanton",
+    "type": "Activist",
+    "creator": "American",
+    "date": "1815-1902",
+    "frequency": 191
+  },
+  {
+    "title": "Antoine Lavoisier",
+    "type": "Chemist",
+    "creator": "French",
+    "date": "1743-1794",
+    "frequency": 190
+  },
+  {
+    "title": "Anwar al-Sadat",
+    "type": "Politician",
+    "creator": "Egyptian",
+    "date": "1918-1981",
+    "frequency": 190
+  },
+  {
+    "title": "B�la Bart�k",
+    "type": "Composer",
+    "creator": "Hungarian",
+    "date": "1881-1945",
+    "frequency": 190
+  },
+  {
+    "title": "Horace",
+    "type": "Poet",
+    "creator": "Roman",
+    "date": "65-8 BC",
+    "frequency": 190
+  },
+  {
+    "title": "Huey Long",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1893-1935",
+    "frequency": 190
+  },
+  {
+    "title": "Atahualpa",
+    "type": "Ruler",
+    "creator": "Incan",
+    "date": "1502(?)-1533",
+    "frequency": 189
+  },
+  {
+    "title": "Benjamin Harrison",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1833-1901",
+    "frequency": 189
+  },
+  {
+    "title": "Jan van Eyck",
+    "type": "Painter",
+    "creator": "Flemish",
+    "date": "1385(?)-1441",
+    "frequency": 189
+  },
+  {
+    "title": "Osama bin Laden",
+    "type": "Historical Figure",
+    "creator": "Saudi",
+    "date": "1957-2011",
+    "frequency": 189
+  },
+  {
+    "title": "William Makepeace Thackeray",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1811-1863",
+    "frequency": 189
+  },
+  {
+    "title": "Booker T. Washington",
+    "type": "Activist",
+    "creator": "American",
+    "date": "1856-1915",
+    "frequency": 188
+  },
+  {
+    "title": "Salvador Allende",
+    "type": "Politician",
+    "creator": "Chilean",
+    "date": "1908-1973",
+    "frequency": 188
+  },
+  {
+    "title": "Thomas Gray",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1716-1771",
+    "frequency": 188
+  },
+  {
+    "title": "Alfred Dreyfus",
+    "type": "Political Figure",
+    "creator": "French",
+    "date": "1859-1935",
+    "frequency": 187
+  },
+  {
+    "title": "Caligula",
+    "type": "Ruler",
+    "creator": "Roman",
+    "date": "12-41 AD",
+    "frequency": 187
+  },
+  {
+    "title": "Milton Friedman",
+    "type": "Economist",
+    "creator": "American",
+    "date": "1912-2006",
+    "frequency": 187
+  },
+  {
+    "title": "Paul Dirac",
+    "type": "Physicist",
+    "creator": "British",
+    "date": "1902-1984",
+    "frequency": 187
+  },
+  {
+    "title": "Stephen Hawking",
+    "type": "Physicist",
+    "creator": "British",
+    "date": "1942-2018",
+    "frequency": 187
+  },
+  {
+    "title": "Bram Stoker",
+    "type": "Author",
+    "creator": "Irish",
+    "date": "1847-1912",
+    "frequency": 186
+  },
+  {
+    "title": "Petrarch",
+    "type": "Poet",
+    "creator": "Italian",
+    "date": "1304-1374",
+    "frequency": 186
+  },
+  {
+    "title": "Robert Penn Warren",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1905-1989",
+    "frequency": 186
+  },
+  {
+    "title": "Erich Maria Remarque",
+    "type": "Novelist",
+    "creator": "German",
+    "date": "1898-1970",
+    "frequency": 185
+  },
+  {
+    "title": "George Custer",
+    "type": "Military",
+    "creator": "American-born British",
+    "date": "1839-1876",
+    "frequency": 185
+  },
+  {
+    "title": "Thomas Paine",
+    "type": "Author",
+    "creator": "American",
+    "date": "1737-1809",
+    "frequency": 185
+  },
+  {
+    "title": "Al Capone",
+    "type": "Criminal",
+    "creator": "American",
+    "date": "1899-1947",
+    "frequency": 184
+  },
+  {
+    "title": "Dmitri Mendeleev",
+    "type": "Chemist",
+    "creator": "Russian",
+    "date": "1834-1907",
+    "frequency": 184
+  },
+  {
+    "title": "Philip Glass",
+    "type": "Composer",
+    "creator": "American",
+    "date": "1937-",
+    "frequency": 184
+  },
+  {
+    "title": "Wallace Stevens",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1879-1955",
+    "frequency": 184
+  },
+  {
+    "title": "Ayn Rand",
+    "type": "Novelist",
+    "creator": "Russian-born American",
+    "date": "1905-1982",
+    "frequency": 183
+  },
+  {
+    "title": "Georges Seurat",
+    "type": "Painter",
+    "creator": "French",
+    "date": "1859-1891",
+    "frequency": 183
+  },
+  {
+    "title": "John Dryden",
+    "type": "Poet",
+    "creator": "English",
+    "date": "1631-1700",
+    "frequency": 183
+  },
+  {
+    "title": "Lorraine Hansberry",
+    "type": "Dramatist",
+    "creator": "American",
+    "date": "1930-1965",
+    "frequency": 183
+  },
+  {
+    "title": "Porfirio D�az",
+    "type": "Politician",
+    "creator": "Mexican",
+    "date": "1830-1915",
+    "frequency": 183
+  },
+  {
+    "title": "Roger B. Taney",
+    "type": "Jurist",
+    "creator": "American",
+    "date": "1777-1864",
+    "frequency": 183
+  },
+  {
+    "title": "Aaron",
+    "type": "Religious",
+    "creator": "Israelite",
+    "date": "unknown",
+    "frequency": 182
+  },
+  {
+    "title": "Cicero",
+    "type": "Author",
+    "creator": "Roman",
+    "date": "106-43 BC",
+    "frequency": 182
+  },
+  {
+    "title": "Dick Cheney",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1941-",
+    "frequency": 182
+  },
+  {
+    "title": "Robert Millikan",
+    "type": "Physicist",
+    "creator": "American",
+    "date": "1868-1953",
+    "frequency": 182
+  },
+  {
+    "title": "Susan B. Anthony",
+    "type": "Activist",
+    "creator": "American",
+    "date": "1820-1906",
+    "frequency": 182
+  },
+  {
+    "title": "Andrew Lloyd Webber",
+    "type": "Composer",
+    "creator": "British",
+    "date": "1948-",
+    "frequency": 181
+  },
+  {
+    "title": "B. F. Skinner",
+    "type": "Psychologist",
+    "creator": "American",
+    "date": "1904-1990",
+    "frequency": 181
+  },
+  {
+    "title": "Bertolt Brecht",
+    "type": "Dramatist",
+    "creator": "German",
+    "date": "1898-1956",
+    "frequency": 181
+  },
+  {
+    "title": "Edgar Degas",
+    "type": "Artist",
+    "creator": "French",
+    "date": "1834-1917",
+    "frequency": 181
+  },
+  {
+    "title": "Eugene V. Debs",
+    "type": "Labor Leader",
+    "creator": "American",
+    "date": "1855-1926",
+    "frequency": 181
+  },
+  {
+    "title": "Henry Morton Stanley",
+    "type": "Explorer",
+    "creator": "British",
+    "date": "1841-1904",
+    "frequency": 181
+  },
+  {
+    "title": "Attila the Hun",
+    "type": "Military",
+    "creator": "Hun",
+    "date": "405-453",
+    "frequency": 180
+  },
+  {
+    "title": "Benito Juarez",
+    "type": "Politician",
+    "creator": "Mexican",
+    "date": "1806-1872",
+    "frequency": 180
+  },
+  {
+    "title": "David Lloyd George",
+    "type": "Politician",
+    "creator": "British",
+    "date": "1863-1945",
+    "frequency": 180
+  },
+  {
+    "title": "Dylan Thomas",
+    "type": "Poet",
+    "creator": "Welsh",
+    "date": "1914-1953",
+    "frequency": 180
+  },
+  {
+    "title": "Henry Fielding",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1707-1754",
+    "frequency": 180
+  },
+  {
+    "title": "Malcolm X",
+    "type": "Activist",
+    "creator": "American",
+    "date": "1925-1965",
+    "frequency": 180
+  },
+  {
+    "title": "Tiberius",
+    "type": "Ruler",
+    "creator": "Roman",
+    "date": "42 BC - 37 AD",
+    "frequency": 180
+  },
+  {
+    "title": "Chester Arthur",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1829-1886",
+    "frequency": 179
+  },
+  {
+    "title": "Ivan Turgenev",
+    "type": "Novelist",
+    "creator": "Russian",
+    "date": "1818-1883",
+    "frequency": 179
+  },
+  {
+    "title": "James Baldwin",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1924-1987",
+    "frequency": 179
+  },
+  {
+    "title": "Niccol� Paganini",
+    "type": "Musician",
+    "creator": "Italian",
+    "date": "1782-1840",
+    "frequency": 178
+  },
+  {
+    "title": "Ralph Vaughan Williams",
+    "type": "Composer",
+    "creator": "British",
+    "date": "1872-1958",
+    "frequency": 178
+  },
+  {
+    "title": "Saul Bellow",
+    "type": "Novelist",
+    "creator": "Canadian-born American",
+    "date": "1915-2005",
+    "frequency": 178
+  },
+  {
+    "title": "Thucydides",
+    "type": "Historian",
+    "creator": "Greek",
+    "date": "460(?)-400(?) BC",
+    "frequency": 178
+  },
+  {
+    "title": "E. B. White",
+    "type": "Author",
+    "creator": "American",
+    "date": "1899-1985",
+    "frequency": 177
+  },
+  {
+    "title": "E. E. Cummings",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1894-1962",
+    "frequency": 177
+  },
+  {
+    "title": "Hesiod",
+    "type": "Poet",
+    "creator": "Greek",
+    "date": "8th century BC",
+    "frequency": 177
+  },
+  {
+    "title": "Phidias",
+    "type": "Sculptor",
+    "creator": "Greek",
+    "date": "490(?)-430(?)",
+    "frequency": 177
+  },
+  {
+    "title": "Albrecht D�rer",
+    "type": "Artist",
+    "creator": "German",
+    "date": "1471-1528",
+    "frequency": 176
+  },
+  {
+    "title": "Edwin Arlington Robinson",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1869-1935",
+    "frequency": 176
+  },
+  {
+    "title": "Henri Matisse",
+    "type": "Painter",
+    "creator": "French",
+    "date": "1869-1954",
+    "frequency": 176
+  },
+  {
+    "title": "Justinian the Great",
+    "type": "Ruler",
+    "creator": "Byzantine",
+    "date": "483-565",
+    "frequency": 176
+  },
+  {
+    "title": "Arnold Sch�nberg",
+    "type": "Composer",
+    "creator": "Austrian-born American",
+    "date": "1874-1951",
+    "frequency": 175
+  },
+  {
+    "title": "Edward III of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1312-1377",
+    "frequency": 175
+  },
+  {
+    "title": "Gamal Abdel Nasser",
+    "type": "Politician",
+    "creator": "Egyptian",
+    "date": "1918-1970",
+    "frequency": 175
+  },
+  {
+    "title": "Honore de Balzac",
+    "type": "Novelist",
+    "creator": "French",
+    "date": "1799-1850",
+    "frequency": 175
+  },
+  {
+    "title": "Samuel Barber",
+    "type": "Composer",
+    "creator": "American",
+    "date": "1910-1981",
+    "frequency": 175
+  },
+  {
+    "title": "Thomas Young",
+    "type": "Physicist",
+    "creator": "British",
+    "date": "1773-1829",
+    "frequency": 175
+  },
+  {
+    "title": "Lee Harvey Oswald",
+    "type": "Assassin",
+    "creator": "American",
+    "date": "1939-1963",
+    "frequency": 174
+  },
+  {
+    "title": "Paul Revere",
+    "type": "Historical Figure",
+    "creator": "American",
+    "date": "1734-1818",
+    "frequency": 174
+  },
+  {
+    "title": "Ptolemy",
+    "type": "Astronomer",
+    "creator": "Hellenistic Egyptian",
+    "date": "90(?)-168(?)",
+    "frequency": 174
+  },
+  {
+    "title": "Ethan Allen",
+    "type": "Military",
+    "creator": "American",
+    "date": "1738-1789",
+    "frequency": 173
+  },
+  {
+    "title": "Georgia O'Keeffe",
+    "type": "Painter",
+    "creator": "American",
+    "date": "1887-1986",
+    "frequency": 173
+  },
+  {
+    "title": "Judas Iscariot",
+    "type": "Religious Figure",
+    "creator": "Judean",
+    "date": "?-33 AD",
+    "frequency": 173
+  },
+  {
+    "title": "Leonid Brezhnev",
+    "type": "Politician",
+    "creator": "Soviet",
+    "date": "1906-1982",
+    "frequency": 173
+  },
+  {
+    "title": "Marcel Proust",
+    "type": "Novelist",
+    "creator": "French",
+    "date": "1871-1922",
+    "frequency": 173
+  },
+  {
+    "title": "Thomas Aquinas",
+    "type": "Philosopher",
+    "creator": "Italian",
+    "date": "1225(?)-1274",
+    "frequency": 173
+  },
+  {
+    "title": "Brigham Young",
+    "type": "Religious",
+    "creator": "American",
+    "date": "1801-1877",
+    "frequency": 172
+  },
+  {
+    "title": "Charles Guiteau",
+    "type": "Assassin",
+    "creator": "American",
+    "date": "1841-1882",
+    "frequency": 172
+  },
+  {
+    "title": "Confucius",
+    "type": "Philosopher",
+    "creator": "Chinese",
+    "date": "551-479 BC",
+    "frequency": 172
+  },
+  {
+    "title": "Edwin Hubble",
+    "type": "Astronomer",
+    "creator": "American",
+    "date": "1889-1953",
+    "frequency": 172
+  },
+  {
+    "title": "Louis de Broglie",
+    "type": "Physicist",
+    "creator": "French",
+    "date": "1892-1987",
+    "frequency": 172
+  },
+  {
+    "title": "Oliver Wendell Holmes",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1809-1894",
+    "frequency": 172
+  },
+  {
+    "title": "Trajan",
+    "type": "Ruler",
+    "creator": "Roman",
+    "date": "53-117",
+    "frequency": 172
+  },
+  {
+    "title": "Umberto Eco",
+    "type": "Novelist",
+    "creator": "Italian",
+    "date": "1932-2016",
+    "frequency": 172
+  },
+  {
+    "title": "Arnold Schwarzenegger",
+    "type": "Politician",
+    "creator": "Austrian-born American",
+    "date": "1947-",
+    "frequency": 171
+  },
+  {
+    "title": "Babur",
+    "type": "Ruler",
+    "creator": "Indian",
+    "date": "1483-1530",
+    "frequency": 171
+  },
+  {
+    "title": "Bernhard Riemann",
+    "type": "Mathematics",
+    "creator": "German",
+    "date": "1826-1866",
+    "frequency": 171
+  },
+  {
+    "title": "Constantin Brancusi",
+    "type": "Sculptor",
+    "creator": "Romanian",
+    "date": "1876-1957",
+    "frequency": 171
+  },
+  {
+    "title": "Henry Ford",
+    "type": "Inventor",
+    "creator": "American",
+    "date": "1863-1947",
+    "frequency": 171
+  },
+  {
+    "title": "Henry V of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1387-1422",
+    "frequency": 171
+  },
+  {
+    "title": "Louis XIII of France",
+    "type": "Ruler",
+    "creator": "French",
+    "date": "1601-1643",
+    "frequency": 171
+  },
+  {
+    "title": "Silvio Berlusconi",
+    "type": "Politician",
+    "creator": "Italian",
+    "date": "1936-",
+    "frequency": 171
+  },
+  {
+    "title": "David Cameron",
+    "type": "Politician",
+    "creator": "British",
+    "date": "1966-",
+    "frequency": 170
+  },
+  {
+    "title": "J. M. W. Turner",
+    "type": "Painter",
+    "creator": "British",
+    "date": "1775-1851",
+    "frequency": 170
+  },
+  {
+    "title": "John Calvin",
+    "type": "Religious",
+    "creator": "French",
+    "date": "1509-1564",
+    "frequency": 170
+  },
+  {
+    "title": "John Coolidge Adams",
+    "type": "Composer",
+    "creator": "American",
+    "date": "1947-",
+    "frequency": 170
+  },
+  {
+    "title": "Roald Dahl",
+    "type": "Author",
+    "creator": "British",
+    "date": "1916-1990",
+    "frequency": 170
+  },
+  {
+    "title": "Rosa Parks",
+    "type": "Activist",
+    "creator": "American",
+    "date": "1913-2005",
+    "frequency": 170
+  },
+  {
+    "title": "Tecumseh",
+    "type": "Military",
+    "creator": "Shawnee",
+    "date": "1768(?)-1813",
+    "frequency": 170
+  },
+  {
+    "title": "Auguste Renoir",
+    "type": "Painter",
+    "creator": "French",
+    "date": "1841-1919",
+    "frequency": 169
+  },
+  {
+    "title": "Emperor Meiji",
+    "type": "Ruler",
+    "creator": "Japanese",
+    "date": "1852-1912",
+    "frequency": 169
+  },
+  {
+    "title": "Robert Hooke",
+    "type": "Physicist",
+    "creator": "English",
+    "date": "1635-1703",
+    "frequency": 169
+  },
+  {
+    "title": "Ted Kennedy",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1932-2009",
+    "frequency": 169
+  },
+  {
+    "title": "Tom Stoppard",
+    "type": "Dramatist",
+    "creator": "British",
+    "date": "1937-",
+    "frequency": 169
+  },
+  {
+    "title": "Walter Raleigh",
+    "type": "Explorer",
+    "creator": "English",
+    "date": "1552(?)-1618",
+    "frequency": 169
+  },
+  {
+    "title": "Charles Baudelaire",
+    "type": "Poet",
+    "creator": "French",
+    "date": "1821-1867",
+    "frequency": 168
+  },
+  {
+    "title": "Che Guevara",
+    "type": "Military",
+    "creator": "Argentine",
+    "date": "1928-1967",
+    "frequency": 168
+  },
+  {
+    "title": "Jean Sibelius",
+    "type": "Composer",
+    "creator": "Finnish",
+    "date": "1865-1957",
+    "frequency": 168
+  },
+  {
+    "title": "John Bunyan",
+    "type": "Novelist",
+    "creator": "English",
+    "date": "1628-1688",
+    "frequency": 168
+  },
+  {
+    "title": "Stephen Harper",
+    "type": "Politician",
+    "creator": "Canadian",
+    "date": "1959-",
+    "frequency": 168
+  },
+  {
+    "title": "El Greco",
+    "type": "Painter",
+    "creator": "Spanish",
+    "date": "1541-1614",
+    "frequency": 167
+  },
+  {
+    "title": "Gertrude Stein",
+    "type": "Author",
+    "creator": "American",
+    "date": "1874-1946",
+    "frequency": 167
+  },
+  {
+    "title": "Maya Angelou",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1928-2014",
+    "frequency": 167
+  },
+  {
+    "title": "William III of Orange",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1650-1702",
+    "frequency": 167
+  },
+  {
+    "title": "Edward I of England",
+    "type": "Ruler",
+    "creator": "English",
+    "date": "1239-1307",
+    "frequency": 166
+  },
+  {
+    "title": "Naguib Mahfouz",
+    "type": "Novelist",
+    "creator": "Egyptian",
+    "date": "1911-2006",
+    "frequency": 166
+  },
+  {
+    "title": "William Cullen Bryant",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1794-1878",
+    "frequency": 166
+  },
+  {
+    "title": "Benjamin Netanyahu",
+    "type": "Politician",
+    "creator": "Israeli",
+    "date": "1949-",
+    "frequency": 165
+  },
+  {
+    "title": "Juan Ponce de Leon",
+    "type": "Explorer",
+    "creator": "Spanish",
+    "date": "1460(?)-1521",
+    "frequency": 165
+  },
+  {
+    "title": "Orson Welles",
+    "type": "Director",
+    "creator": "American",
+    "date": "1915-1985",
+    "frequency": 165
+  },
+  {
+    "title": "Victor Emmanuel II",
+    "type": "Ruler",
+    "creator": "Italian",
+    "date": "1820-1878",
+    "frequency": 165
+  },
+  {
+    "title": "W. H. Auden",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1907-1973",
+    "frequency": 165
+  },
+  {
+    "title": "Amedeo Avogadro",
+    "type": "Chemist",
+    "creator": "Italian",
+    "date": "1776-1856",
+    "frequency": 164
+  },
+  {
+    "title": "Ansel Adams",
+    "type": "Photographer",
+    "creator": "American",
+    "date": "1902-1984",
+    "frequency": 164
+  },
+  {
+    "title": "Boris Pasternak",
+    "type": "Novelist",
+    "creator": "Russian",
+    "date": "1890-1960",
+    "frequency": 164
+  },
+  {
+    "title": "Edvard Munch",
+    "type": "Painter",
+    "creator": "Norwegian",
+    "date": "1863-1944",
+    "frequency": 164
+  },
+  {
+    "title": "Hosni Mubarak",
+    "type": "Politician",
+    "creator": "Egyptian",
+    "date": "1928-2020",
+    "frequency": 164
+  },
+  {
+    "title": "Howard Carter",
+    "type": "Archaeologist",
+    "creator": "British",
+    "date": "1873-1939",
+    "frequency": 164
+  },
+  {
+    "title": "Idi Amin",
+    "type": "Dictator",
+    "creator": "Ugandan",
+    "date": "1924(?)-2003",
+    "frequency": 164
+  },
+  {
+    "title": "Nicolas Sarkozy",
+    "type": "Politician",
+    "creator": "French",
+    "date": "1955-",
+    "frequency": 164
+  },
+  {
+    "title": "Ayatollah Khomeini",
+    "type": "Religious",
+    "creator": "Iranian",
+    "date": "1902-1989",
+    "frequency": 163
+  },
+  {
+    "title": "Dr. Seuss",
+    "type": "Author",
+    "creator": "American",
+    "date": "1904-1991",
+    "frequency": 163
+  },
+  {
+    "title": "George S. Patton",
+    "type": "Military",
+    "creator": "American",
+    "date": "1885-1945",
+    "frequency": 163
+  },
+  {
+    "title": "Pope Leo X",
+    "type": "Religious",
+    "creator": "Italian",
+    "date": "1475-1521",
+    "frequency": 163
+  },
+  {
+    "title": "Babe Ruth",
+    "type": "Baseball Player",
+    "creator": "American",
+    "date": "1895-1948",
+    "frequency": 162
+  },
+  {
+    "title": "Diego Rivera",
+    "type": "Painter",
+    "creator": "Mexican",
+    "date": "1886-1957",
+    "frequency": 162
+  },
+  {
+    "title": "Paul von Hindenburg",
+    "type": "Politician",
+    "creator": "German",
+    "date": "1847-1934",
+    "frequency": 162
+  },
+  {
+    "title": "Sam Houston",
+    "type": "Historical Figure",
+    "creator": "American",
+    "date": "1793-1863",
+    "frequency": 162
+  },
+  {
+    "title": "Bob Dylan",
+    "type": "Singer",
+    "creator": "American",
+    "date": "1941-",
+    "frequency": 161
+  },
+  {
+    "title": "Dashiell Hammett",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1894-1961",
+    "frequency": 161
+  },
+  {
+    "title": "Elvis Presley",
+    "type": "Singer",
+    "creator": "American",
+    "date": "1935-1977",
+    "frequency": 161
+  },
+  {
+    "title": "Hans Holbein the Younger",
+    "type": "Painter",
+    "creator": "German",
+    "date": "1497(?)-1543",
+    "frequency": 161
+  },
+  {
+    "title": "Pearl S. Buck",
+    "type": "Author",
+    "creator": "American",
+    "date": "1892-1973",
+    "frequency": 161
+  },
+  {
+    "title": "Peter Paul Rubens",
+    "type": "Painter",
+    "creator": "Flemish",
+    "date": "1577-1640",
+    "frequency": 161
+  },
+  {
+    "title": "Barry Goldwater",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1909-1998",
+    "frequency": 160
+  },
+  {
+    "title": "Diocletian",
+    "type": "Ruler",
+    "creator": "Roman",
+    "date": "245-312",
+    "frequency": 160
+  },
+  {
+    "title": "Leonidas I of Sparta",
+    "type": "Military",
+    "creator": "Spartan",
+    "date": "5th Century BC",
+    "frequency": 160
+  },
+  {
+    "title": "Neil Armstrong",
+    "type": "Astronaut",
+    "creator": "American",
+    "date": "1930-2012",
+    "frequency": 160
+  },
+  {
+    "title": "Winslow Homer",
+    "type": "Painter",
+    "creator": "American",
+    "date": "1836-1910",
+    "frequency": 160
+  },
+  {
+    "title": "Andrew Carnegie",
+    "type": "Business Leader",
+    "creator": "Scottish-born American",
+    "date": "1835-1919",
+    "frequency": 159
+  },
+  {
+    "title": "Caravaggio",
+    "type": "Painter",
+    "creator": "Italian",
+    "date": "1571-1610",
+    "frequency": 159
+  },
+  {
+    "title": "J. K. Rowling",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1965-",
+    "frequency": 159
+  },
+  {
+    "title": "Moctezuma II",
+    "type": "Ruler",
+    "creator": "Aztec",
+    "date": "c. 1466-1520",
+    "frequency": 159
+  },
+  {
+    "title": "Pocahontas",
+    "type": "Historical Figure",
+    "creator": "Powhatan",
+    "date": "1595(?)-1617",
+    "frequency": 158
+  },
+  {
+    "title": "Alice Walker",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1944-",
+    "frequency": 157
+  },
+  {
+    "title": "John A. Macdonald",
+    "type": "Politician",
+    "creator": "Canadian",
+    "date": "1815-1891",
+    "frequency": 157
+  },
+  {
+    "title": "Philip Roth",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1933-2018",
+    "frequency": 157
+  },
+  {
+    "title": "Steven Spielberg",
+    "type": "Director",
+    "creator": "American",
+    "date": "1946-",
+    "frequency": 157
+  },
+  {
+    "title": "Wayne Gretzky",
+    "type": "Hockey Player",
+    "creator": "Canadian",
+    "date": "1961-",
+    "frequency": 157
+  },
+  {
+    "title": "Clarence Darrow",
+    "type": "Activist",
+    "creator": "American",
+    "date": "1857-1938",
+    "frequency": 156
+  },
+  {
+    "title": "Mary, Queen of Scots",
+    "type": "Ruler",
+    "creator": "Scottish",
+    "date": "1542-1587",
+    "frequency": 156
+  },
+  {
+    "title": "William Herschel",
+    "type": "Astronomer",
+    "creator": "German-born British",
+    "date": "1738-1822",
+    "frequency": 156
+  },
+  {
+    "title": "Eleanor of Aquitaine",
+    "type": "Royalty",
+    "creator": "French",
+    "date": "1122-1204",
+    "frequency": 155
+  },
+  {
+    "title": "Francis I of France",
+    "type": "Ruler",
+    "creator": "French",
+    "date": "1494-1547",
+    "frequency": 155
+  },
+  {
+    "title": "Guy de Maupassant",
+    "type": "Author",
+    "creator": "French",
+    "date": "1850-1893",
+    "frequency": 155
+  },
+  {
+    "title": "Jacques Chirac",
+    "type": "Politician",
+    "creator": "French",
+    "date": "1932-2019",
+    "frequency": 155
+  },
+  {
+    "title": "Ludwig Mies van der Rohe",
+    "type": "Architect",
+    "creator": "German-born American",
+    "date": "1886-1969",
+    "frequency": 155
+  },
+  {
+    "title": "Mitch McConnell",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1942-",
+    "frequency": 155
+  },
+  {
+    "title": "Erwin Schr�dinger",
+    "type": "Physicist",
+    "creator": "Austrian\nEnglish-born",
+    "date": "1887-1961",
+    "frequency": 154
+  },
+  {
+    "title": "Thomas Cole",
+    "type": "Painter",
+    "creator": "American",
+    "date": "1801-1848",
+    "frequency": 154
+  },
+  {
+    "title": "Thurgood Marshall",
+    "type": "Jurist",
+    "creator": "American",
+    "date": "1908-1993",
+    "frequency": 154
+  },
+  {
+    "title": "Adlai E. Stevenson II",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1900-1965",
+    "frequency": 153
+  },
+  {
+    "title": "Christiaan Huygens",
+    "type": "Physicist",
+    "creator": "Dutch",
+    "date": "1629-1695",
+    "frequency": 153
+  },
+  {
+    "title": "Eero Saarinen",
+    "type": "Architect",
+    "creator": "Finnish-born\nAmerican",
+    "date": "1910-1961",
+    "frequency": 153
+  },
+  {
+    "title": "Francis I of Austria",
+    "type": "Ruler",
+    "creator": "Austrian",
+    "date": "1768-1835",
+    "frequency": 153
+  },
+  {
+    "title": "Marc Chagall",
+    "type": "Painter",
+    "creator": "Belarusian\nSouth\nAfrican",
+    "date": "1887-1985",
+    "frequency": 153
+  },
+  {
+    "title": "Nadine Gordimer",
+    "type": "Novelist",
+    "creator": "South\nAfrican",
+    "date": "1923-2014",
+    "frequency": 153
+  },
+  {
+    "title": "Qin Shi Huang",
+    "type": "Ruler",
+    "creator": "Chinese",
+    "date": "260-210 BC",
+    "frequency": 153
+  },
+  {
+    "title": "William Rehnquist",
+    "type": "Jurist",
+    "creator": "American",
+    "date": "1924-2005",
+    "frequency": 153
+  },
+  {
+    "title": "Boris Yeltsin",
+    "type": "Politician",
+    "creator": "Russian",
+    "date": "1931-2007",
+    "frequency": 152
+  },
+  {
+    "title": "Hieronymus Bosch",
+    "type": "Painter",
+    "creator": "Dutch",
+    "date": "1450(?)-1516",
+    "frequency": 152
+  },
+  {
+    "title": "Nicholas Copernicus",
+    "type": "Astronomer",
+    "creator": "Polish",
+    "date": "1473-1543",
+    "frequency": 152
+  },
+  {
+    "title": "Omar Khayyam",
+    "type": "Poet",
+    "creator": "Persian",
+    "date": "1048-1131",
+    "frequency": 152
+  },
+  {
+    "title": "St. Paul",
+    "type": "Religious",
+    "creator": "Judean",
+    "date": "3(?)-62(?)",
+    "frequency": 152
+  },
+  {
+    "title": "Charles Martel",
+    "type": "Military",
+    "creator": "Frankish",
+    "date": "686-741",
+    "frequency": 151
+  },
+  {
+    "title": "Gordon Brown",
+    "type": "Politician",
+    "creator": "British",
+    "date": "1951-",
+    "frequency": 151
+  },
+  {
+    "title": "Gustav Kirchhoff",
+    "type": "Physicist",
+    "creator": "German",
+    "date": "1824-1887",
+    "frequency": 151
+  },
+  {
+    "title": "Akbar the Great",
+    "type": "Ruler",
+    "creator": "Indian",
+    "date": "1542-1605",
+    "frequency": 150
+  },
+  {
+    "title": "Aung San Suu Kyi",
+    "type": "Activist",
+    "creator": "Burmese",
+    "date": "1945-",
+    "frequency": 150
+  },
+  {
+    "title": "Francis Bacon",
+    "type": "Philosopher",
+    "creator": "English",
+    "date": "1561-1626",
+    "frequency": 150
+  },
+  {
+    "title": "Henry Kissinger",
+    "type": "Politician",
+    "creator": "German-born\nAmerican",
+    "date": "1923-",
+    "frequency": 150
+  },
+  {
+    "title": "Humphry Davy",
+    "type": "Scientist",
+    "creator": "British",
+    "date": "1778-1829",
+    "frequency": 150
+  },
+  {
+    "title": "Lorenzo Ghiberti",
+    "type": "Sculptor",
+    "creator": "Italian",
+    "date": "1378-1455",
+    "frequency": 150
+  },
+  {
+    "title": "Nancy Pelosi",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1940-",
+    "frequency": 150
+  },
+  {
+    "title": "Plutarch",
+    "type": "Historian",
+    "creator": "Greek",
+    "date": "46-127",
+    "frequency": 150
+  },
+  {
+    "title": "Vasco Nunez de Balboa",
+    "type": "Explorer",
+    "creator": "Spanish",
+    "date": "1475-1519",
+    "frequency": 150
+  },
+  {
+    "title": "Auguste Comte",
+    "type": "Philosopher",
+    "creator": "French",
+    "date": "1798-1857",
+    "frequency": 149
+  },
+  {
+    "title": "John Wilkes Booth",
+    "type": "Assassin",
+    "creator": "American",
+    "date": "1838-1865",
+    "frequency": 149
+  },
+  {
+    "title": "John Lennon",
+    "type": "Singer",
+    "creator": "British",
+    "date": "1940-1980",
+    "frequency": 148
+  },
+  {
+    "title": "Spartacus",
+    "type": "Historical\nFigure",
+    "creator": "Thracian",
+    "date": "111-71 BC",
+    "frequency": 148
+  },
+  {
+    "title": "Tycho Brahe",
+    "type": "Astronomer",
+    "creator": "Danish",
+    "date": "1546-1601",
+    "frequency": 148
+  },
+  {
+    "title": "August Wilson",
+    "type": "Dramatist",
+    "creator": "American",
+    "date": "1945-2005",
+    "frequency": 147
+  },
+  {
+    "title": "John Smith",
+    "type": "Explorer",
+    "creator": "English",
+    "date": "1580-1631",
+    "frequency": 147
+  },
+  {
+    "title": "Samuel Tilden",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1814-1886",
+    "frequency": 147
+  },
+  {
+    "title": "Daniel Chester French",
+    "type": "Sculptor",
+    "creator": "American",
+    "date": "1850-1931",
+    "frequency": 146
+  },
+  {
+    "title": "George I of Great Britain",
+    "type": "Ruler",
+    "creator": "British",
+    "date": "1660-1727",
+    "frequency": 146
+  },
+  {
+    "title": "Jonathan Edwards",
+    "type": "Theologian",
+    "creator": "American",
+    "date": "1703-1758",
+    "frequency": 146
+  },
+  {
+    "title": "Miles Davis",
+    "type": "Musician",
+    "creator": "American",
+    "date": "1926-1991",
+    "frequency": 146
+  },
+  {
+    "title": "George C. Wallace",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1919-1998",
+    "frequency": 145
+  },
+  {
+    "title": "Guy Fawkes",
+    "type": "Criminal",
+    "creator": "English",
+    "date": "1570-1606",
+    "frequency": 145
+  },
+  {
+    "title": "John Dos Passos",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1896-1970",
+    "frequency": 145
+  },
+  {
+    "title": "Recep Tayyip Erdogan",
+    "type": "Politician",
+    "creator": "Turkish",
+    "date": "1954-",
+    "frequency": 145
+  },
+  {
+    "title": "Jeremy Bentham",
+    "type": "Philosopher",
+    "creator": "British",
+    "date": "1748-1832",
+    "frequency": 144
+  },
+  {
+    "title": "Michael Bloomberg",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1942-",
+    "frequency": 144
+  },
+  {
+    "title": "Sarah Palin",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1964-",
+    "frequency": 144
+  },
+  {
+    "title": "Horatio Gates",
+    "type": "Military",
+    "creator": "American",
+    "date": "1726-1806",
+    "frequency": 143
+  },
+  {
+    "title": "Archduke Franz Ferdinand",
+    "type": "Royalty",
+    "creator": "Austrian",
+    "date": "1863-1914",
+    "frequency": 142
+  },
+  {
+    "title": "Frida Kahlo",
+    "type": "Painter",
+    "creator": "Mexican",
+    "date": "1907-1954",
+    "frequency": 142
+  },
+  {
+    "title": "Joseph Priestley",
+    "type": "Chemist",
+    "creator": "British",
+    "date": "1733-1804",
+    "frequency": 142
+  },
+  {
+    "title": "Lester B. Pearson",
+    "type": "Politician",
+    "creator": "Canadian",
+    "date": "1897-1972",
+    "frequency": 142
+  },
+  {
+    "title": "Lorenzo the Magnificent",
+    "type": "Ruler",
+    "creator": "Italian",
+    "date": "1449-1492",
+    "frequency": 142
+  },
+  {
+    "title": "Louis Pasteur",
+    "type": "Biologist",
+    "creator": "French",
+    "date": "1822-1895",
+    "frequency": 142
+  },
+  {
+    "title": "Margaret Mitchell",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1900-1949",
+    "frequency": 142
+  },
+  {
+    "title": "Nicholas I of Russia",
+    "type": "Ruler",
+    "creator": "Russian",
+    "date": "1796-1855",
+    "frequency": 142
+  },
+  {
+    "title": "Pepin the Short",
+    "type": "Ruler",
+    "creator": "Frankish",
+    "date": "714-768",
+    "frequency": 142
+  },
+  {
+    "title": "Stendhal",
+    "type": "Novelist",
+    "creator": "French",
+    "date": "1783-1842",
+    "frequency": 142
+  },
+  {
+    "title": "William Randolph Hearst",
+    "type": "Leader",
+    "creator": "American",
+    "date": "1863-1951",
+    "frequency": 142
+  },
+  {
+    "title": "Eugene Ionesco",
+    "type": "Dramatist",
+    "creator": "Romanian",
+    "date": "1909-1994",
+    "frequency": 141
+  },
+  {
+    "title": "Graham Greene",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1904-1991",
+    "frequency": 141
+  },
+  {
+    "title": "Gregor Mendel",
+    "type": "Biologist",
+    "creator": "Austrian",
+    "date": "1822-1884",
+    "frequency": 141
+  },
+  {
+    "title": "Jerry Brown",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1938-",
+    "frequency": 141
+  },
+  {
+    "title": "Lady Murasaki",
+    "type": "Novelist",
+    "creator": "Japanese",
+    "date": "973-1025(?)",
+    "frequency": 141
+  },
+  {
+    "title": "Ludwig Boltzmann",
+    "type": "Physicist",
+    "creator": "Austrian",
+    "date": "1844-1906",
+    "frequency": 141
+  },
+  {
+    "title": "Pope Francis",
+    "type": "Religious",
+    "creator": "Argentine",
+    "date": "1936-",
+    "frequency": 141
+  },
+  {
+    "title": "Solon",
+    "type": "Ruler",
+    "creator": "Athenian",
+    "date": "638-558 BC",
+    "frequency": 141
+  },
+  {
+    "title": "Taylor Swift",
+    "type": "Singer",
+    "creator": "American",
+    "date": "1989-",
+    "frequency": 141
+  },
+  {
+    "title": "A. E. Housman",
+    "type": "Poet",
+    "creator": "British",
+    "date": "1859-1936",
+    "frequency": 140
+  },
+  {
+    "title": "Anthony Burgess",
+    "type": "Novelist",
+    "creator": "British",
+    "date": "1917-1993",
+    "frequency": 140
+  },
+  {
+    "title": "Ashoka",
+    "type": "Ruler",
+    "creator": "Indian",
+    "date": "304-232 BC",
+    "frequency": 140
+  },
+  {
+    "title": "Benedict Spinoza",
+    "type": "Philosopher",
+    "creator": "Dutch",
+    "date": "1632-1677",
+    "frequency": 140
+  },
+  {
+    "title": "Bernie Sanders",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1941-",
+    "frequency": 140
+  },
+  {
+    "title": "Timur",
+    "type": "Ruler",
+    "creator": "Mongol",
+    "date": "1336-1405",
+    "frequency": 140
+  },
+  {
+    "title": "Anne of Great Britain",
+    "type": "Ruler",
+    "creator": "British",
+    "date": "1665-1714",
+    "frequency": 139
+  },
+  {
+    "title": "James Boswell",
+    "type": "Author",
+    "creator": "Scottish",
+    "date": "1740-1795",
+    "frequency": 139
+  },
+  {
+    "title": "Joe DiMaggio",
+    "type": "Player",
+    "creator": "American",
+    "date": "1914-1999",
+    "frequency": 139
+  },
+  {
+    "title": "Leif Erikson",
+    "type": "Explorer",
+    "creator": "Icelandic",
+    "date": "980(?)-1020(?)",
+    "frequency": 139
+  },
+  {
+    "title": "Newt Gingrich",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1943-",
+    "frequency": 139
+  },
+  {
+    "title": "Santa Claus",
+    "type": "Figure",
+    "creator": "fictional",
+    "date": "fictional",
+    "frequency": 139
+  },
+  {
+    "title": "Sitting Bull",
+    "type": "Military",
+    "creator": "Lakota",
+    "date": "1831(7)-1890",
+    "frequency": 139
+  },
+  {
+    "title": "Wilhelm R�ntgen",
+    "type": "Physicist",
+    "creator": "German",
+    "date": "1845-1923",
+    "frequency": 139
+  },
+  {
+    "title": "Alfred Stieglitz",
+    "type": "Photographer",
+    "creator": "American",
+    "date": "1864-1946",
+    "frequency": 138
+  },
+  {
+    "title": "Edward VIII of the United Kingdom",
+    "type": "Ruler",
+    "creator": "British",
+    "date": "1894-1972",
+    "frequency": 138
+  },
+  {
+    "title": "Gilbert Lewis",
+    "type": "Chemist",
+    "creator": "American",
+    "date": "1875-1946",
+    "frequency": 138
+  },
+  {
+    "title": "Luigi Pirandello",
+    "type": "Dramatist",
+    "creator": "Italian",
+    "date": "1867-1936",
+    "frequency": 138
+  },
+  {
+    "title": "Mary Cassatt",
+    "type": "Painter",
+    "creator": "American",
+    "date": "1844-1926",
+    "frequency": 138
+  },
+  {
+    "title": "Norman Mailer",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1923-2007",
+    "frequency": 138
+  },
+  {
+    "title": "Suleiman the Magnificent",
+    "type": "Ruler",
+    "creator": "Ottoman Turk",
+    "date": "1494-1566",
+    "frequency": 138
+  },
+  {
+    "title": "T. E. Lawrence",
+    "type": "Military Figure",
+    "creator": "British",
+    "date": "1888-1935",
+    "frequency": 138
+  },
+  {
+    "title": "Wole Soyinka",
+    "type": "Dramatist",
+    "creator": "Nigerian",
+    "date": "1934-",
+    "frequency": 138
+  },
+  {
+    "title": "Yasser Arafat",
+    "type": "Politician",
+    "creator": "Palestinian",
+    "date": "1929-2004",
+    "frequency": 138
+  },
+  {
+    "title": "Anne Frank",
+    "type": "Author",
+    "creator": "German",
+    "date": "1929-1945",
+    "frequency": 137
+  },
+  {
+    "title": "Clement Attlee",
+    "type": "Politician",
+    "creator": "British",
+    "date": "1883-1967",
+    "frequency": 137
+  },
+  {
+    "title": "Cormac McCarthy",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1933-",
+    "frequency": 137
+  },
+  {
+    "title": "Jane Addams",
+    "type": "Activist",
+    "creator": "American",
+    "date": "1860-1935",
+    "frequency": 137
+  },
+  {
+    "title": "Kim Jong-il",
+    "type": "Dictator",
+    "creator": "North Korean",
+    "date": "1941-2011",
+    "frequency": 137
+  },
+  {
+    "title": "Pol Pot",
+    "type": "Dictator",
+    "creator": "Cambodian",
+    "date": "1925-1998",
+    "frequency": 137
+  },
+  {
+    "title": "Basho",
+    "type": "Poet",
+    "creator": "Japanese",
+    "date": "1644-1694",
+    "frequency": 136
+  },
+  {
+    "title": "Claudio Monteverdi",
+    "type": "Composer",
+    "creator": "Italian",
+    "date": "1567-1643",
+    "frequency": 136
+  },
+  {
+    "title": "Flannery O'Connor",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1925-1964",
+    "frequency": 136
+  },
+  {
+    "title": "Harry Reid",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1939-",
+    "frequency": 136
+  },
+  {
+    "title": "Hubert H. Humphrey",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1911-1978",
+    "frequency": 136
+  },
+  {
+    "title": "Kate Chopin",
+    "type": "Novelist",
+    "creator": "American",
+    "date": "1851-1904",
+    "frequency": 136
+  },
+  {
+    "title": "Mansa Musa",
+    "type": "Ruler",
+    "creator": "Malian",
+    "date": "14th century",
+    "frequency": 136
+  },
+  {
+    "title": "Pedro Cabral",
+    "type": "Explorer",
+    "creator": "Portuguese",
+    "date": "1467(?)-1520",
+    "frequency": 136
+  },
+  {
+    "title": "Pope Benedict XVI",
+    "type": "Religious",
+    "creator": "German",
+    "date": "1927-",
+    "frequency": 136
+  },
+  {
+    "title": "Roy Lichtenstein",
+    "type": "Painter",
+    "creator": "American",
+    "date": "1923-1997",
+    "frequency": 136
+  },
+  {
+    "title": "Vitus Bering",
+    "type": "Explorer",
+    "creator": "Danish",
+    "date": "1681-1741",
+    "frequency": 136
+  },
+  {
+    "title": "Heinrich Schliemann",
+    "type": "Archaeologist",
+    "creator": "German",
+    "date": "1822-1890",
+    "frequency": 135
+  },
+  {
+    "title": "Sacajawea",
+    "type": "Explorer",
+    "creator": "Shoshone",
+    "date": "1787(?)-1812",
+    "frequency": 135
+  },
+  {
+    "title": "Scipio Africanus Major",
+    "type": "Military",
+    "creator": "Roman",
+    "date": "235-183 BC",
+    "frequency": 135
+  },
+  {
+    "title": "Spiro Agnew",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1918-1996",
+    "frequency": 135
+  },
+  {
+    "title": "William Lloyd Garrison",
+    "type": "Activist",
+    "creator": "American",
+    "date": "1805-1879",
+    "frequency": 135
+  },
+  {
+    "title": "Antoni Gaud�",
+    "type": "Architect",
+    "creator": "Catalan",
+    "date": "1852-1926",
+    "frequency": 134
+  },
+  {
+    "title": "Edwin M. Stanton",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1814-1869",
+    "frequency": 134
+  },
+  {
+    "title": "Hammurabi",
+    "type": "Ruler",
+    "creator": "Babylonian",
+    "date": "1810-1750 BC",
+    "frequency": 134
+  },
+  {
+    "title": "John Cage",
+    "type": "Composer",
+    "creator": "American",
+    "date": "1912-1992",
+    "frequency": 134
+  },
+  {
+    "title": "LeBron James",
+    "type": "Basketball Player",
+    "creator": "American",
+    "date": "1984-",
+    "frequency": 134
+  },
+  {
+    "title": "Peter III of Russia",
+    "type": "Ruler",
+    "creator": "Russian",
+    "date": "1728-1762",
+    "frequency": 134
+  },
+  {
+    "title": "Pieter Brueghel the Elder",
+    "type": "Painter",
+    "creator": "Flemish",
+    "date": "1525(?)-1569",
+    "frequency": 134
+  },
+  {
+    "title": "Thomas Eakins",
+    "type": "Painter",
+    "creator": "American",
+    "date": "1844-1916",
+    "frequency": 134
+  },
+  {
+    "title": "Bill Gates",
+    "type": "Business Leader",
+    "creator": "American",
+    "date": "1955-",
+    "frequency": 133
+  },
+  {
+    "title": "Bronislaw Malinowski",
+    "type": "Anthropology",
+    "creator": "Polish",
+    "date": "1884-1942",
+    "frequency": 133
+  },
+  {
+    "title": "Ferdinand II of Aragon",
+    "type": "Ruler",
+    "creator": "Spanish",
+    "date": "1452-1516",
+    "frequency": 133
+  },
+  {
+    "title": "Gustavus Adolphus",
+    "type": "Ruler",
+    "creator": "Swedish",
+    "date": "1594-1632",
+    "frequency": 133
+  },
+  {
+    "title": "Paul Cezanne",
+    "type": "Painter",
+    "creator": "French",
+    "date": "1839-1906",
+    "frequency": 133
+  },
+  {
+    "title": "Rick Perry",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1950-",
+    "frequency": 133
+  },
+  {
+    "title": "Robert Falcon Scott",
+    "type": "Explorer",
+    "creator": "British",
+    "date": "1868-1912",
+    "frequency": 133
+  },
+  {
+    "title": "Svante Arrhenius",
+    "type": "Chemist",
+    "creator": "Swedish",
+    "date": "1859-1927",
+    "frequency": 133
+  },
+  {
+    "title": "Yo-Yo Ma",
+    "type": "Musician",
+    "creator": "French-born American",
+    "date": "1955-",
+    "frequency": 133
+  },
+  {
+    "title": "Fr�d�ric-Auguste Bartholdi",
+    "type": "Sculptor",
+    "creator": "French",
+    "date": "1834-1904",
+    "frequency": 132
+  },
+  {
+    "title": "Francis Crick",
+    "type": "Biologist",
+    "creator": "British",
+    "date": "1916-2004",
+    "frequency": "132"
+  },
+  {
+    "title": "Girolamo Savonarola",
+    "type": "Religious",
+    "creator": "Italian",
+    "date": "1452-1498",
+    "frequency": "132"
+  },
+  {
+    "title": "Henry Purcell",
+    "type": "Composer",
+    "creator": "English",
+    "date": "1659-1695",
+    "frequency": "132"
+  },
+  {
+    "title": "John Roberts",
+    "type": "Jurist",
+    "creator": "American",
+    "date": "1955-",
+    "frequency": "132"
+  },
+  {
+    "title": "Tom Hanks",
+    "type": "Actor",
+    "creator": "American\nGerman-Ame\nrican",
+    "date": "1956-",
+    "frequency": "132"
+  },
+  {
+    "title": "Emanuel Leutze",
+    "type": "Painter",
+    "creator": "American",
+    "date": "1816-1868",
+    "frequency": "131"
+  },
+  {
+    "title": "Gaetano Donizetti",
+    "type": "Composer",
+    "creator": "Italian",
+    "date": "1797-1848",
+    "frequency": "131"
+  },
+  {
+    "title": "Henry Cavendish",
+    "type": "Physicist",
+    "creator": "British\nSouth\nAfrican-born",
+    "date": "1731-1810",
+    "frequency": "131"
+  },
+  {
+    "title": "J. M. Coetzee",
+    "type": "Novelist",
+    "creator": "Australian",
+    "date": "1940-",
+    "frequency": "131"
+  },
+  {
+    "title": "John Burgoyne",
+    "type": "Military",
+    "creator": "British",
+    "date": "1723-1792",
+    "frequency": "131"
+  },
+  {
+    "title": "John Cabot",
+    "type": "Explorer",
+    "creator": "Italian",
+    "date": "1450(?)-1499\n(2)",
+    "frequency": "131"
+  },
+  {
+    "title": "Kanye West",
+    "type": "Singer",
+    "creator": "American",
+    "date": "1977-",
+    "frequency": "131"
+  },
+  {
+    "title": "Michael Jackson",
+    "type": "Singer",
+    "creator": "American",
+    "date": "1958-2009",
+    "frequency": "131"
+  },
+  {
+    "title": "Donald Rumsfeld",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1932-2021",
+    "frequency": "130"
+  },
+  {
+    "title": "Lula da Silva",
+    "type": "Politician",
+    "creator": "Brazilian",
+    "date": "1945-",
+    "frequency": "130"
+  },
+  {
+    "title": "Mustafa Kemal Ataturk",
+    "type": "Politician",
+    "creator": "Turkish",
+    "date": "1881-1938",
+    "frequency": "130"
+  },
+  {
+    "title": "Rudy Giuliani",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1944-",
+    "frequency": "130"
+  },
+  {
+    "title": "Sun Yat-sen",
+    "type": "Politician",
+    "creator": "Chinese",
+    "date": "1866-1925",
+    "frequency": "130"
+  },
+  {
+    "title": "Erwin Rommel",
+    "type": "Military",
+    "creator": "German",
+    "date": "1891-1944",
+    "frequency": "129"
+  },
+  {
+    "title": "Filippo Brunelleschi",
+    "type": "Architect",
+    "creator": "Italian",
+    "date": "1377-1446",
+    "frequency": "129"
+  },
+  {
+    "title": "Francois Rabelais",
+    "type": "Author",
+    "creator": "French",
+    "date": "1494(?)-1553",
+    "frequency": "129"
+  },
+  {
+    "title": "Sherwood Anderson",
+    "type": "Author",
+    "creator": "American\nEnglish-born",
+    "date": "1876-1941",
+    "frequency": "129"
+  },
+  {
+    "title": "William Penn",
+    "type": "Politician",
+    "creator": "American",
+    "date": "1644-1718",
+    "frequency": "129"
+  },
+  {
+    "title": "Aesop",
+    "type": "Author",
+    "creator": "Greek",
+    "date": "6th century\nBC",
+    "frequency": "128"
+  },
+  {
+    "title": "Ambrose Burnside",
+    "type": "Military",
+    "creator": "American",
+    "date": "1824-1881",
+    "frequency": "128"
+  },
+  {
+    "title": "Charles Ives",
+    "type": "Composer",
+    "creator": "American",
+    "date": "1874-1954",
+    "frequency": "128"
+  },
+  {
+    "title": "Edmund Burke",
+    "type": "Philosopher",
+    "creator": "British\nIrish-born",
+    "date": "1729-1797",
+    "frequency": "128"
+  },
+  {
+    "title": "Francis Scott Key",
+    "type": "Poet",
+    "creator": "American",
+    "date": "1779-1843",
+    "frequency": "128"
+  },
+  {
+    "title": "Francisco Madero",
+    "type": "Politician",
+    "creator": "Mexican",
+    "date": "1873-1913",
+    "frequency": "128"
+  },
+  {
+    "title": "Matthew C. Perry",
+    "type": "Military",
+    "creator": "American",
+    "date": "1794-1858",
+    "frequency": "128"
+  },
+  {
+    "title": "Benjamin West",
+    "type": "Painter",
+    "creator": "American-bo\nrn British",
+    "date": "1738-1820",
+    "frequency": "127"
+  },
+  {
+    "title": "John D. Rockefeller",
+    "type": "Business\nLeader",
+    "creator": "American",
+    "date": "1839-1937",
+    "frequency": "127"
+  },
+  {
+    "title": "Joseph-Louis Lagrange",
+    "type": "Mathematics",
+    "creator": "Italian-Frenc\nh",
+    "date": "1736-1813",
+    "frequency": "127"
+  },
+  {
+    "title": "Norman Rockwell",
+    "type": "Painter",
+    "creator": "American",
+    "date": "1894-1978",
+    "frequency": "127"
+  },
+  {
+    "title": "Pope Innocent III",
+    "type": "Religious",
+    "creator": "Italian",
+    "date": "1161(?)-1216",
+    "frequency": "127"
+  }
+]
