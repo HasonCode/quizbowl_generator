@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quizbowl Generator</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Procedural tossup generator</p>
+        <h1>Generate and read quizbowl questions over time.</h1>
+        <p class="lede">
+          Pick topic categories, generate a pyramidal tossup, then reveal it at reader pace.
+        </p>
+      </section>
+
+      <section class="panel controls-panel">
+        <div>
+          <h2>Topics</h2>
+          <p class="hint">Select one or more categories. Empty selection uses the full database.</p>
+        </div>
+        <div id="categoryToggles" class="toggle-grid" aria-live="polite"></div>
+
+        <div class="actions">
+          <button id="generateButton" class="primary-button">Generate Question</button>
+          <button id="randomTopicButton" class="secondary-button">Preview Random Topic</button>
+        </div>
+        <p id="statusText" class="status">Ready.</p>
+      </section>
+
+      <section class="panel reader-panel">
+        <div class="reader-header">
+          <div>
+            <h2>Reader</h2>
+            <p id="topicMeta" class="hint">No question generated yet.</p>
+          </div>
+          <label class="speed-control">
+            Words per minute
+            <input id="speedInput" type="range" min="80" max="260" value="150">
+            <span id="speedValue">150</span>
+          </label>
+        </div>
+
+        <div id="questionReader" class="question-reader" aria-live="polite">
+          Generate a question to begin.
+        </div>
+
+        <form id="answerForm" class="answer-form">
+          <label for="answerInput">Your answer</label>
+          <div class="answer-row">
+            <input id="answerInput" type="text" autocomplete="off" disabled>
+            <button id="answerButton" class="primary-button" type="submit" disabled>Buzz / Answer</button>
+          </div>
+          <p id="answerFeedback" class="answer-feedback">Generate a question to answer.</p>
+        </form>
+
+        <div class="reader-actions">
+          <button id="playButton" class="primary-button" disabled>Start Reading</button>
+          <button id="pauseButton" class="secondary-button" disabled>Pause</button>
+          <button id="resetButton" class="secondary-button" disabled>Reset</button>
+          <button id="showAllButton" class="secondary-button" disabled>Show All</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

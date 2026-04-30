@@ -1,5 +1,4 @@
 import pyautogui as pyg
-import google.generativeai as genai
 import time
 # 740,162, click, type next page, 817, 258, then 1460, 1060
 pyg.moveTo(1100,65)

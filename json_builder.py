@@ -1,35 +1,49 @@
-import google.generativeai as genai
+from google import genai
 import colorama
+import os
+from pathlib import Path
 
-# genai.configure(api_key = "AIzaSyD_Los3SUtvUDen4KzZxMzWCWWESkoMqfM")
-# file = genai.upload_file("visual_art/art1.png")
-# model = genai.GenerativeModel("models/gemini-1.5-flash")
-
-# chat = model.generate_content([file,"\n\n","""Generate json contents for the uploaded image
-#                               split into title, type, creator, date, and frequency."""])
-# print(chat.text)
+ROOT = Path(__file__).resolve().parent
 
 
-def content_uploader(folder:str,file_stem:str,num_files:str,export_file:str,start_page = 1):
-    jsoner = open(f"{export_file}.json","w")
-    genai.configure(api_key="AIzaSyD_Los3SUtvUDen4KzZxMzWCWWESkoMqfM")
-    model = genai.GenerativeModel(model_name="models/gemini-1.5-flash")
-    for i in range(start_page,num_files+1):
-        try:
-            file = genai.upload_file(f"{folder}/{file_stem}{i}.png")
-            chat = model.generate_content([file,"\n\n","""Generate json contents for the uploaded image
-                                split into title, type, creator, date, and frequency."""])
-            jsoner.write(chat.text)
-        except:
-            print(colorama.Fore.RED + f"{i} failed attempt ❌")
-        finally:
-            print(colorama.Fore.GREEN + f"{i} happened ✅")
+def load_api_key() -> str:
+    api_key = os.environ.get("GOOGLE_API_KEY")
+    if api_key:
+        return api_key
+
+    api_key_file = ROOT / "api_key.txt"
+    if api_key_file.exists():
+        return api_key_file.read_text().strip()
+
+    raise EnvironmentError("Set GOOGLE_API_KEY or create api_key.txt before calling Gemini.")
+
+
+def content_uploader(folder: str, file_stem: str, num_files: int, export_file: str, start_page: int = 1):
+    client = genai.Client(api_key=load_api_key())
+    model_name = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash-lite")
+    prompt = """Generate json contents for the uploaded image
+split into title, type, creator, date, and frequency."""
+
+    with open(f"{export_file}.json", "w") as jsoner:
+        for i in range(start_page, num_files + 1):
+            try:
+                uploaded_file = client.files.upload(file=f"{folder}/{file_stem}{i}.png")
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=[uploaded_file, "\n\n", prompt],
+                )
+                jsoner.write(response.text or "")
+            except Exception as exc:
+                print(colorama.Fore.RED + f"{i} failed attempt ❌: {exc}")
+            finally:
+                print(colorama.Fore.GREEN + f"{i} happened ✅")
 
 # def other_content_uploader(folder:str,file_stem:str,page_numbers:list[int],export_file):
 #     jsoner = open(f"{export_file}.json","w")
 #     genai.
 
-content_uploader("literature","lit",10,"literature_list2",10)
+if __name__ == "__main__":
+    content_uploader("literature", "lit", 10, "literature_list2", 10)
     
 #ART
 """1 happened
